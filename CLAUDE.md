@@ -48,7 +48,8 @@ Hard rules:
 
 ### Shared Visual Baseline
 
-- Primary accent: `#3b82f6`
+- Primary CTA: `#111827` background, `#ffffff` text; hover `#0a0a0a`. Secondary CTA: `#ffffff` background, `#111827` text, 1.5px `#111827` border
+- Primary accent: `#3b82f6` (selection/capture highlights, focus rings, links, icons; not CTA fills)
 - Surface neutrals: `#ffffff`, `#f8fafc`
 - Borders: `#e5e7eb`
 - Primary text: `#111827`

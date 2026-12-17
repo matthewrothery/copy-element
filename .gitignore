@@ -3,3 +3,5 @@ maybe-devops/*
 .aws-renewal.pid
 
 .env
+# Prototype review comments (local)
+prototypes/.preview-comments/
