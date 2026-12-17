@@ -25,6 +25,17 @@ npm run build
 
 Output is in `out/`. Serve with any static host.
 
+## Checks
+
+| Command | What it does |
+|---|---|
+| `npm run test:unit` | Unit tests for the scripts |
+| `npm run seo:check` | Compares `out/` with `tests/seo-baseline.json`: titles, canonicals, H1s, JSON-LD, links, sitemap |
+| `npm run seo:update` | Rewrites that baseline after a planned change. Review the git diff |
+| `npm run test:pages` | Opens one URL per page type at 4 widths. Checks errors, overflow and accessibility, and saves screenshots to `test-results/screenshots/` |
+
+Run `npm run build` first. `test:pages` also needs `npx playwright install chromium` once. It isn't part of the deploy build.
+
 ## Environment (optional)
 
 - `NEXT_PUBLIC_SITE_URL` – Canonical URL (metadata, sitemap, robots). Default: `https://elementcapture.example.com`

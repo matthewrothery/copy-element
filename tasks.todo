@@ -162,3 +162,11 @@
 - [ ] Sign-out: remove account link from install; captures remain
 - [ ] Nightly DB backup to S3 with retention policy
 - [ ] Monitoring, request logging, error tracking
+
+## Website redesign — 2026-12-17
+Plan: `plans/active/2026-12-17-website-redesign.md`
+- [x] Phase 1: branch, SEO baseline and page checks, unused code removed
+- [ ] Phase 2: tokens, fonts and primitives
+- [ ] Phase 3: shared shell and homepage, then owner review
+- [ ] Phase 4: all remaining pages, then owner review
+- [ ] Phase 5: clean up and launch (needs owner approval)

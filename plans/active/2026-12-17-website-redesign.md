@@ -1,6 +1,6 @@
 ---
 title: Move the live website onto the light prototype design
-status: Planned
+status: In progress
 created: 2026-12-17
 owner: Matt
 area: website
@@ -9,7 +9,7 @@ tags: [design, refactor, seo, a11y, perf]
 
 # Move the live website onto the light prototype design
 
-![Status: Planned](https://img.shields.io/badge/status-Planned-blue)
+![Status: In progress](https://img.shields.io/badge/status-In%20progress-yellow)
 
 > Status colours: `Planned` blue, `In progress` yellow, `Completed` brightgreen, `On hold` orange, `Deprecated` red. Update the badge alongside the front-matter `status` field.
 
@@ -167,14 +167,22 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 
 | Task | Description | Done | Date |
 |---|---|---|---|
-| TASK-001 | Create worktree `../copy-element-site-redesign`, branch `feat/site-redesign`, from `origin/master`. Bring over the prototypes commit (`76b5e5c`), the root `CLAUDE.md` CTA edit and these plan files | | |
-| TASK-002 | Add the phases to `tasks.todo` | | |
-| TASK-003 | `website/scripts/seo-snapshot.mts`: read `out/`, write URL, title, description, canonical, robots, H1, JSON-LD types and internal link targets to JSON, with a compare mode. Include `sitemap.xml` (URLs, not build-time dates) and `robots.txt`. Save the baseline from `origin/master` | | |
-| TASK-004 | Add `@playwright/test` and `@axe-core/playwright`. `website/tests/pages.spec.ts` visits one URL per page type at 4 widths, checks axe serious/critical, horizontal overflow and console errors, and saves screenshots to the ignored `test-results/` | | |
-| TASK-005 | Save "before" screenshots and record existing lint, type and axe failures | | |
-| TASK-006 | Delete the unused components and files listed above, in their own commit. Search for each name again right before deleting | | |
+| TASK-001 | Create worktree `../copy-element-site-redesign`, branch `feat/site-redesign`, from `origin/master`. Bring over the prototypes commit (`76b5e5c`), the root `CLAUDE.md` CTA edit and these plan files | ✅ | 2026-12-17 |
+| TASK-002 | Add the phases to `tasks.todo` | ✅ | 2026-12-17 |
+| TASK-003 | `website/scripts/seo-snapshot.mts`: read `out/`, write URL, title, description, canonical, robots, H1, JSON-LD types and internal link targets to JSON, with a compare mode. Include `sitemap.xml` (URLs, not build-time dates) and `robots.txt`. Save the baseline from `origin/master` | ✅ | 2026-12-17 |
+| TASK-004 | Add `@playwright/test` and `@axe-core/playwright`. `website/tests/pages.spec.ts` visits one URL per page type at 4 widths, checks axe serious/critical, horizontal overflow and console errors, and saves screenshots to the ignored `test-results/` | ✅ | 2026-12-17 |
+| TASK-005 | Save "before" screenshots and record existing lint, type and axe failures | ✅ | 2026-12-17 |
+| TASK-006 | Delete the unused components and files listed above, in their own commit. Search for each name again right before deleting | ✅ | 2026-12-17 |
 
 **Tests added:** the snapshot compare fails when a canonical changes; `pages.spec.ts`.
+
+**Baseline recorded 2026-12-17** (dark site, `origin/master` `aec0f64`):
+
+- Build and types pass. Lint has 2 errors and 4 warnings. 325 pages are in the SEO baseline.
+- `test:pages`: 18 of 104 checks pass. Contrast fails on 25 of 26 page types.
+- Other failures: sideways overflow at 768px on `/` and `/product` (55px) and at 360px on the example editor (119px); code blocks that can't be scrolled by keyboard (4 page types); nested controls on `/` and `/product`; list markup on `/uninstall`; a label mismatch on `/sign-in`; dead links on `/sign-in` and `/url-sitemap`.
+- Existing problems outside this plan are in `debt.todo`.
+
 **Verify:** `npm run build`, `npx tsc --noEmit` and `npm run lint` in `website/` show no new failures; the snapshot compare shows no differences after the deletions.
 
 ### Phase 2 — Tokens, fonts and primitives
