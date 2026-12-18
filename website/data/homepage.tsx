@@ -20,7 +20,7 @@ export const BENEFITS: readonly IconPoint[] = [
   {
     icon: <Code2 />,
     title: "Fits your codebase",
-    text: "The advanced prompt in Pro tells your AI to reuse your components and tokens, not paste foreign CSS.",
+    text: "The advanced prompt in Pro tells your AI to match your codebase's conventions instead of pasting foreign CSS.",
   },
   {
     icon: <Images />,
@@ -59,7 +59,7 @@ export const MCP_CLIENTS: readonly IconPoint[] = [
   {
     icon: <ToolLogo name="ChatGPT" size={28} />,
     title: "ChatGPT",
-    text: "Copy the AI prompt from the extension and paste it in. No setup.",
+    text: "Copy the AI prompt from the extension and paste it in. Needs a free account, nothing to install.",
   },
   {
     icon: <ToolLogo name="Windsurf" size={28} />,

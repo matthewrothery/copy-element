@@ -14,3 +14,9 @@ Found on 2026-12-18 during the redesign. Not caused by it.
 - [ ] Signed-out visitors to `/billing` and `/account` are sent to `/sign-in?redirect=…`, but `SignInForm` reads `return_to`, so they don't come back to the page they wanted.
 - [ ] The extension saves `assetReplacementMode`, but the capture code never reads it.
 - [ ] `/features` copy has hyphens where dashes were removed ("structure-layout", "syncs to your account-so you can").
+- [ ] Topic and blog cover images are full-size PNGs (up to 1.6 MB) with no width or height. On articles they are the largest paint (about 9.6 s on simulated mobile). Convert to WebP at display size and add dimensions.
+- [ ] Some topic and blog pages have two H1s because the markdown body starts with one.
+- [ ] The noindex post `ai-coding-agents-consolidation-security-reckoning` is listed in `sitemap.xml`.
+- [ ] Home and compare pages: LCP about 2.7–2.9 s on simulated mobile, just over the 2.5 s target.
+- [ ] Pausing or scrolling away from a looping demo restarts it from the first step.
+

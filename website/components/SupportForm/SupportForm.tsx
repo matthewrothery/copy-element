@@ -25,6 +25,7 @@ export function SupportForm(): React.ReactElement {
   const [message, setMessage] = useState("");
   const [state, setState] = useState<FormState>("idle");
   const [error, setError] = useState<FormError | null>(null);
+  const [attempt, setAttempt] = useState(0);
   const loadedAtRef = useRef<number>(0);
   const [honeypot, setHoneypot] = useState("");
 
@@ -34,6 +35,8 @@ export function SupportForm(): React.ReactElement {
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>): Promise<void> {
     e.preventDefault();
+    if (state === "submitting") return;
+    setAttempt((n) => n + 1);
     const problem = findFormError(e.currentTarget);
     setError(problem);
     if (problem) return;
@@ -160,7 +163,7 @@ export function SupportForm(): React.ReactElement {
       </div>
 
       {error && (
-        <FormMessage id="sf-error" tone="error">
+        <FormMessage key={attempt} id="sf-error" tone="error">
           {error.message}
         </FormMessage>
       )}

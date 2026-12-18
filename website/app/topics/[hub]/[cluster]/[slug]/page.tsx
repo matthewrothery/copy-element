@@ -130,7 +130,7 @@ export default async function ArticlePage({
               className="topics-article-cover"
               src={article.coverImage}
               alt={article.title}
-              loading="lazy"
+              fetchPriority="high"
             />
           </div>
         )}

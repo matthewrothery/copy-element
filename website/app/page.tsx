@@ -48,7 +48,7 @@ export default function Home(): ReactElement {
             </>
           }
           subtitle="Clean. Clear. Powerful. Click any element, keep its HTML and CSS, and hand it to Claude Code, Cursor or ChatGPT."
-          hint="No signup required for your first 10 captures"
+          hint="No signup required for your first 10 saved captures"
           media={<HeroDemo />}
         />
         <LogoMarquee />

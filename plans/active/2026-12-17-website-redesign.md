@@ -245,8 +245,8 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 |---|---|---|---|
 | TASK-027 | Remove the legacy token aliases and leftover hardcoded colours. Brand logo colours stay, with a comment. Delete replaced components and unused images | ✅ | 2026-12-18 |
 | TASK-028 | Make `check-css-tokens.mjs` fail on raw colours, and chain it into `npm run build` | ✅ | 2026-12-18 |
-| TASK-029 | Lighthouse mobile on home, one article, pricing and one compare page, against PERF-001 | | |
-| TASK-030 | `code-reviewer`, accessibility and SEO reviews; update the docs listed above | | |
+| TASK-029 | Lighthouse mobile on home, one article, pricing and one compare page, against PERF-001 | ✅ | 2026-12-18 |
+| TASK-030 | `code-reviewer`, accessibility and SEO reviews; update the docs listed above | ✅ | 2026-12-18 |
 | TASK-031 | Merge `origin/master` in, check its changes to `Header` and `Footer` since the branch began, open one PR to `master`, and get explicit owner approval. Merging deploys | | |
 | TASK-032 | After deploy: check key URLs, canonicals, sitemap, sign-in and a store-click event. Watch Search Console and store clicks for 2 weeks | | |
 
@@ -294,6 +294,21 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 - `--typo-*`, `--radius*`, `--font-weight-*`, `--text*`, `--border`, `--surface` and `--accent` stay as permanent semantic tokens. Only `--bg`, `--space-N` and `--accent-hover/active` were aliases, and they are gone.
 - `FeatureTable` became `ComparisonTable` without a competitor column. `SnippetHero` became a heading above the pipeline diagram. The six compare routes share one `ComparePage`.
 - The example previews on `/`, `/product` and `/examples` use one `ExampleCard`.
+
+## Results
+
+Lighthouse mobile, local static build with gzip, simulated throttling. Before is `origin/master`, after is this branch.
+
+| Page | LCP before | LCP after | CLS before | CLS after |
+|---|---|---|---|---|
+| Home | 7.3 s | 2.9 s | 0 | 0 |
+| Compare (DivMagic) | 2.6 s | 2.7 s | 0 | 0 |
+| Pricing | 2.3 s | 2.4 s | 0 | 0 |
+| Article (capture-ui-for-claude) | 9.2 s | 9.6 s | 0.119 | 0 |
+
+Home and compare miss the 2.5 s target by a few hundred ms, and the time goes on render delay after the first paint. CSS is now inlined (`experimental.inlineCss`). The article is limited by its 1.6 MB PNG cover, which is logged in `debt.todo`.
+
+Code, accessibility and SEO reviews ran on 2026-12-18. Fixed from them: dropped image alt text, three overstated homepage lines, the toast timer, repeat form errors not announced, `aria-invalid` on sign-in and uninstall, carousel buttons losing focus at the ends, busy buttons losing focus, and the mobile menu staying open after focus leaves.
 
 ## Architect notes
 

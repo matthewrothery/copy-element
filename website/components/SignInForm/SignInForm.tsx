@@ -74,6 +74,7 @@ export function SignInForm(): React.ReactElement {
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState<{ type: "error" | "success"; text: string } | null>(null);
   const [submitting, setSubmitting] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const [googleSubmitting, setGoogleSubmitting] = useState(false);
   const [callbackURL, setCallbackURL] = useState(getCallbackUrl);
 
@@ -122,6 +123,8 @@ export function SignInForm(): React.ReactElement {
 
   async function handleMagicSubmit(e: React.FormEvent<HTMLFormElement>): Promise<void> {
     e.preventDefault();
+    if (submitting) return;
+    setAttempt((n) => n + 1);
     const trimmed = email.trim();
     const problem = findFormError(e.currentTarget);
     setMessage(problem && { type: "error", text: problem.message });
@@ -177,17 +180,18 @@ export function SignInForm(): React.ReactElement {
           onChange={(e) => setEmail(e.target.value)}
           required
           data-error="Enter your email address."
-          disabled={submitting}
+          readOnly={submitting}
           className="form__input"
           autoComplete="email"
           aria-label="Email address"
           aria-describedby={message ? "sign-in-message" : undefined}
+          aria-invalid={message?.type === "error" && email.trim() === "" ? true : undefined}
         />
-        <Button type="submit" disabled={submitting}>
+        <Button type="submit" aria-disabled={submitting}>
           {submitting ? "Sending…" : "Continue"}
         </Button>
         {message && (
-          <FormMessage id="sign-in-message" tone={message.type}>
+          <FormMessage key={attempt} id="sign-in-message" tone={message.type}>
             {message.text}
           </FormMessage>
         )}

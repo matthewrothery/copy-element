@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { ReactElement } from "react";
 import { ArrowIcon, Button } from "@/components/Button";
 import { InlineCta } from "@/components/InlineCta";
-import { Toast } from "@/components/Toast";
+import { useToast } from "@/components/Toast";
 import { convertHtmlFull, type Framework } from "@/lib/htmlToReact";
 import "./HtmlToReactConverter.css";
 
@@ -27,7 +27,7 @@ export function HtmlToReactConverter(): ReactElement {
   const [framework, setFramework] = useState<Framework>("react");
   const [convertToTailwind, setConvertToTailwind] = useState(false);
   const [addA11y, setAddA11y] = useState(false);
-  const [toast, setToast] = useState<string | null>(null);
+  const { toast, showToast } = useToast();
 
   function handleConvert(): void {
     if (!input.trim()) return;
@@ -42,11 +42,6 @@ export function HtmlToReactConverter(): ReactElement {
     }).catch(() => {
       showToast("Copy failed");
     });
-  }
-
-  function showToast(msg: string): void {
-    setToast(msg);
-    setTimeout(() => setToast(null), 2500);
   }
 
   return (
@@ -142,7 +137,7 @@ export function HtmlToReactConverter(): ReactElement {
         body="Capture UI directly from any live site. Try Element Armory, it's free."
       />
 
-      <Toast message={toast} />
+      {toast}
     </div>
   );
 }

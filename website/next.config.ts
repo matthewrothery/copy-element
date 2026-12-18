@@ -6,6 +6,8 @@ const apiProxyTarget =
 const nextConfig: NextConfig = {
   output: "export",
   turbopack: { root: process.cwd() },
+  // CSS goes into each page's HTML, so text paints without waiting for a dozen stylesheet requests.
+  experimental: { inlineCss: true },
   async rewrites() {
     return [
       { source: "/api/:path*", destination: `${apiProxyTarget}/api/:path*` },

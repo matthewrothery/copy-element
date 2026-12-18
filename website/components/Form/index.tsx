@@ -13,7 +13,7 @@ export function FormMessage({ id, tone, children }: { id?: string; tone: "error"
 
 export function SubmitButton({ busy, children }: { busy: boolean; children: ReactNode }): ReactElement {
   return (
-    <Button type="submit" disabled={busy}>
+    <Button type="submit" aria-disabled={busy}>
       {busy && <span className="spinner" aria-hidden="true" />}
       {children}
     </Button>

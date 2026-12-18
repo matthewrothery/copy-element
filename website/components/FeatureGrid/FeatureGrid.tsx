@@ -26,7 +26,7 @@ export function FeatureGrid({ title, subtitle, cards }: FeatureGridProps): React
             <h3>{card.title}</h3>
             <p>{card.description}</p>
             <div className="feature-grid__media">
-              <Image src={card.image} alt={card.imageAlt ?? ""} fill sizes="(max-width: 760px) 100vw, 500px" />
+              <Image src={card.image} alt={card.imageAlt ?? card.title} fill sizes="(max-width: 760px) 100vw, 500px" />
             </div>
           </div>
         ))}

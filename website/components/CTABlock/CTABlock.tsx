@@ -19,7 +19,7 @@ export function CTABlock({
       Capture your first component <Highlight>for free</Highlight>
     </>
   ),
-  subtitle = "It takes a click. You don't even need an account for your first 10 captures.",
+  subtitle = "It takes a click. You don't even need an account for your first 10 saved captures.",
   link = { label: "see real examples", href: "/examples" },
 }: CTABlockProps): ReactElement {
   return (

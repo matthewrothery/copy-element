@@ -24,9 +24,12 @@ export function UninstallFeedback(): React.ReactElement {
   const [comment, setComment] = useState<string>("");
   const [state, setState] = useState<FormState>("idle");
   const [error, setError] = useState("");
+  const [attempt, setAttempt] = useState(0);
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>): Promise<void> {
     e.preventDefault();
+    if (state === "submitting") return;
+    setAttempt((n) => n + 1);
     const problem = findFormError(e.currentTarget);
     setError(problem?.message ?? "");
     if (problem) return;
@@ -56,7 +59,11 @@ export function UninstallFeedback(): React.ReactElement {
 
   return (
     <form className="form" onSubmit={handleSubmit} noValidate>
-      <fieldset className="reasons" aria-describedby={error ? "uf-error" : undefined}>
+      <fieldset
+        className="reasons"
+        aria-describedby={error ? "uf-error" : undefined}
+        aria-invalid={error !== "" && reason === "" ? true : undefined}
+      >
         <legend>Why did you uninstall?</legend>
         {REASONS.map(({ value, label }) => (
           <label key={value} className="reasons__option">
@@ -88,7 +95,7 @@ export function UninstallFeedback(): React.ReactElement {
       </div>
 
       {error && (
-        <FormMessage id="uf-error" tone="error">
+        <FormMessage key={attempt} id="uf-error" tone="error">
           {error}
         </FormMessage>
       )}

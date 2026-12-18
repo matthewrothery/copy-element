@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type ReactElement, type ReactNode } from "react";
+import { useEffect, useRef, useState, type FocusEvent, type KeyboardEvent, type MouseEvent, type ReactElement, type ReactNode } from "react";
 
 const SCROLL_THRESHOLD_PX = 8;
 
@@ -31,6 +31,11 @@ export function HeaderShell({ children }: { children: ReactNode }): ReactElement
     menu.querySelector("summary")?.focus();
   }
 
+  function closeOnFocusOut(event: FocusEvent): void {
+    const menu = ref.current?.querySelector("details");
+    if (menu?.open && !menu.contains(event.relatedTarget as Node | null)) menu.open = false;
+  }
+
   function closeOnLink(event: MouseEvent): void {
     if ((event.target as Element).closest("a")) ref.current?.querySelector("details")?.removeAttribute("open");
   }
@@ -41,6 +46,7 @@ export function HeaderShell({ children }: { children: ReactNode }): ReactElement
       className={scrolled ? "header header--scrolled" : "header"}
       onKeyDown={closeOnEscape}
       onClick={closeOnLink}
+      onBlur={closeOnFocusOut}
     >
       {children}
     </header>

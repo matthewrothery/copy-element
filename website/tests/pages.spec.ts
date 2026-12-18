@@ -96,8 +96,13 @@ for (const [route, button, message] of EMPTY_FORMS) {
     await page.route(/\/(api|oauth)\//, (r) => r.fulfill({ status: 200, json: null }));
     await page.goto(route);
     await page.getByRole("button", { name: button, exact: true }).click();
-    await expect(page.locator("main [role=alert]")).toHaveText(message);
+    const alert = page.locator("main [role=alert]");
+    await expect(alert).toHaveText(message);
     expect(await page.evaluate(() => document.activeElement?.matches(":invalid"))).toBe(true);
+    // A second failed try must put a fresh alert in the page, or screen readers stay silent.
+    await alert.evaluate((node) => node.setAttribute("data-old", ""));
+    await page.getByRole("button", { name: button, exact: true }).click();
+    await expect(page.locator("main [role=alert]:not([data-old])")).toHaveText(message);
   });
 }
 
