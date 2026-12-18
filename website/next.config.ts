@@ -15,6 +15,8 @@ const devCommentRewrites =
 
 const nextConfig: NextConfig = {
   output: "export",
+  // Bottom-left belongs to the review comments toolbar.
+  devIndicators: { position: "bottom-right" },
   turbopack: { root: process.cwd() },
   // CSS goes into each page's HTML, so text paints without waiting for a dozen stylesheet requests.
   experimental: { inlineCss: true },

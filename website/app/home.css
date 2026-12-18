@@ -50,20 +50,6 @@
   color: var(--text-body);
 }
 
-.home-mcp pre {
-  --home-code-bg: var(--code-surface);
-  --home-code-text: var(--code-text);
-
-  margin: var(--spacing-12) 0 0;
-  padding: var(--spacing-16);
-  border-radius: var(--radius-md);
-  background: var(--home-code-bg);
-  color: var(--home-code-text);
-  font-family: var(--font-mono);
-  font-size: 14px;
-  overflow-x: auto;
-}
-
 .home-more {
   margin-top: var(--spacing-32);
   text-align: center;

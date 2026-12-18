@@ -3,6 +3,7 @@ import "@/styles/tokens.css";
 import "@/styles/base.css";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@/components/Analytics/Analytics";
+import { DoodleMotion } from "@/components/Doodle/DoodleMotion";
 import { PlausibleAnalytics } from "@/components/PlausibleAnalytics";
 import { fontVariables } from "@/lib/fonts";
 import { SITE_URL } from "@/lib/publicConfig";
@@ -69,6 +70,7 @@ export default function RootLayout({
         <JsonLd />
         <Analytics />
         <PlausibleAnalytics />
+        <DoodleMotion />
         {children}
       </body>
     </html>

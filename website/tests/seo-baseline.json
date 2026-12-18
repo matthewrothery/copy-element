@@ -1,7 +1,6 @@
 {
  "sitewideLinks": [
   "/",
-  "/#how",
   "/#mcp",
   "/account",
   "/blog",
@@ -350,7 +349,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 128,
+   "words": 120,
    "links": []
   },
   "/_not-found": {
@@ -366,7 +365,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 128,
+   "words": 120,
    "links": []
   },
   "/account": {
@@ -382,7 +381,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 108,
+   "words": 100,
    "links": []
   },
   "/auth/extension-callback": {
@@ -414,7 +413,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 111,
+   "words": 103,
    "links": []
   },
   "/blog": {
@@ -431,7 +430,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3246,
+   "words": 3238,
    "links": [
     "/blog/agent-infrastructure-productivity-paradox",
     "/blog/agentic-ai-builders-governance-gap",
@@ -516,7 +515,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1047,
+   "words": 1039,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -541,7 +540,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1174,
+   "words": 1166,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -568,7 +567,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1162,
+   "words": 1154,
    "links": [
     "/blog/ai-agents-autonomy-without-guardrails",
     "/blog/ai-agents-developer-role-shift-2026",
@@ -594,7 +593,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1185,
+   "words": 1177,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -618,7 +617,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 947,
+   "words": 939,
    "links": [
     "/blog/ai-agents-autonomy-without-guardrails",
     "/blog/ai-agents-developer-role-shift-2026",
@@ -645,7 +644,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1273,
+   "words": 1265,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -668,7 +667,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1300,
+   "words": 1292,
    "links": [
     "/blog/ai-agents-execution-security-gap",
     "/blog/ai-agents-workflow-infrastructure-shift",
@@ -692,7 +691,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 999,
+   "words": 991,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-security-gap-tooling",
@@ -716,7 +715,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 984,
+   "words": 976,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -740,7 +739,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1041,
+   "words": 1033,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -766,7 +765,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1011,
+   "words": 1003,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -791,7 +790,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1041,
+   "words": 1033,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -815,7 +814,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1147,
+   "words": 1139,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -842,7 +841,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 915,
+   "words": 907,
    "links": [
     "/blog/ai-agent-governance-control-planes",
     "/blog/ai-agents-developer-role-shift-2026",
@@ -868,7 +867,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 998,
+   "words": 990,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -893,7 +892,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1285,
+   "words": 1277,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -916,7 +915,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1179,
+   "words": 1171,
    "links": [
     "/blog/ai-agents-autonomy-without-guardrails",
     "/blog/ai-agents-developer-role-shift-2026",
@@ -940,7 +939,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1056,
+   "words": 1048,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -964,7 +963,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1198,
+   "words": 1190,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -990,7 +989,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1296,
+   "words": 1288,
    "links": [
     "/blog/ai-agents-autonomy-without-guardrails",
     "/blog/ai-agents-closed-loop-feedback",
@@ -1014,7 +1013,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1118,
+   "words": 1110,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1038,7 +1037,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1257,
+   "words": 1249,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1067,7 +1066,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1212,
+   "words": 1204,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1091,7 +1090,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1110,
+   "words": 1102,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1115,7 +1114,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1107,
+   "words": 1099,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1141,7 +1140,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 989,
+   "words": 981,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1166,7 +1165,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1190,
+   "words": 1182,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1190,7 +1189,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1090,
+   "words": 1082,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1215,7 +1214,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1326,
+   "words": 1318,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1238,7 +1237,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1255,
+   "words": 1247,
    "links": [
     "/blog/ai-agents-closed-loop-feedback",
     "/blog/ai-agents-developer-role-shift-2026",
@@ -1265,7 +1264,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 961,
+   "words": 953,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1288,7 +1287,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1209,
+   "words": 1201,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1312,7 +1311,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1383,
+   "words": 1375,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1337,7 +1336,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1079,
+   "words": 1071,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1360,7 +1359,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1003,
+   "words": 995,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1384,7 +1383,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1058,
+   "words": 1050,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1410,7 +1409,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1218,
+   "words": 1210,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1434,7 +1433,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1011,
+   "words": 1003,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1457,7 +1456,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1237,
+   "words": 1229,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1480,7 +1479,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1001,
+   "words": 993,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1502,7 +1501,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1266,
+   "words": 1258,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1525,7 +1524,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1187,
+   "words": 1179,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1549,7 +1548,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1279,
+   "words": 1271,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1575,7 +1574,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1073,
+   "words": 1065,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1602,7 +1601,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1110,
+   "words": 1102,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1626,7 +1625,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 875,
+   "words": 867,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1649,7 +1648,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 978,
+   "words": 970,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1674,7 +1673,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1232,
+   "words": 1224,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1700,7 +1699,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1331,
+   "words": 1323,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1724,7 +1723,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1308,
+   "words": 1300,
    "links": [
     "/blog/ai-agents-autonomy-without-guardrails",
     "/blog/ai-agents-closed-loop-feedback",
@@ -1751,7 +1750,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 958,
+   "words": 950,
    "links": [
     "/blog/ai-agents-autonomy-without-guardrails",
     "/blog/ai-agents-developer-role-shift-2026",
@@ -1777,7 +1776,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 975,
+   "words": 967,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1804,7 +1803,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1155,
+   "words": 1147,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1828,7 +1827,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1064,
+   "words": 1056,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1853,7 +1852,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1180,
+   "words": 1172,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1876,7 +1875,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1347,
+   "words": 1339,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1898,7 +1897,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1048,
+   "words": 1040,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1923,7 +1922,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1051,
+   "words": 1043,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1947,7 +1946,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1178,
+   "words": 1170,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1971,7 +1970,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1186,
+   "words": 1178,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -1993,7 +1992,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1304,
+   "words": 1296,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2018,7 +2017,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 901,
+   "words": 893,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2040,7 +2039,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1134,
+   "words": 1126,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2065,7 +2064,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1201,
+   "words": 1193,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2090,7 +2089,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1137,
+   "words": 1129,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2114,7 +2113,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1038,
+   "words": 1030,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2139,7 +2138,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1008,
+   "words": 1000,
    "links": [
     "/blog/ai-agents-developer-role-shift-2026",
     "/blog/ai-agents-execution-security-gap",
@@ -2161,7 +2160,7 @@
     "WebPage a42f5cf21244",
     "WebSite ba34e26f7a90"
    ],
-   "words": 671,
+   "words": 663,
    "links": []
   },
   "/compare/element-armory-vs-copycss": {
@@ -2179,7 +2178,7 @@
     "WebPage 6351d4ce7777",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1196,
+   "words": 1189,
    "links": []
   },
   "/compare/element-armory-vs-css-scan": {
@@ -2197,7 +2196,7 @@
     "WebPage 30d388dfd447",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1214,
+   "words": 1207,
    "links": []
   },
   "/compare/element-armory-vs-csspeeper": {
@@ -2215,7 +2214,7 @@
     "WebPage ffec66526d38",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1199,
+   "words": 1192,
    "links": []
   },
   "/compare/element-armory-vs-divmagic": {
@@ -2233,7 +2232,7 @@
     "WebPage 9d46791827da",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1136,
+   "words": 1129,
    "links": []
   },
   "/compare/element-armory-vs-snipcss": {
@@ -2251,7 +2250,7 @@
     "WebPage 272c0700deb5",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1172,
+   "words": 1165,
    "links": []
   },
   "/compare/element-armory-vs-visbug": {
@@ -2269,7 +2268,7 @@
     "WebPage fb03bfefd2eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1165,
+   "words": 1158,
    "links": []
   },
   "/cookies": {
@@ -2286,7 +2285,7 @@
     "WebPage 691eb95cd0f9",
     "WebSite ba34e26f7a90"
    ],
-   "words": 547,
+   "words": 539,
    "links": []
   },
   "/examples": {
@@ -2305,7 +2304,7 @@
     "WebPage 3e8ecab6e001",
     "WebSite ba34e26f7a90"
    ],
-   "words": 382,
+   "words": 374,
    "links": [
     "/examples/email-input-field/edit",
     "/examples/feature-card/edit",
@@ -2331,7 +2330,7 @@
     "WebPage b077053b0c36",
     "WebSite ba34e26f7a90"
    ],
-   "words": 207,
+   "words": 199,
    "links": [
     "/examples/email-input-field/edit"
    ]
@@ -2347,7 +2346,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 303,
+   "words": 295,
    "links": []
   },
   "/examples/feature-card": {
@@ -2364,7 +2363,7 @@
     "WebPage 8982b7d7b05a",
     "WebSite ba34e26f7a90"
    ],
-   "words": 205,
+   "words": 197,
    "links": [
     "/examples/feature-card/edit"
    ]
@@ -2380,7 +2379,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 274,
+   "words": 266,
    "links": []
   },
   "/examples/ghost-button-group": {
@@ -2397,7 +2396,7 @@
     "WebPage 6b56abc110f9",
     "WebSite ba34e26f7a90"
    ],
-   "words": 211,
+   "words": 203,
    "links": [
     "/examples/ghost-button-group/edit"
    ]
@@ -2413,7 +2412,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 233,
+   "words": 225,
    "links": []
   },
   "/examples/hero-section": {
@@ -2430,7 +2429,7 @@
     "WebPage dc824dbbe4e4",
     "WebSite ba34e26f7a90"
    ],
-   "words": 207,
+   "words": 199,
    "links": [
     "/examples/hero-section/edit"
    ]
@@ -2446,7 +2445,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 350,
+   "words": 342,
    "links": []
   },
   "/examples/pricing-card": {
@@ -2463,7 +2462,7 @@
     "WebPage 7c7e98cd629e",
     "WebSite ba34e26f7a90"
    ],
-   "words": 206,
+   "words": 198,
    "links": [
     "/examples/pricing-card/edit"
    ]
@@ -2479,7 +2478,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 412,
+   "words": 404,
    "links": []
   },
   "/examples/primary-button": {
@@ -2496,7 +2495,7 @@
     "WebPage a4d150dc8b40",
     "WebSite ba34e26f7a90"
    ],
-   "words": 204,
+   "words": 196,
    "links": [
     "/examples/primary-button/edit"
    ]
@@ -2512,7 +2511,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 207,
+   "words": 199,
    "links": []
   },
   "/examples/status-badge": {
@@ -2529,7 +2528,7 @@
     "WebPage 6ad74c2f053d",
     "WebSite ba34e26f7a90"
    ],
-   "words": 207,
+   "words": 199,
    "links": [
     "/examples/status-badge/edit"
    ]
@@ -2545,7 +2544,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 243,
+   "words": 235,
    "links": []
   },
   "/examples/top-nav-bar": {
@@ -2562,7 +2561,7 @@
     "WebPage 206369d33049",
     "WebSite ba34e26f7a90"
    ],
-   "words": 208,
+   "words": 200,
    "links": [
     "/examples/top-nav-bar/edit"
    ]
@@ -2578,7 +2577,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 300,
+   "words": 292,
    "links": []
   },
   "/features": {
@@ -2596,7 +2595,7 @@
     "WebPage f14e6da0d58c",
     "WebSite ba34e26f7a90"
    ],
-   "words": 763,
+   "words": 756,
    "links": []
   },
   "/": {
@@ -2614,7 +2613,7 @@
     "WebPage 2fc0ea5dc62e",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1374,
+   "words": 1372,
    "links": [
     "/blog/copy-any-website-element-and-convert-it-to-react",
     "/blog/how-to-vibe-code-beautiful-ui",
@@ -2649,7 +2648,7 @@
     "WebPage abba0aa20924",
     "WebSite ba34e26f7a90"
    ],
-   "words": 407,
+   "words": 399,
    "links": []
   },
   "/privacy": {
@@ -2666,7 +2665,7 @@
     "WebPage dcff8d94e144",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1589,
+   "words": 1581,
    "links": []
   },
   "/product": {
@@ -2684,7 +2683,7 @@
     "WebPage 183a99d4fe3a",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1027,
+   "words": 1019,
    "links": [
     "/examples/email-input-field",
     "/examples/feature-card",
@@ -2711,7 +2710,7 @@
     "WebPage f369ceec5cae",
     "WebSite ba34e26f7a90"
    ],
-   "words": 452,
+   "words": 444,
    "links": []
   },
   "/sign-in": {
@@ -2744,7 +2743,7 @@
     "WebPage 644f93bc2309",
     "WebSite ba34e26f7a90"
    ],
-   "words": 143,
+   "words": 135,
    "links": []
   },
   "/terms": {
@@ -2761,7 +2760,7 @@
     "WebPage c40559460dbd",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1834,
+   "words": 1826,
    "links": []
   },
   "/tools/html-to-react": {
@@ -2780,7 +2779,7 @@
     "WebPage 5607ab7dcb75",
     "WebSite ba34e26f7a90"
    ],
-   "words": 488,
+   "words": 481,
    "links": []
   },
   "/topics": {
@@ -2798,7 +2797,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1066,
+   "words": 1058,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-driven-frontend-workflows",
@@ -2874,7 +2873,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 244,
+   "words": 236,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
     "/topics/advanced-workflows-automation/mcp-automation"
@@ -2896,7 +2895,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 556,
+   "words": 548,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
@@ -2926,7 +2925,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2162,
+   "words": 2154,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -2955,7 +2954,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3085,
+   "words": 3077,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -2987,7 +2986,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2860,
+   "words": 2852,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -3020,7 +3019,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2777,
+   "words": 2769,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -3049,7 +3048,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1826,
+   "words": 1818,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -3077,7 +3076,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1793,
+   "words": 1785,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -3113,7 +3112,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2153,
+   "words": 2145,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -3151,7 +3150,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2987,
+   "words": 2979,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev",
@@ -3181,7 +3180,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 448,
+   "words": 440,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
@@ -3210,7 +3209,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1940,
+   "words": 1932,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/mcp-automation",
@@ -3239,7 +3238,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3120,
+   "words": 3112,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
@@ -3270,7 +3269,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3064,
+   "words": 3056,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
@@ -3300,7 +3299,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2961,
+   "words": 2953,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
@@ -3330,7 +3329,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2286,
+   "words": 2278,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/mcp-automation",
@@ -3359,7 +3358,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3116,
+   "words": 3108,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
@@ -3389,7 +3388,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3142,
+   "words": 3134,
    "links": [
     "/topics/advanced-workflows-automation",
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
@@ -3420,7 +3419,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 469,
+   "words": 461,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
     "/topics/ai-coding-workflows/claude-code-workflows",
@@ -3445,7 +3444,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 624,
+   "words": 616,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -3475,7 +3474,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2276,
+   "words": 2268,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3505,7 +3504,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3165,
+   "words": 3157,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3536,7 +3535,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3300,
+   "words": 3292,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3567,7 +3566,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3042,
+   "words": 3034,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3597,7 +3596,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3010,
+   "words": 3002,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3626,7 +3625,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3128,
+   "words": 3120,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3656,7 +3655,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2500,
+   "words": 2492,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3685,7 +3684,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2488,
+   "words": 2480,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui",
@@ -3713,7 +3712,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 399,
+   "words": 391,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude",
@@ -3738,7 +3737,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2288,
+   "words": 2280,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/claude-code-workflows",
@@ -3763,7 +3762,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3265,
+   "words": 3257,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -3791,7 +3790,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1066,
+   "words": 1058,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -3819,7 +3818,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 514,
+   "words": 506,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
@@ -3846,7 +3845,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2130,
+   "words": 2122,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/cursor-workflows",
@@ -3873,7 +3872,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3482,
+   "words": 3474,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -3902,7 +3901,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2849,
+   "words": 2841,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -3930,7 +3929,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2083,
+   "words": 2075,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/cursor-workflows",
@@ -3957,7 +3956,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2070,
+   "words": 2062,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -3988,7 +3987,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 348,
+   "words": 340,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ui-for-ai-coding/ai-coding-with-real-components",
@@ -4014,7 +4013,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3039,
+   "words": 3031,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/prompt-for-react-components",
@@ -4044,7 +4043,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3095,
+   "words": 3087,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -4075,7 +4074,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2315,
+   "words": 2307,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ui-for-ai-coding",
@@ -4101,7 +4100,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2418,
+   "words": 2410,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ui-for-ai-coding",
@@ -4127,7 +4126,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 289,
+   "words": 281,
    "links": [
     "/topics/chrome-extension-use-cases/developer-productivity",
     "/topics/chrome-extension-use-cases/no-code-low-code"
@@ -4149,7 +4148,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 464,
+   "words": 456,
    "links": [
     "/topics/chrome-extension-use-cases",
     "/topics/chrome-extension-use-cases/developer-productivity/developer-workflow-optimization",
@@ -4178,7 +4177,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2888,
+   "words": 2880,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/use-ui-with-claude-code",
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
@@ -4207,7 +4206,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2038,
+   "words": 2030,
    "links": [
     "/topics/chrome-extension-use-cases",
     "/topics/chrome-extension-use-cases/developer-productivity",
@@ -4235,7 +4234,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2263,
+   "words": 2255,
    "links": [
     "/topics/chrome-extension-use-cases",
     "/topics/chrome-extension-use-cases/developer-productivity",
@@ -4263,7 +4262,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2690,
+   "words": 2682,
    "links": [
     "/topics/chrome-extension-use-cases",
     "/topics/chrome-extension-use-cases/developer-productivity",
@@ -4291,7 +4290,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2909,
+   "words": 2901,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -4321,7 +4320,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2918,
+   "words": 2910,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/chrome-extension-use-cases",
@@ -4354,7 +4353,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3062,
+   "words": 3054,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/chrome-extension-use-cases",
@@ -4383,7 +4382,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 425,
+   "words": 417,
    "links": [
     "/topics/chrome-extension-use-cases",
     "/topics/chrome-extension-use-cases/no-code-low-code/build-ui-without-code",
@@ -4411,7 +4410,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3097,
+   "words": 3089,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/chrome-extension-use-cases",
@@ -4443,7 +4442,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3384,
+   "words": 3376,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/chrome-extension-use-cases",
@@ -4474,7 +4473,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1853,
+   "words": 1845,
    "links": [
     "/topics/chrome-extension-use-cases",
     "/topics/chrome-extension-use-cases/no-code-low-code",
@@ -4503,7 +4502,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3135,
+   "words": 3127,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
     "/topics/chrome-extension-use-cases",
@@ -4534,7 +4533,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3006,
+   "words": 2998,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/chrome-extension-use-cases",
@@ -4564,7 +4563,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1888,
+   "words": 1880,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude",
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
@@ -4595,7 +4594,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 261,
+   "words": 253,
    "links": [
     "/topics/component-reuse-libraries/design-system-extraction",
     "/topics/component-reuse-libraries/snippet-libraries"
@@ -4617,7 +4616,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 338,
+   "words": 330,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/design-system-extraction/build-scalable-ui-systems",
@@ -4643,7 +4642,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2151,
+   "words": 2143,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/design-system-extraction",
@@ -4669,7 +4668,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2179,
+   "words": 2171,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/design-system-extraction",
@@ -4695,7 +4694,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3277,
+   "words": 3269,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -4723,7 +4722,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3103,
+   "words": 3095,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries",
@@ -4754,7 +4753,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 641,
+   "words": 633,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries/build-personal-ui-library",
@@ -4787,7 +4786,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3309,
+   "words": 3301,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -4817,7 +4816,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1926,
+   "words": 1918,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -4845,7 +4844,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2144,
+   "words": 2136,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
@@ -4876,7 +4875,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2711,
+   "words": 2703,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -4906,7 +4905,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3103,
+   "words": 3095,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/component-reuse-libraries",
@@ -4936,7 +4935,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2723,
+   "words": 2715,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -4964,7 +4963,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3160,
+   "words": 3152,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -4994,7 +4993,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3391,
+   "words": 3383,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -5024,7 +5023,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2966,
+   "words": 2958,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -5053,7 +5052,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2169,
+   "words": 2161,
    "links": [
     "/topics/component-reuse-libraries",
     "/topics/component-reuse-libraries/snippet-libraries",
@@ -5082,7 +5081,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3124,
+   "words": 3116,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/component-reuse-libraries",
@@ -5111,7 +5110,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 508,
+   "words": 500,
    "links": [
     "/topics/copy-ui-from-websites/copy-css-from-website",
     "/topics/copy-ui-from-websites/copy-html-css-together",
@@ -5140,7 +5139,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 553,
+   "words": 545,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-from-live-site",
@@ -5169,7 +5168,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3629,
+   "words": 3621,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website",
@@ -5199,7 +5198,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3168,
+   "words": 3160,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -5235,7 +5234,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3145,
+   "words": 3137,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website",
@@ -5265,7 +5264,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2060,
+   "words": 2052,
    "links": [
     "/topics/ai-coding-workflows",
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
@@ -5294,7 +5293,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3567,
+   "words": 3559,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -5324,7 +5323,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2025,
+   "words": 2017,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
     "/topics/copy-ui-from-websites",
@@ -5352,7 +5351,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 481,
+   "words": 473,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-css-together/clone-element-with-styles",
@@ -5382,7 +5381,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1923,
+   "words": 1915,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-css-together",
@@ -5411,7 +5410,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2755,
+   "words": 2747,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-styles-quickly",
@@ -5440,7 +5439,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3313,
+   "words": 3305,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -5472,7 +5471,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3174,
+   "words": 3166,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/how-to-copy-css-from-any-website",
@@ -5502,7 +5501,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2182,
+   "words": 2174,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -5530,7 +5529,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3071,
+   "words": 3063,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-from-live-site",
@@ -5563,7 +5562,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2976,
+   "words": 2968,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -5593,7 +5592,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3118,
+   "words": 3110,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -5625,7 +5624,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 578,
+   "words": 570,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-from-website/copy-clean-html-structure",
@@ -5654,7 +5653,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1621,
+   "words": 1613,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-from-website",
@@ -5682,7 +5681,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2992,
+   "words": 2984,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-css-together/copy-html-and-css-from-website",
@@ -5711,7 +5710,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3535,
+   "words": 3527,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -5740,7 +5739,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2156,
+   "words": 2148,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/how-to-copy-css-from-any-website",
@@ -5770,7 +5769,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3166,
+   "words": 3158,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-css-together/copy-production-ready-ui",
@@ -5800,7 +5799,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1995,
+   "words": 1987,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui/prompt-for-react-components",
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
@@ -5828,7 +5827,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2255,
+   "words": 2247,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
     "/topics/copy-ui-from-websites",
@@ -5858,7 +5857,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 414,
+   "words": 406,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-responsive-ui/copy-adaptive-ui-components",
@@ -5886,7 +5885,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3195,
+   "words": 3187,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-scalable-ui-systems",
@@ -5917,7 +5916,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3042,
+   "words": 3034,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-system-from-css",
@@ -5947,7 +5946,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1919,
+   "words": 1911,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-responsive-ui",
@@ -5975,7 +5974,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3439,
+   "words": 3431,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-responsive-ui",
@@ -6004,7 +6003,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3071,
+   "words": 3063,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6035,7 +6034,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2072,
+   "words": 2064,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6062,7 +6061,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 285,
+   "words": 277,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-ui-components/copy-hero-section-from-website",
@@ -6088,7 +6087,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3104,
+   "words": 3096,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6120,7 +6119,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3214,
+   "words": 3206,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6152,7 +6151,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3049,
+   "words": 3041,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6183,7 +6182,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 284,
+   "words": 276,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-ui-without-devtools/copy-design-from-browser",
@@ -6209,7 +6208,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3381,
+   "words": 3373,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6239,7 +6238,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2296,
+   "words": 2288,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/use-ui-with-claude-code",
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
@@ -6270,7 +6269,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2606,
+   "words": 2598,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-from-live-site",
@@ -6300,7 +6299,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 326,
+   "words": 318,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-website-design/clone-website-ui-legally",
@@ -6326,7 +6325,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2210,
+   "words": 2202,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-html-from-website/copy-html-of-element-chrome",
@@ -6354,7 +6353,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3698,
+   "words": 3690,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-system-from-css",
@@ -6385,7 +6384,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3471,
+   "words": 3463,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6418,7 +6417,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2824,
+   "words": 2816,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6449,7 +6448,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 391,
+   "words": 383,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/extract-css-from-elements/copy-inline-styles-from-element",
@@ -6477,7 +6476,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3157,
+   "words": 3149,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-from-live-site",
@@ -6509,7 +6508,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3070,
+   "words": 3062,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6539,7 +6538,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3170,
+   "words": 3162,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-system-from-css",
@@ -6571,7 +6570,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3103,
+   "words": 3095,
    "links": [
     "/topics/component-reuse-libraries/design-system-extraction/build-system-from-css",
     "/topics/copy-ui-from-websites",
@@ -6601,7 +6600,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3103,
+   "words": 3095,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-from-website-chrome",
@@ -6633,7 +6632,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3340,
+   "words": 3332,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites",
@@ -6662,7 +6661,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 277,
+   "words": 269,
    "links": [
     "/topics/inspecting-debugging-css/devtools-alternatives",
     "/topics/inspecting-debugging-css/understanding-css"
@@ -6685,7 +6684,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 903,
+   "words": 895,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-without-devtools",
@@ -6720,7 +6719,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2932,
+   "words": 2924,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/inspecting-debugging-css",
@@ -6751,7 +6750,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 668,
+   "words": 660,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/use-ui-with-claude-code",
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
@@ -6781,7 +6780,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3076,
+   "words": 3068,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives",
@@ -6811,7 +6810,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2759,
+   "words": 2751,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives",
@@ -6843,7 +6842,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 694,
+   "words": 686,
    "links": [
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-without-devtools",
     "/topics/copy-ui-from-websites/copy-ui-without-devtools/copy-html-without-inspect-element",
@@ -6871,7 +6870,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2562,
+   "words": 2554,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-from-live-site",
@@ -6903,7 +6902,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2762,
+   "words": 2754,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives",
@@ -6932,7 +6931,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3433,
+   "words": 3425,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives",
@@ -6962,7 +6961,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3073,
+   "words": 3065,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives",
@@ -6991,7 +6990,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 440,
+   "words": 432,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/understanding-css/css-inheritance-explained",
@@ -7020,7 +7019,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3024,
+   "words": 3016,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-styles-quickly",
@@ -7049,7 +7048,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1911,
+   "words": 1903,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives/css-debugging-tools",
@@ -7078,7 +7077,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2990,
+   "words": 2982,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives/debug-css-faster",
@@ -7107,7 +7106,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3258,
+   "words": 3250,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/component-reuse-libraries/design-system-extraction/build-scalable-ui-systems",
@@ -7138,7 +7137,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3267,
+   "words": 3259,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/inspecting-debugging-css",
@@ -7168,7 +7167,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2372,
+   "words": 2364,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/understanding-css",
@@ -7196,7 +7195,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1961,
+   "words": 1953,
    "links": [
     "/topics/inspecting-debugging-css",
     "/topics/inspecting-debugging-css/devtools-alternatives/css-debugging-tools",
@@ -7224,7 +7223,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 238,
+   "words": 230,
    "links": [
     "/topics/landing-page-saas-ui/landing-pages",
     "/topics/landing-page-saas-ui/saas-ui"
@@ -7246,7 +7245,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 376,
+   "words": 368,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/landing-pages/best-saas-landing-page-designs",
@@ -7273,7 +7272,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3511,
+   "words": 3503,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/landing-pages",
@@ -7301,7 +7300,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2126,
+   "words": 2118,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/landing-pages",
@@ -7328,7 +7327,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3226,
+   "words": 3218,
    "links": [
     "/topics/copy-ui-from-websites/copy-website-design/copy-landing-page-design",
     "/topics/landing-page-saas-ui",
@@ -7356,7 +7355,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3101,
+   "words": 3093,
    "links": [
     "/topics/copy-ui-from-websites/copy-website-design/copy-landing-page-design",
     "/topics/landing-page-saas-ui",
@@ -7385,7 +7384,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1906,
+   "words": 1898,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/landing-pages",
@@ -7411,7 +7410,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 428,
+   "words": 420,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/saas-ui/build-saas-ui-fast",
@@ -7439,7 +7438,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2948,
+   "words": 2940,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -7468,7 +7467,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1910,
+   "words": 1902,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/landing-page-saas-ui",
@@ -7497,7 +7496,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3084,
+   "words": 3076,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-scalable-ui-systems",
@@ -7526,7 +7525,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2214,
+   "words": 2206,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/saas-ui",
@@ -7554,7 +7553,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2158,
+   "words": 2150,
    "links": [
     "/topics/landing-page-saas-ui",
     "/topics/landing-page-saas-ui/saas-ui",
@@ -7582,7 +7581,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2887,
+   "words": 2879,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
@@ -7612,7 +7611,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 392,
+   "words": 384,
    "links": [
     "/topics/tool-alternatives/css-scan-alternative",
     "/topics/tool-alternatives/divmagic-alternative",
@@ -7637,7 +7636,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 416,
+   "words": 408,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/css-scan-alternative/css-scan-alternative",
@@ -7662,7 +7661,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1988,
+   "words": 1980,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
@@ -7692,7 +7691,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1472,
+   "words": 1464,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude",
@@ -7726,7 +7725,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3439,
+   "words": 3431,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/css-scan-alternative",
@@ -7755,7 +7754,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 464,
+   "words": 456,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/divmagic-alternative/divmagic-alternative",
@@ -7781,7 +7780,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2011,
+   "words": 2003,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/prompt-for-react-components",
@@ -7811,7 +7810,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1727,
+   "words": 1719,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude",
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
@@ -7841,7 +7840,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1754,
+   "words": 1746,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-scalable-ui-systems",
@@ -7872,7 +7871,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3041,
+   "words": 3033,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/tool-alternatives",
@@ -7899,7 +7898,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 330,
+   "words": 322,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/general-alternatives/best-css-extractor-chrome-extension",
@@ -7925,7 +7924,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1586,
+   "words": 1578,
    "links": [
     "/topics/copy-ui-from-websites/copy-html-css-together/copy-html-and-css-from-website",
     "/topics/tool-alternatives",
@@ -7952,7 +7951,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2879,
+   "words": 2871,
    "links": [
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-without-devtools",
     "/topics/copy-ui-from-websites/copy-html-css-together/copy-full-component-from-website",
@@ -7982,7 +7981,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1698,
+   "words": 1690,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/tool-alternatives",
@@ -8009,7 +8008,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2144,
+   "words": 2136,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/general-alternatives",
@@ -8034,7 +8033,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 260,
+   "words": 252,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/snipcss-alternative/snipcss-for-developers",
@@ -8059,7 +8058,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2991,
+   "words": 2983,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-without-devtools",
@@ -8088,7 +8087,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3037,
+   "words": 3029,
    "links": [
     "/topics/tool-alternatives",
     "/topics/tool-alternatives/divmagic-alternative/divmagic-alternative",
@@ -8118,7 +8117,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2495,
+   "words": 2487,
    "links": [
     "/topics/copy-ui-from-websites/copy-html-css-together/copy-html-and-css-from-website",
     "/topics/tool-alternatives",
@@ -8148,7 +8147,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 459,
+   "words": 451,
    "links": [
     "/topics/ui-development-without-design-skills/copy-vs-design",
     "/topics/ui-development-without-design-skills/for-non-designers",
@@ -8172,7 +8171,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 548,
+   "words": 540,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/copy-vs-design/copying-ui-legally",
@@ -8200,7 +8199,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2334,
+   "words": 2326,
    "links": [
     "/topics/copy-ui-from-websites",
     "/topics/copy-ui-from-websites/copy-css-from-website/copy-css-without-devtools",
@@ -8232,7 +8231,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3173,
+   "words": 3165,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/copy-vs-design",
@@ -8263,7 +8262,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3002,
+   "words": 2994,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/copy-vs-design",
@@ -8293,7 +8292,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3269,
+   "words": 3261,
    "links": [
     "/topics/copy-ui-from-websites/copy-website-design/clone-website-ui-legally",
     "/topics/ui-development-without-design-skills",
@@ -8324,7 +8323,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2263,
+   "words": 2255,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
     "/topics/component-reuse-libraries/snippet-libraries/cursor-component-reuse",
@@ -8356,7 +8355,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2989,
+   "words": 2981,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
     "/topics/ui-development-without-design-skills",
@@ -8385,7 +8384,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 306,
+   "words": 298,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/for-non-designers/developer-friendly-design-tips",
@@ -8412,7 +8411,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3406,
+   "words": 3398,
    "links": [
     "/topics/landing-page-saas-ui/landing-pages/copy-landing-page-ui",
     "/topics/landing-page-saas-ui/saas-ui/saas-ui-best-practices",
@@ -8441,7 +8440,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3201,
+   "words": 3193,
    "links": [
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
     "/topics/component-reuse-libraries/design-system-extraction/build-scalable-ui-systems",
@@ -8475,7 +8474,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2041,
+   "words": 2033,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/for-non-designers",
@@ -8501,7 +8500,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3309,
+   "words": 3301,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/for-non-designers",
@@ -8530,7 +8529,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 652,
+   "words": 644,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/vibe-coding/build-ui-with-intuition",
@@ -8560,7 +8559,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2887,
+   "words": 2879,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
     "/topics/ui-development-without-design-skills",
@@ -8589,7 +8588,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1147,
+   "words": 1139,
    "links": [
     "/topics/ai-coding-workflows/claude-code-workflows/use-ui-with-claude-code",
     "/topics/ai-coding-workflows/cursor-workflows/use-ui-with-cursor-ai",
@@ -8619,7 +8618,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2070,
+   "words": 2062,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
     "/topics/ai-coding-workflows/ai-prompting-for-ui/prompt-for-react-components",
@@ -8649,7 +8648,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3053,
+   "words": 3045,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/copy-vs-design/copying-ui-legally",
@@ -8678,7 +8677,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3266,
+   "words": 3258,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -8709,7 +8708,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3345,
+   "words": 3337,
    "links": [
     "/topics/ai-coding-workflows/cursor-workflows/build-ui-faster-with-cursor",
     "/topics/ai-coding-workflows/ui-for-ai-coding/capture-ui-for-ai-coding",
@@ -8741,7 +8740,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2290,
+   "words": 2282,
    "links": [
     "/topics/ui-development-without-design-skills",
     "/topics/ui-development-without-design-skills/vibe-coding",
@@ -8769,7 +8768,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2142,
+   "words": 2134,
    "links": [
     "/topics/ai-coding-workflows/ai-prompting-for-ui/best-prompts-for-ui-generation",
     "/topics/ai-coding-workflows/cursor-workflows",
@@ -8799,7 +8798,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 253,
+   "words": 245,
    "links": [
     "/topics/ui-patterns-reverse-engineering/reverse-engineering-ui",
     "/topics/ui-patterns-reverse-engineering/ui-patterns"
@@ -8821,7 +8820,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 265,
+   "words": 257,
    "links": [
     "/topics/ui-patterns-reverse-engineering",
     "/topics/ui-patterns-reverse-engineering/reverse-engineering-ui/break-down-ui-components",
@@ -8845,7 +8844,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2129,
+   "words": 2121,
    "links": [
     "/topics/ui-patterns-reverse-engineering",
     "/topics/ui-patterns-reverse-engineering/reverse-engineering-ui",
@@ -8869,7 +8868,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3407,
+   "words": 3399,
    "links": [
     "/topics/ui-development-without-design-skills/copy-vs-design/should-you-copy-ui-or-design",
     "/topics/ui-development-without-design-skills/copy-vs-design/when-to-copy-ui",
@@ -8899,7 +8898,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 410,
+   "words": 402,
    "links": [
     "/topics/ui-patterns-reverse-engineering",
     "/topics/ui-patterns-reverse-engineering/ui-patterns/best-website-ui-patterns",
@@ -8928,7 +8927,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 2941,
+   "words": 2933,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-driven-frontend-workflows",
     "/topics/component-reuse-libraries/design-system-extraction/build-system-from-css",
@@ -8957,7 +8956,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3182,
+   "words": 3174,
    "links": [
     "/topics/landing-page-saas-ui/saas-ui/dashboard-layout-examples",
     "/topics/ui-patterns-reverse-engineering",
@@ -8987,7 +8986,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3172,
+   "words": 3164,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-driven-frontend-workflows",
     "/topics/landing-page-saas-ui/saas-ui/dashboard-layout-examples",
@@ -9016,7 +9015,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3070,
+   "words": 3062,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
     "/topics/ui-patterns-reverse-engineering",
@@ -9047,7 +9046,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3277,
+   "words": 3269,
    "links": [
     "/topics/advanced-workflows-automation/future-of-frontend-dev/ai-and-design-systems",
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
@@ -9079,7 +9078,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 3160,
+   "words": 3152,
    "links": [
     "/topics/advanced-workflows-automation/mcp-automation/ai-automation-for-frontend",
     "/topics/component-reuse-libraries/design-system-extraction/build-system-from-css",
@@ -9108,7 +9107,7 @@
     "SoftwareApplication 633f3df095eb",
     "WebSite ba34e26f7a90"
    ],
-   "words": 163,
+   "words": 155,
    "links": []
   },
   "/url-sitemap": {
@@ -9125,7 +9124,7 @@
     "WebPage bd5a0fd55e42",
     "WebSite ba34e26f7a90"
    ],
-   "words": 1746,
+   "words": 1738,
    "links": [
     "/billing",
     "/compare/element-armory-vs-csspeeper",

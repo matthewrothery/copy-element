@@ -29,11 +29,11 @@
 }
 
 /* WebsiteConstraint: decorative motion is longer than interface motion, but stops within 5 seconds (WCAG 2.2.2). */
-.doodle--bob {
+.doodle--bob.is-playing {
   animation: doodle-bob 4s ease-in-out 1;
 }
 
-.doodle--twinkle {
+.doodle--twinkle.is-playing {
   animation: doodle-twinkle 2.4s ease-in-out 2;
 }
 

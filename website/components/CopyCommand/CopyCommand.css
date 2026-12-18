@@ -1,0 +1,58 @@
+.copy-command {
+  --copy-command-bg: var(--code-surface);
+  --copy-command-text: var(--code-text);
+  --copy-command-hover: var(--accent);
+
+  display: flex;
+  align-items: center;
+  margin-top: var(--spacing-12);
+  border-radius: var(--radius-md);
+  background: var(--copy-command-bg);
+  color: var(--copy-command-text);
+  cursor: copy;
+}
+
+.copy-command__code {
+  flex: 1;
+  min-width: 0;
+  padding: var(--spacing-16);
+  padding-right: 0;
+  margin: 0;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.copy-command__button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  margin: 0 var(--spacing-8);
+  padding: 0 var(--spacing-12);
+  border-radius: var(--radius-sm);
+  background: none;
+  color: inherit;
+  font-size: var(--typo-label);
+  opacity: 0.8;
+  transition: opacity var(--motion-fast), color var(--motion-fast);
+}
+
+.copy-command__button svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.copy-command:hover .copy-command__button,
+.copy-command__button:focus-visible {
+  opacity: 1;
+}
+
+.copy-command__button:hover {
+  color: var(--copy-command-hover);
+}

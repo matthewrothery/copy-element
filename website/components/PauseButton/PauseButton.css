@@ -1,22 +1,40 @@
 .pause-button {
+  --pause-button-bg: var(--surface);
+  --pause-button-line: var(--border);
   --pause-button-text: var(--text-muted);
 
+  position: absolute;
+  right: var(--spacing-12);
+  bottom: var(--spacing-12);
+  z-index: 2;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 32px;
-  padding: 0 var(--spacing-12);
-  border-radius: var(--radius-pill);
-  background: none;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--pause-button-line);
+  border-radius: 50%;
+  background: var(--pause-button-bg);
   color: var(--pause-button-text);
-  font-size: var(--typo-label);
-  transition: color var(--motion-fast), background var(--motion-fast);
+  opacity: 0;
+  transition: opacity var(--motion-fast), color var(--motion-fast);
+}
+
+.has-pause:hover .pause-button,
+.pause-button:focus-visible,
+.pause-button[aria-label^="Play"] {
+  opacity: 1;
 }
 
 .pause-button:hover {
   --pause-button-text: var(--text);
+}
 
-  background: var(--surface-alt);
+/* No hover on touch screens: keep it visible so it can still be found. */
+@media (hover: none) {
+  .pause-button {
+    opacity: 1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

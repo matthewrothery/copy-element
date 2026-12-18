@@ -2,7 +2,10 @@
 .carousel {
   --carousel-edge: max(var(--gutter), calc((100vw - var(--content-max-width)) / 2 + var(--gutter)));
   --carousel-line: var(--border);
-  --carousel-progress: var(--accent);
+  --carousel-thumb: var(--text);
+  --carousel-button-bg: var(--surface);
+  --carousel-button-hover-bg: var(--text);
+  --carousel-button-hover-text: var(--surface);
 }
 
 .carousel-track {
@@ -24,22 +27,51 @@
 .carousel-track.is-dragging {
   cursor: grabbing;
   user-select: none;
+  scroll-behavior: auto;
 }
 
 .carousel.snap .carousel-track {
   scroll-snap-type: x mandatory;
 }
 
+/* Snapping fights a mouse drag; it snaps again on the next scroll. */
+.carousel.snap .carousel-track.is-dragging {
+  scroll-snap-type: none;
+}
+
 .carousel.snap .carousel-track > * {
   scroll-snap-align: start;
 }
 
+/* Previews are pictures here: let presses reach the track so they can be dragged. */
+.carousel-track iframe {
+  pointer-events: none;
+}
+
+/* Scroll indicator on the left, arrows on the right, both on the page column. */
 .carousel-controls {
   display: flex;
   align-items: center;
-  justify-content: center;
   gap: var(--spacing-24);
-  margin-top: var(--spacing-12);
+  margin-top: var(--spacing-16);
+}
+
+.carousel-indicator {
+  position: relative;
+  flex: 1;
+  height: 2px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--carousel-line);
+}
+
+.carousel-indicator__thumb {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: inherit;
+  background: var(--carousel-thumb);
+  transition: left var(--motion-fast);
 }
 
 .carousel-navigation {
@@ -55,13 +87,14 @@
   height: 44px;
   border: 1px solid var(--carousel-line);
   border-radius: 50%;
-  background: var(--surface);
-  transition: background var(--motion-fast);
+  background: var(--carousel-button-bg);
+  color: var(--carousel-thumb);
+  transition: background var(--motion-fast), color var(--motion-fast), border-color var(--motion-fast);
 }
 
 .carousel-nav-button svg {
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
   fill: none;
   stroke: currentColor;
   stroke-width: 2;
@@ -70,7 +103,9 @@
 }
 
 .carousel-nav-button:hover:not([aria-disabled="true"]) {
-  background: var(--surface-alt);
+  border-color: var(--carousel-button-hover-bg);
+  background: var(--carousel-button-hover-bg);
+  color: var(--carousel-button-hover-text);
 }
 
 .carousel-nav-button:focus-visible {
@@ -78,26 +113,6 @@
 }
 
 .carousel-nav-button[aria-disabled="true"] {
-  opacity: 0.4;
+  opacity: 0.35;
   cursor: not-allowed;
-}
-
-.carousel-progress {
-  flex: 0 1 420px;
-}
-
-.carousel-progress-track {
-  height: 2px;
-  background: var(--carousel-line);
-}
-
-.carousel-progress-thumb {
-  height: 100%;
-  background: var(--carousel-progress);
-}
-
-@media (max-width: 480px) {
-  .carousel-progress {
-    display: none;
-  }
 }

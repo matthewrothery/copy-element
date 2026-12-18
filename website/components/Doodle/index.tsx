@@ -5,7 +5,7 @@ import "./Doodle.css";
 type DoodleProps = {
   shape: DoodleShape;
   width: number;
-  /** Plays once on load, then rests. Static under reduced motion. */
+  /** Plays each time it scrolls into view (see DoodleMotion), then rests. Static under reduced motion. */
   motion?: "bob" | "twinkle";
   tone?: "ink" | "accent" | "faint";
   className?: string;

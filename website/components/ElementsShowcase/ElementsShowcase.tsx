@@ -15,7 +15,7 @@ export function ElementsShowcase({ title, subtitle }: ElementsShowcaseProps): Re
   return (
     <div className="elements-showcase">
       <SectionHeading title={title} subtitle={subtitle} />
-      <Carousel ariaLabel="Example components">
+      <Carousel ariaLabel="Example components" snap>
         {EXAMPLES.map((example) => (
           <ExampleCard key={example.id} example={example} href={`/examples/${example.id}`} />
         ))}

@@ -64,7 +64,7 @@ function Popup({ captured }: { captured: boolean }): ReactElement {
 export function HeroDemo(): ReactElement {
   const { ref, step, paused, togglePaused } = useDemoTimeline(STEPS, LOOP_MS);
   return (
-    <div className="hero-demo" ref={ref}>
+    <div className="hero-demo has-pause" ref={ref}>
       <p className="visually-hidden">
         Demo: a signup form is clicked on a website and saved to the Element Armory library. Claude Code then loads the
         capture and creates a SignupForm component from it.

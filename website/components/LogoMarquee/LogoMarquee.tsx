@@ -23,7 +23,7 @@ function LogoRow({ copy = false }: { copy?: boolean }): ReactElement {
 export function LogoMarquee(): ReactElement {
   const [paused, setPaused] = useState(false);
   return (
-    <div className="logo-marquee">
+    <div className="logo-marquee has-pause">
       <p className="logo-marquee__title">Works with the AI tools you already use</p>
       <div className="logo-marquee__window">
         <div className="logo-marquee__track" data-paused={paused || undefined}>

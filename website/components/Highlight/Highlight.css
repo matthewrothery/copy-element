@@ -1,15 +1,19 @@
 .highlight {
+  --highlight-color: var(--accent);
+
   position: relative;
   white-space: nowrap;
 }
 
+/* A hand-drawn stroke: the SVG is only a mask, so the colour comes from the token. */
 .highlight::after {
   content: "";
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0.02em;
-  height: 0.09em;
-  border-radius: var(--radius-pill);
-  background: var(--accent);
+  left: -0.04em;
+  right: -0.04em;
+  bottom: -0.1em;
+  height: 0.22em;
+  background: var(--highlight-color);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 9.5C38 4.5 70 11 104 7.5S168 3 197 6.5' fill='none' stroke='%23000' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
 }

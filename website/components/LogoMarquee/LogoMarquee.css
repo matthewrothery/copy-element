@@ -20,7 +20,7 @@
   mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
 }
 
-/* WebsiteConstraint: ambient motion, longer than interface motion, with a visible pause button (WCAG 2.2.2). */
+/* WebsiteConstraint: ambient motion, longer than interface motion, with a pause button (WCAG 2.2.2). */
 .logo-marquee__track {
   display: flex;
   width: max-content;

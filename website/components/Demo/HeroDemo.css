@@ -2,10 +2,8 @@
   --hero-demo-accent: var(--accent);
   --hero-demo-line: var(--border);
   --hero-demo-muted: var(--text-muted);
-}
 
-.hero-demo .pause-button {
-  margin-top: var(--spacing-8);
+  position: relative;
 }
 
 .hero-demo__body {

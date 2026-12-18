@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactElement } from "react";
+import { CopyCommand } from "@/components/CopyCommand";
 import { CTABlock } from "@/components/CTABlock";
 import { CompareDemo, HeroDemo, InspectorDemo, LibraryDemo } from "@/components/Demo";
 import { Doodle } from "@/components/Doodle";
@@ -126,17 +127,15 @@ export default function Home(): ReactElement {
             subtitle="Use the same capture in your terminal, your editor or a chat window. Set it up once."
             art={
               <>
-                <Doodle shape="bot" width={96} />
-                <Doodle shape="bubble" width={110} motion="bob" />
+                <Doodle shape="bot" width={96} motion="bob" />
+                <Doodle shape="bubble" width={110} motion="bob" style={{ animationDelay: "0.4s" }} />
               </>
             }
           />
           <IconPoints points={MCP_CLIENTS} />
           <div className="home-mcp">
             <p>Connect Claude Code with one command. MCP needs a free account, which includes 10 requests a month.</p>
-            <pre tabIndex={0} aria-label="Command to add the MCP server to Claude Code">
-              <code>{MCP_COMMAND}</code>
-            </pre>
+            <CopyCommand command={MCP_COMMAND} label="Command to add the MCP server to Claude Code" />
           </div>
         </Section>
 

@@ -22,7 +22,7 @@ export function FeaturedContent({ items }: FeaturedContentProps): React.ReactEle
         title="Guides and articles"
         subtitle="Practical resources on capturing UI, vibe coding, and building with AI tools."
       />
-      <Carousel ariaLabel="Featured guides and articles" snap showProgress>
+      <Carousel ariaLabel="Featured guides and articles" snap>
         {items.map((item) => (
           <Link key={item.href} href={item.href} className="featured-card">
             {/* eslint-disable-next-line @next/next/no-img-element */}
