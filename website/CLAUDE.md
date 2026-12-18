@@ -66,6 +66,10 @@ Each page renders `<Header />`, `<main id="main">`, `<Footer />` as siblings. Th
 
 `npm run build` fails on raw colours and undefined tokens in CSS. Allow a brand colour with `/* raw-color: reason */` on the same line. `README.md` lists the SEO and page checks to run after a UI change.
 
+### Local Dev Server
+
+Whenever you run the site locally (development, preview or testing), start `npm run comments` alongside `npm run dev`, so the user can pin review comments (press `C`). Before handing over a preview, check that `/__comments/comments.js` returns 200. Read their notes from `website/.preview-comments/`, following the agent workflow in `prototypes/README.md`.
+
 ### Maintenance
 
 - Update shared conventions in root `CLAUDE.md` first
