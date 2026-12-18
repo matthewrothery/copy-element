@@ -16,7 +16,7 @@ Open `http://127.0.0.1:4321/homepage-tally.html`. The server binds to loopback o
 <link rel="stylesheet" href="comments/comments.css"><script src="comments/comments.js" defer></script>
 ```
 
-The page id is the file name without `.html` (`homepage-tally`).
+The page id is the file name without `.html` (`homepage-tally`). On other sites the id is the URL path (`compare/divmagic`), and it follows client-side navigation. The website loads this tool in dev: see `website/README.md`.
 
 ## Use
 

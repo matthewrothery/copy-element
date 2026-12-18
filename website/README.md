@@ -48,3 +48,13 @@ Run `npm run build` first. `test:pages` also needs `npx playwright install chrom
 - CSS only: tokens and base styles in `styles/`, each component's CSS beside it
 - Fonts: Inter and Caveat from Google Fonts, self-hosted Charter for articles (`lib/fonts.ts`)
 - Static export (`output: 'export'`)
+
+## Review comments (dev only)
+
+Pin notes on any page while `npm run dev` runs. In a second terminal:
+
+```bash
+npm run comments   # comment server on 127.0.0.1:4322, notes saved in website/.preview-comments/ (gitignored)
+```
+
+Press `C` on any page to enter comment mode. The tool is `prototypes/comments/` (see `prototypes/README.md` for usage and the agent workflow). It loads only when `NODE_ENV=development`, so production builds don't include it. Page ids are the URL path, e.g. `compare/divmagic`.

@@ -53,6 +53,14 @@ export default function RootLayout({
         <meta name="keywords" content="UI capture, HTML copy, AI UI prompts, Chrome extension, developer tools" />
         <meta name="author" content="Element Armory" />
         <link rel="alternate" type="application/rss+xml" title="Element Armory Blog" href={`${SITE_URL}/rss.xml`} />
+        {process.env.NODE_ENV === "development" && (
+          <>
+            {/* Review comments, dev only: served by `npm run comments`. */}
+            {/* eslint-disable-next-line @next/next/no-css-tags -- dev-only file from another server, not bundled */}
+            <link rel="stylesheet" href="/__comments/comments.css" />
+            <script src="/__comments/comments.js" defer />
+          </>
+        )}
       </head>
       <body>
         <a className="skip-link" href="#main">

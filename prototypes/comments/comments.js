@@ -4,7 +4,9 @@
   if (window.__ecComments) return;
   window.__ecComments = true;
 
-  const PAGE = (location.pathname.split('/').pop() || 'index').replace(/\.html?$/i, '') || 'index';
+  // Page id = path without slashes or .html: /homepage-flow.html -> homepage-flow, /compare/x/ -> compare/x.
+  const currentPage = () => location.pathname.replace(/^\/+|\/+$/g, '').replace(/\.html?$/i, '') || 'index';
+  let page = currentPage();
   const ENDPOINT = '/api/comments';
   const COMMENT_LIMIT = 50, NOTE_LIMIT = 2000, REPLY_LIMIT = 50;
   const ROOT_SEL = '[data-ec-root]';
@@ -82,10 +84,10 @@
 
   // ---- api ----
   async function api(method, body) {
-    const res = await fetch(method === 'GET' ? `${ENDPOINT}?page=${encodeURIComponent(PAGE)}` : ENDPOINT, {
+    const res = await fetch(method === 'GET' ? `${ENDPOINT}?page=${encodeURIComponent(page)}` : ENDPOINT, {
       method,
       headers: method === 'GET' ? { 'X-Arclet-Review': '1' } : { 'Content-Type': 'application/json' },
-      body: body && JSON.stringify({ page: PAGE, ...body }),
+      body: body && JSON.stringify({ page, ...body }),
     });
     if (!res.ok) { const e = new Error(`HTTP ${res.status}`); e.status = res.status; throw e; }
     return res.status === 204 ? null : res.json();
@@ -115,7 +117,8 @@
   function exitMode() { active = false; history = null; archiveOpen = false; draft = null; editorError = ''; }
 
   async function loadHistory() {
-    try { history = await api('GET'); } catch { status = 'Couldn’t load saved comments.'; }
+    const forPage = page;
+    try { const batches = await api('GET'); if (forPage === page) history = batches; } catch { status = 'Couldn’t load saved comments.'; }
     render();
   }
 
@@ -325,6 +328,20 @@
   addEventListener('resize', reposition);
   addEventListener('scroll', reposition, true);
   if (typeof ResizeObserver !== 'undefined') new ResizeObserver(reposition).observe(document.body);
+
+  // Client-side routers (Next.js) change the path without a reload. Unsaved notes keep their page until saved.
+  function onRoute() {
+    const next = currentPage();
+    if (next === page) return;
+    if (notes.length) { status = `Unsaved notes belong to /${page}. Go back and save them.`; render(); return; }
+    page = next; history = null; draft = null; archiveOpen = false; status = '';
+    if (active) loadHistory(); else render();
+  }
+  for (const m of ['pushState', 'replaceState']) {
+    const orig = window.history[m];
+    window.history[m] = function (...args) { const r = orig.apply(this, args); setTimeout(onRoute); return r; };
+  }
+  addEventListener('popstate', () => setTimeout(onRoute));
 
   function mount() { render(); document.body.append(root); }
   if (document.body) mount(); else addEventListener('DOMContentLoaded', mount);

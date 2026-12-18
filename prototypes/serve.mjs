@@ -1,5 +1,7 @@
 // Local static server + preview-comments API for prototypes/. Node stdlib only.
 // Usage: node prototypes/serve.mjs   (PORT env, default 4321, binds 127.0.0.1 only)
+// COMMENTS_STORE: comments folder (default prototypes/.preview-comments). COMMENTS_ORIGIN: an extra allowed
+// Origin, for a dev server that proxies /api/comments here (website: http://localhost:3000).
 import { createServer } from 'node:http';
 import { randomUUID } from 'node:crypto';
 import { readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync, mkdirSync, existsSync, linkSync } from 'node:fs';
@@ -7,12 +9,13 @@ import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
-const STORE = join(ROOT, '.preview-comments');
+const STORE = resolve(process.env.COMMENTS_STORE ?? join(ROOT, '.preview-comments'));
+const EXTRA_ORIGIN = process.env.COMMENTS_ORIGIN;
 const PORT = Number(process.env.PORT) || 4321;
 const HOST = '127.0.0.1';
 const COMMENT_LIMIT = 50, NOTE_LIMIT = 2000, REPLY_LIMIT = 50, BODY_LIMIT = 2 * 1024 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
-const PAGE = /^[a-z0-9][a-z0-9_-]{0,63}$/i;
+const PAGE = /^[a-z0-9][a-z0-9_-]{0,63}(\/[a-z0-9][a-z0-9_-]{0,63}){0,7}$/i; // site paths: compare/divmagic
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml',
@@ -80,7 +83,7 @@ function guard(req) {
   const okHosts = [`127.0.0.1:${PORT}`, `localhost:${PORT}`];
   if (!host || !okHosts.includes(host)) throw new HttpError(403);
   const origin = req.headers.origin;
-  if (origin && origin !== `http://${host}`) throw new HttpError(403);
+  if (origin && origin !== `http://${host}` && origin !== EXTRA_ORIGIN) throw new HttpError(403);
   if (req.method === 'GET') {
     if (req.headers['x-arclet-review'] !== '1') throw new HttpError(403);
     return;
