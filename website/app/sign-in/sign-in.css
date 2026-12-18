@@ -1,23 +1,21 @@
 .sign-in-page {
   position: relative;
-  min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--space-5);
+  min-height: 100dvh;
+  padding: var(--spacing-72) var(--gutter) var(--spacing-32);
 }
 
 .sign-in-page-back {
   position: absolute;
-  top: var(--space-4);
-  left: var(--space-4);
+  top: var(--spacing-16);
+  left: var(--gutter);
   display: flex;
   align-items: center;
-  gap: 6px;
-  font-size: 14px;
-  color: var(--text-muted);
-  text-decoration: none;
-  transition: color 120ms;
+  min-height: 44px;
+  color: var(--text-body);
+  font-size: var(--typo-copy);
 }
 
 .sign-in-page-back:hover {

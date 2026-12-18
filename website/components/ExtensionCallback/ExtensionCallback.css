@@ -1,29 +1,20 @@
 .extension-callback {
-  max-width: 400px;
-  margin: var(--space-5) auto;
-  padding: 0 var(--space-3);
+  --extension-callback-text: var(--text-body);
+
+  max-width: 460px;
+  margin: 0 auto;
+  padding: var(--spacing-72) var(--gutter);
   text-align: center;
 }
 
 .extension-callback-title {
-  font-size: var(--typo-title);
-  font-weight: var(--font-weight-semibold);
-  margin: 0 0 var(--space-2);
+  font-size: 28px;
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.2;
+  letter-spacing: var(--tracking-tight);
 }
 
 .extension-callback-status {
-  font-size: var(--typo-copy);
-  color: var(--text-muted);
-  margin: 0 0 var(--space-3);
-}
-
-.extension-callback-retry {
-  display: inline-block;
-  padding: var(--space-2) var(--space-3);
-  font-size: var(--typo-copy);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-2);
-  background: var(--surface-default);
-  color: var(--text-default);
-  cursor: pointer;
+  margin: var(--spacing-12) 0 var(--spacing-24);
+  color: var(--extension-callback-text);
 }

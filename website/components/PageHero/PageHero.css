@@ -1,13 +1,15 @@
 .page-hero {
-  --typo-hero: var(--typo-headline);
-  --typo-subtitle: var(--typo-headline-subtitle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-16);
+  max-width: 860px;
+  margin: 0 auto;
+  padding: var(--spacing-72) var(--gutter) var(--spacing-48);
   text-align: center;
 }
 
-.page-hero .section-inner {
-  align-items: center;
-}
-
-.page-hero .page-subtitle {
-  max-width: 750px;
+/* The hero already leaves space below itself. */
+.page-hero + .section {
+  padding-top: 0;
 }

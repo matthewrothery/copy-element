@@ -3,13 +3,8 @@
 import { useState, useEffect, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { apiFetch } from "@/lib/api";
-import {
-  BillingToggle,
-  CheckIcon,
-  PRO_FEATURES,
-  type Billing,
-} from "../PricingCards/PricingCards";
-import "../PricingCards/PricingCards.css";
+import { Button } from "@/components/Button";
+import { BillingToggle, PricingCard, proPlan, type Billing } from "@/components/PricingCards";
 import "./BillingContent.css";
 
 type User = { id: string; name?: string | null; email?: string | null; image?: string | null };
@@ -20,19 +15,6 @@ type Entitlement = {
   current_period_end: number | null;
   cancel_at_period_end: boolean;
 } | null;
-
-const PRO_PLAN_DATA: Record<Billing, { price: string; description: string; subtext: string }> = {
-  monthly: {
-    price: "19",
-    description: "Full access. Cancel anytime.",
-    subtext: "Billed monthly. Cancel anytime.",
-  },
-  yearly: {
-    price: "9",
-    description: "Full access. Best value.",
-    subtext: "Billed yearly ($108/yr). Save $120.",
-  },
-};
 
 function BillingUpgradeView({
   billing,
@@ -45,44 +27,19 @@ function BillingUpgradeView({
   onSubscribe: () => void;
   busy: boolean;
 }): React.ReactElement {
-  const plan = PRO_PLAN_DATA[billing];
   return (
-    <div className="billing-upgrade">
+    <div className="pricing">
       <BillingToggle value={billing} onChange={onBillingChange} />
-      <div className="pricing-card pricing-card--highlight billing-upgrade__card">
-        <div className="pricing-card__header">
-          <div className="pricing-card__name-row">
-            <p className="pricing-card__name">Pro</p>
-            <span className="pricing-card__badge pricing-card__badge--best">Most Popular</span>
-          </div>
-          <p className="pricing-card__description">{plan.description}</p>
-        </div>
-        <div className="pricing-card__pricing">
-          <div className="pricing-card__price-row">
-            <span className="pricing-card__currency">$</span>
-            <span className="pricing-card__amount">{plan.price}</span>
-            <span className="pricing-card__period">/month</span>
-          </div>
-          <p className="pricing-card__subtext">{plan.subtext}</p>
-          <button
-            type="button"
-            onClick={onSubscribe}
-            disabled={busy}
-            className="pricing-card__cta pricing-card__cta--primary billing-cta-btn"
-            aria-label="Subscribe to Pro"
-          >
-            {busy ? "Redirecting…" : "Subscribe to Pro"}
-          </button>
-        </div>
-        <div className="pricing-card__features">
-          <p className="pricing-card__features-label">Everything in Free, plus:</p>
-          {PRO_FEATURES.map((f) => (
-            <div key={f.text} className="pricing-card__feature">
-              <CheckIcon />
-              <span className="pricing-card__feature-text">{f.text}</span>
-            </div>
-          ))}
-        </div>
+      <div className="billing-upgrade">
+        <PricingCard
+          plan={proPlan(billing)}
+          featured
+          action={
+            <Button onClick={onSubscribe} disabled={busy}>
+              {busy ? "Redirecting…" : "Subscribe to Pro"}
+            </Button>
+          }
+        />
       </div>
     </div>
   );
@@ -115,15 +72,9 @@ function BillingActivePlanView({
       {periodEnd && !entitlement.cancel_at_period_end && (
         <p className="billing-active-plan__info">Renews {periodEnd}.</p>
       )}
-      <button
-        type="button"
-        onClick={onPortal}
-        disabled={busy}
-        className="billing-content-btn billing-content-btn-secondary"
-        aria-label="Manage billing"
-      >
+      <Button variant="secondary" onClick={onPortal} disabled={busy}>
         {busy ? "Redirecting…" : "Manage billing"}
-      </button>
+      </Button>
     </div>
   );
 }

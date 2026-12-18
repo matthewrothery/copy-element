@@ -1,30 +1,26 @@
-import type { SectionHeadingProps } from "./types";
+import type { ReactElement, ReactNode } from "react";
 import "./SectionHeading.css";
 
-export function SectionHeading({
-  subheading,
-  title,
-  subtitle,
-  titleId,
-  align = "center",
-}: SectionHeadingProps): React.ReactElement {
-  const showPill = subheading != null && subheading !== "";
+type SectionHeadingProps = {
+  title: ReactNode;
+  subtitle?: ReactNode;
+  /** Id for the h2, for aria-labelledby. */
+  titleId?: string;
+  align?: "left" | "center";
+  /** Doodles shown beside a left-aligned heading on wide screens. */
+  art?: ReactNode;
+};
 
+export function SectionHeading({ title, subtitle, titleId, align = "left", art }: SectionHeadingProps): ReactElement {
   return (
-    <div
-      className={`section-heading ${align === "left" ? "section-heading--left" : ""}`}
-      role={titleId != null ? "group" : undefined}
-      aria-labelledby={titleId ?? undefined}
-    >
-      {showPill && <span className="section-heading-pill">{subheading}</span>}
-      {title != null && (
-        <h2 id={titleId ?? undefined} className="section-heading-title">
+    <div className={`section-heading section-heading--${align}`}>
+      <div className="section-heading__text">
+        <h2 id={titleId} className="section-heading__title">
           {title}
         </h2>
-      )}
-      {subtitle != null && (
-        <div className="section-heading-subtitle">{subtitle}</div>
-      )}
+        {subtitle != null && <p className="section-heading__subtitle">{subtitle}</p>}
+      </div>
+      {art != null && <div className="section-heading__art">{art}</div>}
     </div>
   );
 }

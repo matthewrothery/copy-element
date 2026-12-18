@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import type { ReactElement } from "react";
+import { ArrowIcon, Button } from "@/components/Button";
+import { InlineCta } from "@/components/InlineCta";
+import { useToast } from "@/components/Toast";
 import { convertHtmlFull, type Framework } from "@/lib/htmlToReact";
-import { CHROME_STORE_URL } from "@/lib/publicConfig";
 import "./HtmlToReactConverter.css";
 
 const FRAMEWORKS: { id: Framework; label: string }[] = [
@@ -25,7 +27,7 @@ export function HtmlToReactConverter(): ReactElement {
   const [framework, setFramework] = useState<Framework>("react");
   const [convertToTailwind, setConvertToTailwind] = useState(false);
   const [addA11y, setAddA11y] = useState(false);
-  const [toast, setToast] = useState<string | null>(null);
+  const { toast, showToast } = useToast();
 
   function handleConvert(): void {
     if (!input.trim()) return;
@@ -40,11 +42,6 @@ export function HtmlToReactConverter(): ReactElement {
     }).catch(() => {
       showToast("Copy failed");
     });
-  }
-
-  function showToast(msg: string): void {
-    setToast(msg);
-    setTimeout(() => setToast(null), 2500);
   }
 
   return (
@@ -88,16 +85,9 @@ export function HtmlToReactConverter(): ReactElement {
           </label>
         </div>
 
-        <div className="converter-spacer" />
-
-        <button
-          type="button"
-          className="converter-convert-btn"
-          onClick={handleConvert}
-          disabled={!input.trim()}
-        >
-          Convert →
-        </button>
+        <Button onClick={handleConvert} disabled={!input.trim()}>
+          Convert <ArrowIcon />
+        </Button>
       </div>
 
       {/* Split panes */}
@@ -127,7 +117,6 @@ export function HtmlToReactConverter(): ReactElement {
               className="converter-copy-btn"
               onClick={handleCopy}
               disabled={!output}
-              aria-label="Copy output to clipboard"
             >
               Copy
             </button>
@@ -139,31 +128,16 @@ export function HtmlToReactConverter(): ReactElement {
             placeholder="Converted code will appear here…"
             spellCheck={false}
             aria-label="Converted output"
-            aria-live="polite"
           />
         </div>
       </div>
 
-      {/* Upsell strip */}
-      <div className="converter-upsell">
-        <p className="converter-upsell-text">
-          Tired of copy-pasting HTML? Capture UI directly from any live site.
-        </p>
-        <a
-          href={CHROME_STORE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="converter-upsell-link"
-        >
-          Try Element Armory – It's Free →
-        </a>
-      </div>
+      <InlineCta
+        headline="Tired of copy-pasting HTML?"
+        body="Capture UI directly from any live site. Try Element Armory, it's free."
+      />
 
-      {toast !== null && (
-        <div className="converter-toast" role="status">
-          {toast}
-        </div>
-      )}
+      {toast}
     </div>
   );
 }

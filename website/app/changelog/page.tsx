@@ -32,7 +32,7 @@ export default function ChangelogPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="Changelog"
           subtitle="Release notes and updates for Element Armory."
@@ -40,9 +40,8 @@ export default function ChangelogPage(): React.ReactElement {
         <Section>
           <Changelog entries={entries} />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

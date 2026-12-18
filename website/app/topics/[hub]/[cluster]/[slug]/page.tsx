@@ -2,12 +2,9 @@ import { notFound } from "next/navigation";
 import type { ReactElement } from "react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import {
-  TopicBreadcrumb,
-  TopicFaq,
-  TopicCta,
-  TopicRelatedLinks,
-} from "@/components/Topic";
+import { TopicBreadcrumb, TopicRelatedLinks } from "@/components/Topic";
+import { FAQ } from "@/components/FAQ";
+import { InlineCta } from "@/components/InlineCta";
 import { StructuredData } from "@/components/StructuredData";
 import {
   getAllArticlesFlat,
@@ -103,7 +100,7 @@ export default async function ArticlePage({
     <>
       <StructuredData data={schemaBlocks} />
       <Header />
-      <main className="topics-page">
+      <main id="main" className="topics-page">
         <TopicBreadcrumb
           items={[
             { label: "Topics", href: "/topics" },
@@ -133,7 +130,7 @@ export default async function ArticlePage({
               className="topics-article-cover"
               src={article.coverImage}
               alt={article.title}
-              loading="lazy"
+              fetchPriority="high"
             />
           </div>
         )}
@@ -143,8 +140,8 @@ export default async function ArticlePage({
           dangerouslySetInnerHTML={{ __html: article.contentHtml }}
         />
 
-        <TopicCta />
-        <TopicFaq items={article.faq} />
+        <InlineCta />
+        {article.faq.length > 0 && <FAQ compact title="Frequently Asked Questions" items={article.faq} />}
         <TopicRelatedLinks
           currentSlug={slug}
           articles={clusterArticles}

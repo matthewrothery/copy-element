@@ -1,0 +1,15 @@
+.compare-limitations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--spacing-32);
+  list-style: none;
+}
+
+.compare-limitations h3 {
+  font-weight: var(--font-weight-bold);
+}
+
+.compare-limitations p {
+  margin-top: var(--spacing-8);
+  color: var(--text-body);
+}

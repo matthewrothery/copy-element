@@ -1,0 +1,26 @@
+.pause-button {
+  --pause-button-text: var(--text-muted);
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 var(--spacing-12);
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--pause-button-text);
+  font-size: var(--typo-label);
+  transition: color var(--motion-fast), background var(--motion-fast);
+}
+
+.pause-button:hover {
+  --pause-button-text: var(--text);
+
+  background: var(--surface-alt);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pause-button {
+    display: none;
+  }
+}

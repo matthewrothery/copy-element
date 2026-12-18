@@ -85,20 +85,20 @@ export default function RoadmapPage(): React.ReactElement {
         ]}
       />
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="Roadmap"
           subtitle="What we're building next for Element Armory."
         />
 
-        <Section>
+        <Section narrow>
           <ul className="roadmap-list">
             {ROADMAP_ITEMS.map((item) => (
               <li key={item.title} className={`roadmap-item roadmap-item--${item.status}`}>
                 <span className="roadmap-status">{STATUS_LABEL[item.status]}</span>
-                <div className="roadmap-item-body">
-                  <strong className="roadmap-item-title">{item.title}</strong>
-                  <p className="roadmap-item-desc">{item.description}</p>
+                <div>
+                  <h2>{item.title}</h2>
+                  <p>{item.description}</p>
                 </div>
               </li>
             ))}
@@ -108,9 +108,8 @@ export default function RoadmapPage(): React.ReactElement {
         <Section id="faq">
           <FAQ />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

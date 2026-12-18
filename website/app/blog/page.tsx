@@ -39,8 +39,8 @@ export default function BlogPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main className="blog-page">
-        <h1 className="blog-index__heading">Blog</h1>
+      <main id="main" className="blog-page">
+        <h1 className="page-title">Blog</h1>
         <ul className="blog-index">
           {posts.map((post) => (
             <li key={post.slug} className="blog-card">

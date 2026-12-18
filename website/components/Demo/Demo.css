@@ -1,0 +1,110 @@
+/* Parts shared by the product demos. Each demo only switches classes; all motion is here in CSS. */
+
+/* The sample site's signup form */
+.demo-form {
+  --demo-form-line: var(--border);
+  --demo-form-muted: var(--text-muted);
+  --demo-form-brand: var(--sample-brand);
+
+  width: 210px;
+  padding: var(--spacing-16);
+  border: 1px solid var(--demo-form-line);
+  border-radius: var(--radius-md);
+  outline: 2px dashed transparent;
+  outline-offset: 5px;
+  background: var(--surface);
+  text-align: left;
+  transition: outline-color var(--motion-fast), box-shadow var(--motion-fast);
+}
+
+.demo-form--small {
+  width: 150px;
+  padding: 14px;
+}
+
+.demo-form__title {
+  font-size: var(--typo-copy);
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.demo-form__field {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  margin-top: var(--spacing-8);
+  padding: 0 9px;
+  border: 1px solid var(--demo-form-line);
+  border-radius: 6px;
+  color: var(--demo-form-muted);
+  font-size: 11px;
+}
+
+.demo-form__button {
+  margin-top: 14px;
+  padding: 7px;
+  border-radius: var(--radius);
+  background: var(--demo-form-brand);
+  color: var(--text-inverse);
+  font-size: 12px;
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+}
+
+/* Things that appear */
+.demo-fade {
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity var(--motion-fast), transform var(--motion-fast);
+}
+
+.demo-fade.is-on {
+  opacity: 1;
+  transform: none;
+}
+
+/* Terminal */
+.demo-terminal {
+  --demo-terminal-bg: var(--code-surface);
+  --demo-terminal-text: var(--code-text);
+
+  min-width: 0;
+  padding: 14px var(--spacing-16);
+  border-radius: 10px;
+  background: var(--demo-terminal-bg);
+  color: var(--demo-terminal-text);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.7;
+  overflow: hidden;
+}
+
+.demo-terminal__line {
+  display: block;
+  white-space: pre;
+}
+
+.demo-terminal__line--muted {
+  color: var(--code-muted);
+}
+
+.demo-terminal__line--accent,
+.demo-terminal__line em {
+  color: var(--code-accent);
+  font-style: normal;
+}
+
+.demo-terminal__line--ok,
+.demo-terminal__line b {
+  color: var(--code-ok);
+}
+
+/* Grey bars that stand for text */
+.demo-bar {
+  display: block;
+  width: 40px;
+  height: 7px;
+  border-radius: var(--radius-sm);
+  background: var(--fill);
+}

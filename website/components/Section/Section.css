@@ -1,41 +1,14 @@
-/* Section layout primitive – page container/section wrappers */
 .section {
-  display: flex;
-  flex-direction: column;
-  gap: var(--section-gap);
-  max-width: var(--content-max-width);
+  --section-space: var(--section-y);
+  --section-width: var(--content-max-width);
+
+  position: relative;
+  width: 100%;
+  max-width: var(--section-width);
   margin: 0 auto;
-  padding: 0 20px;
-  overflow: visible;
-  justify-content: flex-start;
-  align-items: flex-start;
-  width: 100%;
+  padding: var(--section-space) var(--gutter);
 }
 
-.section.center {
-  justify-content: center;
-  align-items: center;
-}
-
-.section-inner {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-  overflow: visible;
-  width: 100%;
-}
-
-.section.pricing-page .section-inner {
-  gap: var(--space-6);
-}
-
-.section.account-page .section-inner {
-  gap: var(--space-6);
-  padding-bottom: var(--space-6);
-}
-
-@media (max-width: 480px) {
-  .section {
-    padding: 0 16px;
-  }
+.section--narrow {
+  --section-width: var(--content-narrow);
 }

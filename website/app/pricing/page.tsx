@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { StructuredData } from "@/components/StructuredData";
 import { FAQ } from "@/components/FAQ";
 import type { FAQItem } from "@/components/FAQ";
@@ -76,16 +75,12 @@ export default function PricingPage(): React.ReactElement {
         ]}
       />
       <Header />
-      <main>
-        <Section center>
-          <Hero
-            title={<>Free to start.<br />Upgrade when you&apos;re ready.</>}
-            subtitle="Start capturing in under 60 seconds."
-            ctaSubtext="No credit card required."
-            media={null}
-            // media={<Image src="/assets/elementarmory.gif" alt="Element Armory" width={940} height={557} />}
-          />
-        </Section>
+      <main id="main">
+        <Hero
+          title={<>Free to start.<br />Upgrade when you&apos;re ready.</>}
+          subtitle="Start capturing in under 60 seconds."
+          hint="No credit card required."
+        />
         <GoalTrack goal="pricing_viewed" />
         <Section>
           <PricingCards />
@@ -97,9 +92,8 @@ export default function PricingPage(): React.ReactElement {
             subtitle="Common questions about plans, billing, and features."
           />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

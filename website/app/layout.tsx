@@ -4,6 +4,7 @@ import "@/styles/base.css";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@/components/Analytics/Analytics";
 import { PlausibleAnalytics } from "@/components/PlausibleAnalytics";
+import { fontVariables } from "@/lib/fonts";
 import { SITE_URL } from "@/lib/publicConfig";
 import {
   DEFAULT_OG_IMAGE,
@@ -47,13 +48,16 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>): React.ReactElement {
   return (
-    <html lang="en">
+    <html lang="en" className={fontVariables}>
       <head>
         <meta name="keywords" content="UI capture, HTML copy, AI UI prompts, Chrome extension, developer tools" />
         <meta name="author" content="Element Armory" />
         <link rel="alternate" type="application/rss+xml" title="Element Armory Blog" href={`${SITE_URL}/rss.xml`} />
       </head>
       <body>
+        <a className="skip-link" href="#main">
+          Skip to content
+        </a>
         <JsonLd />
         <Analytics />
         <PlausibleAnalytics />

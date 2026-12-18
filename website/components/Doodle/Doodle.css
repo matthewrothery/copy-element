@@ -1,0 +1,61 @@
+.doodle {
+  --doodle-ink: var(--doodle);
+
+  flex: none;
+  color: var(--doodle-ink);
+  fill: none;
+  stroke: currentColor;
+  pointer-events: none;
+}
+
+.doodle--accent {
+  --doodle-ink: var(--accent);
+}
+
+.doodle--faint {
+  --doodle-ink: var(--border);
+}
+
+.doodle__paper {
+  fill: var(--surface);
+}
+
+.doodle__ink {
+  fill: currentColor;
+}
+
+.doodle__accent {
+  stroke: var(--accent);
+}
+
+/* WebsiteConstraint: decorative motion is longer than interface motion, but stops within 5 seconds (WCAG 2.2.2). */
+.doodle--bob {
+  animation: doodle-bob 4s ease-in-out 1;
+}
+
+.doodle--twinkle {
+  animation: doodle-twinkle 2.4s ease-in-out 2;
+}
+
+@keyframes doodle-bob {
+  25%,
+  75% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
+
+  50% {
+    transform: none;
+  }
+}
+
+@keyframes doodle-twinkle {
+  45% {
+    opacity: 0.35;
+    transform: scale(0.82) rotate(8deg);
+  }
+
+  55% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}

@@ -81,7 +81,7 @@ export default function HtmlToReactPage(): React.ReactElement {
         ]}
       />
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="HTML to React Converter"
           subtitle="Paste any HTML and convert it to React JSX, Vue, or Next.js. Optionally map inline styles to Tailwind classes."

@@ -245,8 +245,6 @@ export function PipelineDiagram({ graph, className }: PipelineDiagramProps): Rea
 
   const hStatus = hubStatus(phase);
 
-  const summaryId = "pipeline-diagram-summary";
-
   function handleReplay(): void {
     setPhase(0);
     setShowReplay(false);
@@ -257,17 +255,15 @@ export function PipelineDiagram({ graph, className }: PipelineDiagramProps): Rea
     <div
       ref={containerRef}
       className={["pipeline-diagram", visible ? "is-visible" : "", className].filter(Boolean).join(" ")}
-      role="img"
-      aria-labelledby={summaryId}
     >
-      <p id={summaryId} className="pipeline-diagram-sr-only">
+      <p className="visually-hidden">
         Capture flow: capture from any site, extract components, then parallel paths including export,
         MCP and AI, and one optional path shown as skipped.
       </p>
 
       <div className="pipeline-diagram-surface" aria-hidden="true" />
 
-      <div className="pipeline-diagram-layout">
+      <div className="pipeline-diagram-layout" aria-hidden="true">
         <div className="pipeline-diagram-col pipeline-diagram-col--capture">
           <div ref={captureRef} className="pipeline-diagram-anchor">
             <PipelineCaptureCard config={graph.capture} visible={visible} />
@@ -337,6 +333,7 @@ export function PipelineDiagram({ graph, className }: PipelineDiagramProps): Rea
         className={["pipeline-replay-btn", showReplay ? "is-visible" : ""].filter(Boolean).join(" ")}
         onClick={handleReplay}
         aria-label="Replay animation"
+        tabIndex={showReplay ? undefined : -1}
         type="button"
       >
         <RotateCcw size={12} strokeWidth={2.5} aria-hidden="true" />

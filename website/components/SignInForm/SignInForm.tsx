@@ -4,6 +4,9 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { getApiUrl, apiFetch } from "@/lib/api";
+import { Button } from "@/components/Button";
+import { FormMessage } from "@/components/Form";
+import { findFormError } from "@/lib/formError";
 import "./SignInForm.css";
 
 const CALLBACK_PATH = "/account";
@@ -37,17 +40,15 @@ function getCallbackUrl(): string {
   return base ? base.replace(/\/$/, "") + CALLBACK_PATH : CALLBACK_PATH;
 }
 
-/** Google "G" logo – official dark theme asset per branding guidelines (viewBox 0 0 48 48) */
-function GoogleGIcon({ className }: { className?: string }): React.ReactElement {
+/** Google "G" logo – official asset per branding guidelines (viewBox 0 0 48 48) */
+function GoogleGIcon(): React.ReactElement {
   return (
     <svg
-      className={className}
       aria-hidden
       width="20"
       height="20"
       viewBox="0 0 48 48"
       xmlns="http://www.w3.org/2000/svg"
-      style={{ display: "block" }}
     >
       <path
         fill="#EA4335"
@@ -73,6 +74,7 @@ export function SignInForm(): React.ReactElement {
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState<{ type: "error" | "success"; text: string } | null>(null);
   const [submitting, setSubmitting] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const [googleSubmitting, setGoogleSubmitting] = useState(false);
   const [callbackURL, setCallbackURL] = useState(getCallbackUrl);
 
@@ -121,9 +123,12 @@ export function SignInForm(): React.ReactElement {
 
   async function handleMagicSubmit(e: React.FormEvent<HTMLFormElement>): Promise<void> {
     e.preventDefault();
+    if (submitting) return;
+    setAttempt((n) => n + 1);
     const trimmed = email.trim();
-    if (!trimmed) return;
-    setMessage(null);
+    const problem = findFormError(e.currentTarget);
+    setMessage(problem && { type: "error", text: problem.message });
+    if (problem) return;
     setSubmitting(true);
     try {
       const res = await apiFetch("/api/auth/sign-in/magic-link", {
@@ -148,103 +153,57 @@ export function SignInForm(): React.ReactElement {
 
   return (
     <div className="sign-in-form" data-sign-in-card>
-      <div className="sign-in-form-header">
-        <div className="sign-in-form-logo-block">
-          <Link
-            href="/"
-            className="sign-in-form-logo"
-            aria-label="Element Armory home"
-          >
-            <Image
-              src="/logo.png"
-              alt=""
-              width={56}
-              height={56}
-              className="sign-in-form-logo-icon"
-              aria-hidden
-            />
-          </Link>
-        </div>
-        <div className="sign-in-form-titles">
-          <h1 className="sign-in-form-title">Sign in to Element Armory</h1>
-          <p className="sign-in-form-subtitle">
-            Use Google or a magic link sent to your email.
-          </p>
-        </div>
-      </div>
+      <Link href="/" className="sign-in-form__logo" aria-label="Element Armory home">
+        <Image src="/logo.png" alt="" width={56} height={56} />
+      </Link>
+      <h1 className="sign-in-form__title">Sign in to Element Armory</h1>
+      <p className="sign-in-form__subtitle">Use Google or a magic link sent to your email.</p>
 
-      <div className="sign-in-form-body">
-        <div className="sign-in-form-form-block">
-          <button
-            type="button"
-            className="sign-in-form-google"
-            aria-label="Sign in with Google"
-            onClick={handleGoogleSignIn}
-            disabled={googleSubmitting || submitting}
-          >
-            <span className="sign-in-form-google-content">
-              <span className="sign-in-form-google-icon-wrap">
-                <GoogleGIcon className="sign-in-form-google-icon" />
-              </span>
-              <span className="sign-in-form-google-text">Sign in with Google</span>
-            </span>
-          </button>
+      <button
+        type="button"
+        className="sign-in-form__google"
+        onClick={handleGoogleSignIn}
+        disabled={googleSubmitting || submitting}
+      >
+        <GoogleGIcon />
+        Sign in with Google
+      </button>
 
-          <p className="sign-in-form-divider">Or continue with email</p>
+      <p className="sign-in-form__small">Or continue with email</p>
 
-          <form onSubmit={handleMagicSubmit} className="sign-in-form-fields" noValidate>
-            <input
-              type="email"
-              name="email"
-              placeholder="Email address..."
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              required
-              disabled={submitting}
-              className="sign-in-form-input"
-              autoComplete="email"
-              aria-label="Email address"
-            />
-            <button
-              type="submit"
-              disabled={submitting}
-              className="sign-in-form-submit"
-              aria-label="Send magic link"
-            >
-              {submitting ? "Sending…" : "Continue"}
-            </button>
-          </form>
+      <form onSubmit={handleMagicSubmit} className="sign-in-form__fields" noValidate>
+        <input
+          type="email"
+          name="email"
+          placeholder="Email address..."
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          required
+          data-error="Enter your email address."
+          readOnly={submitting}
+          className="form__input"
+          autoComplete="email"
+          aria-label="Email address"
+          aria-describedby={message ? "sign-in-message" : undefined}
+          aria-invalid={message?.type === "error" && email.trim() === "" ? true : undefined}
+        />
+        <Button type="submit" aria-disabled={submitting}>
+          {submitting ? "Sending…" : "Continue"}
+        </Button>
+        {message && (
+          <FormMessage key={attempt} id="sign-in-message" tone={message.type}>
+            {message.text}
+          </FormMessage>
+        )}
+      </form>
 
-          {message && (
-            <p
-              className={`sign-in-form-message ${message.type}`}
-              role="alert"
-              aria-live="polite"
-            >
-              {message.text}
-            </p>
-          )}
-
-          <p className="sign-in-form-legal">
-            By continuing, you agree to the{" "}
-            <Link href="/terms" className="sign-in-form-legal-link">
-              Terms of Service
-            </Link>{" "}
-            and{" "}
-            <Link href="/privacy" className="sign-in-form-legal-link">
-              Privacy Policy
-            </Link>
-            .
-          </p>
-        </div>
-
-        <p className="sign-in-form-support">
-          Having issues?{" "}
-          <Link href="/contact" className="sign-in-form-support-link">
-            Contact us
-          </Link>
-        </p>
-      </div>
+      <p className="sign-in-form__small">
+        By continuing, you agree to the <Link href="/terms">Terms of Service</Link> and{" "}
+        <Link href="/privacy">Privacy Policy</Link>.
+      </p>
+      <p className="sign-in-form__small">
+        Having issues? <Link href="/support">Contact us</Link>
+      </p>
     </div>
   );
 }

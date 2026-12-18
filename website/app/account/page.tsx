@@ -1,5 +1,6 @@
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { AccountContent } from "@/components/AccountContent";
 
@@ -17,15 +18,13 @@ export default function AccountPage(): React.ReactElement {
   return (
     <>
       <Header />
-      <main>
-        <Section className="account-page" style={{ paddingTop: "var(--space-7)" }}>
-          <Section inner>
-            <h1 className="page-title">Account</h1>
-            <AccountContent />
-          </Section>
+      <main id="main">
+        <PageHero title="Account" />
+        <Section narrow>
+          <AccountContent />
         </Section>
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

@@ -1,0 +1,166 @@
+{
+ "page": {
+  "type": "pricing-card",
+  "framework": "react",
+  "title": "React Pricing Card: Prompt + Tested Code",
+  "h1": "React pricing card component, built from a real capture",
+  "description": "A React + Tailwind pricing card converted by Claude Code from an Element Armory capture. Copy the prompt, the 74-line component and the theme, and see what the run got wrong.",
+  "primaryKeyword": "react pricing card",
+  "secondaryKeywords": [
+   "react pricing card component",
+   "tailwind pricing card react",
+   "pricing card tsx"
+  ],
+  "author": "Element Armory team",
+  "reviewedBy": "Element Armory team",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "cohort": "c1",
+  "noindex": true,
+  "quickAnswer": "Capture the pricing card with Element Armory, paste the React prompt below into Claude Code, and you get a typed React component with Tailwind v4 theme tokens. In our run, Claude Code wrote 74 lines in one attempt (38 seconds, $0.16). It kept the token chain but made the card 15px taller, so check line heights before you ship.",
+  "intro": "A pricing card does one job: make one plan easy to compare and easy to choose. In React that usually means a small presentational component with props for the plan name, price, features and call to action, so you can map over an array of plans. The hard parts aren't the JSX. They're the details a screenshot hides: the token chain behind the colours, the badge that lives in a CSS pseudo-element, and line heights that change the card's height. Element Armory captures those as real HTML, CSS rules and variables, so the AI tool converts what's actually there instead of guessing.",
+  "goals": [
+   "A typed React 19 function component with every piece of text exposed as a prop with a default",
+   "Tailwind v4 theme tokens that keep the original token chain (accent → blue-500), not raw hex values in class names",
+   "The \"Most popular\" badge as a real element that screen readers announce, with a prop to hide it",
+   "Hover and focus-visible states on the call to action",
+   "A semantic structure (section, heading, list) that works inside a three-up pricing grid"
+  ],
+  "runNotes": [
+   {
+    "title": "Tailwind's `/normal` isn't CSS `normal`",
+    "body": "The capture inherits `line-height: normal` (about 1.2 for system fonts). Claude Code wrote `text-sm/normal` on the feature list, and in Tailwind `/normal` means `leading-normal`, which is 1.5. Each feature row grew by about 4px, which pushed the button down and made the card 324px tall instead of 309px. That's most of the 12.46% pixel mismatch. Fix: use `leading-[normal]` or a theme line-height that matches the capture."
+   },
+   {
+    "title": "The badge became a real element",
+    "body": "In the original, \"Most popular\" is `content` in `.pricing-card::before`, which screen readers announce inconsistently (WCAG F87). Claude Code turned it into a `<p>` with a `badge` prop that accepts `null` to hide it. That's a fix, not a copy."
+   },
+   {
+    "title": "It kept the token layers",
+    "body": "The capture's chain `--pricing-bg → --color-surface → --white` came out as Tailwind v4 `@theme` tokens with a palette layer (`--color-blue-500`) and a semantic layer (`--color-accent`). Class names use `bg-accent`, not `bg-[#3b82f6]`, so swapping your brand colour is a one-line change."
+   },
+   {
+    "title": "The contrast failure came from the original",
+    "body": "axe-core flagged 2 serious `color-contrast` violations: the badge and the button. Both use white text on `#3b82f6`, which is 3.68:1 (AA needs 4.5:1). The original design has the same problem, and the conversion copied it faithfully. Using the hover colour `#2563eb` as the default background gives 5.17:1."
+   }
+  ],
+  "mistakes": [
+   "Trusting a screenshot for line heights. Small leading differences stack up across a feature list and change the card's height in a grid.",
+   "Leaving the badge in a pseudo-element. Move it into the markup, or it may never be announced.",
+   "Hardcoding hex values in class names (`bg-[#3b82f6]`). Put them in `@theme` so every card in the grid follows your tokens.",
+   "Shipping the source design's contrast as-is. White on blue-500 fails WCAG AA for normal-size text.",
+   "Fixed widths. The card is `w-(--width-pricing-card) max-w-full`; in a responsive grid you'll usually want the grid to set the width instead."
+  ],
+  "summary": [
+   "Capture the card with Element Armory so the prompt carries real CSS rules and the token chain, not a screenshot.",
+   "Paste the React + Tailwind prompt into Claude Code, Codex or Cursor; expect a typed component and a `theme.css` with `@theme` tokens.",
+   "Check line heights (`/normal` in Tailwind is 1.5) and contrast before you ship.",
+   "Map an array of plans onto the component and let your grid control the width."
+  ],
+  "faq": [
+   {
+    "question": "How do I make a pricing card in React?",
+    "answer": "Build one presentational component that takes the plan name, price, billing unit, features and call to action as props, then map an array of plans onto it inside a CSS grid. The component on this page does exactly that with typed props and defaults."
+   },
+   {
+    "question": "Can Claude Code convert an existing pricing card to React?",
+    "answer": "Yes, if you give it the real HTML and CSS. Capture the card with Element Armory, paste the prompt into Claude Code, and it writes a component and a theme file. In our run it took one attempt and 38 seconds; the main issue was line height, covered in the run notes."
+   },
+   {
+    "question": "Why is my Tailwind pricing card taller than the design?",
+    "answer": "Usually line height. Tailwind's `leading-normal` (and the `/normal` modifier) is 1.5, but browser `line-height: normal` is about 1.2 for system fonts. Use `leading-[normal]` or set a matching line height in your theme."
+   },
+   {
+    "question": "Should the \"Most popular\" badge be a pseudo-element?",
+    "answer": "No. Content in `::before` or `::after` isn't reliably announced by screen readers (WCAG F87). Render the badge as a real element and hide it with a prop when a plan isn't highlighted."
+   },
+   {
+    "question": "Does Element Armory export React code?",
+    "answer": "No. Element Armory captures HTML, the matched CSS rules and variables, and builds the prompt. The React conversion is done by your AI tool, or by the Element Armory MCP server's `convertCapture` tool if you connect your editor."
+   }
+  ],
+  "changelog": [
+   {
+    "date": "2026-12-14",
+    "note": "First run (Claude Code 2.1.346, claude-opus-5-5)."
+   }
+  ]
+ },
+ "spec": {
+  "slug": "pricing-card",
+  "name": "Pricing card",
+  "category": "Marketing",
+  "fixture": "landing-pricing",
+  "description": "A single plan card: plan name, price with billing unit, feature list, a call-to-action button and an optional \"Most popular\" badge.",
+  "anatomy": [
+   "Plan name (a heading, so screen-reader users can jump between plans)",
+   "Price and billing unit, kept together in one text block",
+   "Feature list as a real <ul>",
+   "One call-to-action link or button",
+   "Optional highlight badge (\"Most popular\")"
+  ],
+  "a11yRules": [
+   {
+    "rule": "Text and button labels need at least 4.5:1 contrast against their background.",
+    "source": "WCAG 2.1 SC 1.4.3 Contrast (Minimum)",
+    "url": "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html"
+   },
+   {
+    "rule": "Content that carries meaning, like a \"Most popular\" badge, must not live only in a CSS ::before or ::after pseudo-element.",
+    "source": "WCAG failure technique F87",
+    "url": "https://www.w3.org/WAI/WCAG21/Techniques/failures/F87"
+   },
+   {
+    "rule": "Interactive targets should be at least 24×24 CSS pixels.",
+    "source": "WCAG 2.2 SC 2.5.8 Target Size (Minimum)",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+   }
+  ],
+  "variants": [
+   "Highlighted plan (border + badge), as captured",
+   "Monthly / yearly toggle that swaps the price",
+   "Compact card for a three-up pricing grid",
+   "Dark surface variant"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+ },
+ "run": {
+  "runId": "c-pricing-card-react",
+  "tool": "Claude Code",
+  "toolVersion": "2.1.346 (Claude Code)",
+  "model": "claude-opus-5-5",
+  "task": "convert-react",
+  "attempts": 1,
+  "durationMs": 38254,
+  "costUsd": 0.1565914,
+  "startedAt": 1797230262037,
+  "engineVersion": "1.0.2+148880f",
+  "captureLabel": "Captured with Element Armory's capture engine (extension v1.0.2, default capture mode)",
+  "mismatchPct": 12.46,
+  "captureMismatchPct": 4.28,
+  "build": {
+   "ok": true,
+   "durationMs": 518
+  },
+  "axe": {
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    }
+   ],
+   "seriousOrCritical": 1
+  },
+  "files": [
+   "Component.tsx",
+   "theme.css"
+  ],
+  "instruction": "Convert the UI component below, captured from a live page with Element Armory, into a React function component in TypeScript styled with Tailwind CSS. Expose the text content as typed props with sensible defaults. Keep the layout, spacing, colours, typography and hover/focus states from the capture. Turn the CSS custom properties into design tokens instead of inlining raw values. Drop capture-only markup: data-ea-id attributes, the snippet-stage wrapper and generated ids. Use semantic, accessible HTML.\n\nWrite the component to Component.tsx in the current directory: a React 19 function component in TypeScript, exported as the default export, with no required props (typed props with defaults are fine). Style it with Tailwind CSS v4 utility classes. Put theme tokens in theme.css as a Tailwind v4 @theme block (it is loaded after `@import \"tailwindcss\"`; do not import tailwindcss yourself). Only import from \"react\" and \"./theme.css\". No other files, no network requests, no external fonts or images."
+ },
+ "component": "import { useId } from \"react\";\nimport \"./theme.css\";\n\nexport interface PricingCardProps {\n  /** Plan name shown as the card heading. */\n  name?: string;\n  /** Highlight badge text; pass null to hide the badge. */\n  badge?: string | null;\n  /** Main price figure. */\n  price?: string;\n  /** Billing unit shown after the price. */\n  priceSuffix?: string;\n  /** Feature bullet points. */\n  features?: string[];\n  /** Call-to-action label. */\n  ctaLabel?: string;\n  /** Call-to-action destination. */\n  ctaHref?: string;\n}\n\nexport default function PricingCard({\n  name = \"Team\",\n  badge = \"Most popular\",\n  price = \"$29\",\n  priceSuffix = \"/ seat / month\",\n  features = [\"Unlimited dashboards\", \"Scheduled reports\", \"SSO and audit log\"],\n  ctaLabel = \"Choose Team\",\n  ctaHref = \"#buy\",\n}: PricingCardProps) {\n  const headingId = useId();\n\n  return (\n    <section\n      aria-labelledby={headingId}\n      className=\"relative w-(--width-pricing-card) max-w-full rounded-card border-2 border-accent bg-surface p-8 font-sans text-base leading-normal text-ink shadow-card\"\n    >\n      {badge && (\n        <p className=\"absolute top-4 right-4 rounded-full bg-accent px-3 py-0.5 text-xs/normal font-semibold text-white\">\n          {badge}\n        </p>\n      )}\n\n      <h3\n        id={headingId}\n        className=\"text-sm/normal font-semibold uppercase tracking-label text-accent-strong\"\n      >\n        {name}\n      </h3>\n\n      <p className=\"my-2 text-price font-bold\">\n        {price}{\" \"}\n        <span className=\"text-base/normal font-medium text-muted\">{priceSuffix}</span>\n      </p>\n\n      <ul className=\"my-6 grid list-none gap-3 p-0 text-sm/normal\">\n        {features.map((feature) => (\n          <li key={feature}>\n            <span aria-hidden=\"true\" className=\"mr-2 font-bold text-accent\">\n              ✓\n            </span>\n            {feature}\n          </li>\n        ))}\n      </ul>\n\n      <a\n        href={ctaHref}\n        className=\"inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-control border border-transparent bg-accent px-4 font-semibold text-white no-underline transition-colors duration-150 hover:bg-accent-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-strong\"\n      >\n        {ctaLabel}\n      </a>\n    </section>\n  );\n}\n",
+ "theme": "@theme {\n  /* Palette (exact values from the capture) */\n  --color-white: #ffffff;\n  --color-blue-500: #3b82f6;\n  --color-blue-600: #2563eb;\n  --color-gray-500: #6b7280;\n  --color-gray-900: #111827;\n\n  /* Semantic colours */\n  --color-accent: var(--color-blue-500);\n  --color-accent-strong: var(--color-blue-600);\n  --color-surface: var(--color-white);\n  --color-ink: var(--color-gray-900);\n  --color-muted: var(--color-gray-500);\n\n  /* Typography */\n  --font-sans: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  --text-price: 44px;\n  --text-price--line-height: normal;\n  --tracking-label: 0.06em;\n\n  /* Radii */\n  --radius-control: 8px;\n  --radius-card: 16px;\n\n  /* Elevation */\n  --shadow-card: 0 1px 2px rgba(17, 24, 39, 0.06), 0 8px 24px -12px rgba(17, 24, 39, 0.18);\n\n  /* Sizing */\n  --width-pricing-card: 340px;\n\n  /*\n   * Spacing tokens (--space-2/3/4/6/8 = 8/12/16/24/32px) map 1:1 onto\n   * Tailwind's default 4px spacing scale (2, 3, 4, 6, 8), so no overrides are needed.\n   */\n}\n",
+ "capture": "## UI Snippet: Pricing card\n\nSource: Element Armory demo page (pricing card fixture)\nCaptured using: Element Armory - https://elementarmory.com\nDimensions: 340x308\n\n### HTML\nThis is the HTML code for the element.\n```html\n<div class=\"snippet-stage-parent\" style=\"color:rgb(17, 24, 39);font-family:system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;background-color:rgb(248, 250, 252)\">  <div class=\"pricing-card\" id=\"snippet-root-suUo1DBqnqG-G5LI34RTp\" data-ea-id=\"0\" data-snippet-root=\"true\">\n    <div class=\"pricing-card__name\" data-ea-id=\"1\">\n      Team\n    </div>\n    <div class=\"pricing-card__price\" data-ea-id=\"2\">\n      $29\n      <span data-ea-id=\"3\">\n        / seat / month\n      </span>\n    </div>\n    <ul class=\"pricing-card__list\" data-ea-id=\"4\">\n      <li data-ea-id=\"5\">\n        Unlimited dashboards\n      </li>\n      <li data-ea-id=\"6\">\n        Scheduled reports\n      </li>\n      <li data-ea-id=\"7\">\n        SSO and audit log\n      </li>\n    </ul>\n    <a class=\"btn\" href=\"#buy\" data-ea-id=\"8\">\n      Choose Team\n    </a>\n  </div></div>\n```\n\n### CSS\nThis is the CSS code for the element.\n```css\n:root {\n  --color-accent: var(--blue-500);\n  --white: #ffffff;\n  --space-2: 8px;\n  --space-4: 16px;\n  --radius-2: 8px;\n  --color-accent-strong: var(--blue-600);\n  --color-surface: var(--white);\n  --radius-4: 16px;\n  --pricing-bg: var(--color-surface);\n  --pricing-radius: var(--radius-4);\n  --shadow-card: 0 1px 2px rgba(17, 24, 39, 0.06), 0 8px 24px -12px rgba(17, 24, 39, 0.18);\n  --space-8: 32px;\n  --space-3: 12px;\n  --color-text-muted: var(--gray-500);\n  --space-6: 24px;\n  --blue-500: #3b82f6;\n  --blue-600: #2563eb;\n  --gray-500: #6b7280;\n}\n\n* { box-sizing: border-box; }\n\n.btn { --btn-bg: var(--color-accent); --btn-fg: var(--white); display: inline-flex; align-items: center; gap: var(--space-2); min-height: 40px; padding: 0 var(--space-4); border-radius: var(--radius-2); background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; text-decoration: none; border: 1px solid transparent; transition: background 150ms; }\n\n.btn:hover { --btn-bg: var(--color-accent-strong); }\n\n.pricing-card { --pricing-bg: var(--color-surface); --pricing-radius: var(--radius-4); position: relative; width: 340px; background: var(--pricing-bg); border-radius: var(--pricing-radius); border: 2px solid var(--color-accent); box-shadow: var(--shadow-card); padding: var(--space-8); }\n\n.pricing-card::before { content: \"Most popular\"; position: absolute; top: var(--space-4); right: var(--space-4); background: var(--color-accent); color: var(--white); font-size: 12px; font-weight: 600; padding: 2px var(--space-3); border-radius: 999px; }\n\n.pricing-card__name { font-size: 14px; font-weight: 600; color: var(--color-accent-strong); text-transform: uppercase; letter-spacing: 0.06em; }\n\n.pricing-card__price { font-size: 44px; font-weight: 700; margin: var(--space-2) 0; }\n\n.pricing-card__price span { font-size: 16px; font-weight: 500; color: var(--color-text-muted); }\n\n.pricing-card__list { list-style: none; padding: 0px; margin: var(--space-6) 0; display: grid; gap: var(--space-3); font-size: 14px; }\n\n.pricing-card__list li::before { content: \"✓\"; color: var(--color-accent); font-weight: 700; margin-right: var(--space-2); }\n\n.pricing-card .btn { width: 100%; justify-content: center; }\n\n[data-ea-id=\"0\"]::before {\n  content: \"Most popular\";\n  display: block;\n  position: absolute;\n  width: 77.7969px;\n  height: 15px;\n  top: 16px;\n  right: 16px;\n  bottom: 269px;\n  left: 218.203px;\n  margin: 0px;\n  padding: 2px 12px;\n  background-color: rgb(59, 130, 246);\n  background: rgb(59, 130, 246) none repeat scroll 0% 0% / auto padding-box border-box;\n  border: 0px none rgb(255, 255, 255);\n  border-radius: 999px;\n  color: rgb(255, 255, 255);\n  font-size: 12px;\n  font-weight: 600;\n  font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  opacity: 1;\n  transform: none;\n  z-index: auto;\n  box-shadow: none;\n  overflow: visible;\n}\n\n[data-ea-id=\"5\"]::before {\n  content: \"✓\";\n  display: inline;\n  position: static;\n  width: auto;\n  height: auto;\n  top: auto;\n  right: auto;\n  bottom: auto;\n  left: auto;\n  margin: 0px 8px 0px 0px;\n  padding: 0px;\n  background-color: rgba(0, 0, 0, 0);\n  background: rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box;\n  border: 0px none rgb(59, 130, 246);\n  border-radius: 0px;\n  color: rgb(59, 130, 246);\n  font-size: 14px;\n  font-weight: 700;\n  font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  opacity: 1;\n  transform: none;\n  z-index: auto;\n  box-shadow: none;\n  overflow: visible;\n}\n\n[data-ea-id=\"6\"]::before {\n  content: \"✓\";\n  display: inline;\n  position: static;\n  width: auto;\n  height: auto;\n  top: auto;\n  right: auto;\n  bottom: auto;\n  left: auto;\n  margin: 0px 8px 0px 0px;\n  padding: 0px;\n  background-color: rgba(0, 0, 0, 0);\n  background: rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box;\n  border: 0px none rgb(59, 130, 246);\n  border-radius: 0px;\n  color: rgb(59, 130, 246);\n  font-size: 14px;\n  font-weight: 700;\n  font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  opacity: 1;\n  transform: none;\n  z-index: auto;\n  box-shadow: none;\n  overflow: visible;\n}\n\n[data-ea-id=\"7\"]::before {\n  content: \"✓\";\n  display: inline;\n  position: static;\n  width: auto;\n  height: auto;\n  top: auto;\n  right: auto;\n  bottom: auto;\n  left: auto;\n  margin: 0px 8px 0px 0px;\n  padding: 0px;\n  background-color: rgba(0, 0, 0, 0);\n  background: rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box;\n  border: 0px none rgb(59, 130, 246);\n  border-radius: 0px;\n  color: rgb(59, 130, 246);\n  font-size: 14px;\n  font-weight: 700;\n  font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n  opacity: 1;\n  transform: none;\n  z-index: auto;\n  box-shadow: none;\n  overflow: visible;\n}\n```"
+}

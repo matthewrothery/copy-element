@@ -1,3 +1,4 @@
+import type { ComponentProps } from 'react'
 import Image from 'next/image'
 import { StructuredData } from '@/components/StructuredData'
 import { DEFAULT_FAQ_ITEMS } from '@/components/FAQ/constants'
@@ -7,11 +8,9 @@ import { Section } from '@/components/Section'
 import { SectionHeading } from '@/components/SectionHeading'
 import { FeatureSection } from '@/components/FeatureSection'
 import { FeatureGrid } from '@/components/FeatureGrid'
-import { FeatureTable } from '@/components/FeatureTable'
-import type { FeatureTableRow } from '@/components/FeatureTable'
+import { ComparisonTable } from '@/components/ComparisonTable'
 import { CTABlock } from '@/components/CTABlock'
 import { FAQ } from '@/components/FAQ'
-import './page.css'
 import { Hero } from '@/components/Hero'
 import { SITE_URL } from '@/lib/publicConfig'
 import {
@@ -26,21 +25,21 @@ const FEATURES_TITLE = 'UI Capture Features for AI Workflows'
 const FEATURES_DESCRIPTION =
   'Capture any UI element, copy clean HTML, generate AI-ready prompts, and load snippets into Cursor or other MCP-compatible editors.'
 
-const FEATURE_TABLE_ROWS: FeatureTableRow[] = [
-  { feature: 'Capture any UI element in one click', status: 'yes' },
-  { feature: 'Copy clean HTML with inline styles', status: 'yes' },
-  { feature: 'Generate AI-ready prompts', status: 'yes' },
+const FEATURE_TABLE_ROWS: ComponentProps<typeof ComparisonTable>['rows'] = [
+  { feature: 'Capture any UI element in one click', ours: 'yes' },
+  { feature: 'Copy clean HTML with inline styles', ours: 'yes' },
+  { feature: 'Generate AI-ready prompts', ours: 'yes' },
   {
     feature: 'Connect via MCP server',
     note: 'Works with Cursor, Windsurf, and any MCP-compatible editor.',
-    status: 'yes'
+    ours: 'yes'
   },
-  { feature: 'Save to your personal library', status: 'yes' },
-  { feature: 'Sync across devices', status: 'yes' },
+  { feature: 'Save to your personal library', ours: 'yes' },
+  { feature: 'Sync across devices', ours: 'yes' },
   {
     feature: 'Advanced codebase-aware prompts',
     note: 'Includes your file structure, conventions, and style rules.',
-    status: 'yes'
+    ours: 'yes'
   }
 ]
 
@@ -66,25 +65,22 @@ export default function FeaturesPage (): React.ReactElement {
         ]}
       />
       <Header />
-      <main>
-        <Section center>
-          <Hero
-            title='Become a UI master.'
-            subtitle='Designed to help you capture, copy, and build UI faster than ever before.'
-            media={
-              <Image
-                src='/assets/elementarmory.gif'
-                alt='Element Armory'
-                width={940}
-                height={557}
-              />
-            }
-          />
-        </Section>
+      <main id="main">
+        <Hero
+          title='Become a UI master.'
+          subtitle='Designed to help you capture, copy, and build UI faster than ever before.'
+          media={
+            <Image
+              src='/assets/elementarmory.gif'
+              alt='Element Armory'
+              width={940}
+              height={557}
+            />
+          }
+        />
 
         <Section id='capture'>
           <FeatureSection
-            subheading='Capture'
             title='One click. Clean code. Zero friction.'
             subtitle='Hover any element on any site and click. No DevTools, no copy-paste archaeology.'
             tabs={[
@@ -106,7 +102,6 @@ export default function FeaturesPage (): React.ReactElement {
 
         <Section id='ai'>
           <FeatureSection
-            subheading='AI integration'
             title='Your AI tool already knows what to build.'
             subtitle={
               <>
@@ -140,7 +135,6 @@ export default function FeaturesPage (): React.ReactElement {
 
         <Section id='library'>
           <FeatureGrid
-            subheading='Library'
             title='Your UI collection. Always one click away.'
             subtitle={
               <>
@@ -169,14 +163,11 @@ export default function FeaturesPage (): React.ReactElement {
         </Section>
 
         <Section id='all-features'>
-          <div className='features-table-section'>
-            <SectionHeading
-              title='Everything in one place.'
-              subtitle='The full feature set-no footnotes.'
-              titleId='features-table-heading'
-            />
-            <FeatureTable rows={FEATURE_TABLE_ROWS} />
-          </div>
+          <SectionHeading
+            title='Everything in one place.'
+            subtitle='The full feature set-no footnotes.'
+          />
+          <ComparisonTable ours={{ name: 'Element Armory' }} rows={FEATURE_TABLE_ROWS} />
         </Section>
 
         <Section id='faq'>
@@ -186,9 +177,8 @@ export default function FeaturesPage (): React.ReactElement {
         <Section id='cta'>
           <CTABlock />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   )
 }

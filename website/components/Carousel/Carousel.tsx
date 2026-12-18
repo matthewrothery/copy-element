@@ -215,8 +215,8 @@ export function Carousel({
               type="button"
               className="carousel-nav-button"
               aria-label="Previous slide"
-              onClick={() => scrollByCard("prev")}
-              disabled={isAtStart}
+              onClick={() => !isAtStart && scrollByCard("prev")}
+              aria-disabled={isAtStart}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M15.5 4.5L8 12l7.5 7.5" />
@@ -226,8 +226,8 @@ export function Carousel({
               type="button"
               className="carousel-nav-button"
               aria-label="Next slide"
-              onClick={() => scrollByCard("next")}
-              disabled={isAtEnd}
+              onClick={() => !isAtEnd && scrollByCard("next")}
+              aria-disabled={isAtEnd}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M8.5 4.5L16 12l-7.5 7.5" />

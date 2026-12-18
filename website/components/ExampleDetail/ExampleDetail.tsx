@@ -2,14 +2,12 @@
 
 import { useState, useRef } from "react";
 import type { Example } from "@/data/examples";
+import { useToast } from "@/components/Toast";
+import { buildSrcDoc } from "@/lib/exampleSrcDoc";
 import { ExampleCodeEditor } from "./ExampleCodeEditor";
 import { ExamplePreview } from "./ExamplePreview";
 import { ExampleActionBar } from "./ExampleActionBar";
 import "./ExampleDetail.css";
-
-function buildSrcDoc(html: string, css: string): string {
-  return `<html><head><style>${css}</style></head><body>${html}</body></html>`;
-}
 
 export function ExampleDetail({
   example,
@@ -21,7 +19,7 @@ export function ExampleDetail({
   const [srcDoc, setSrcDoc] = useState(() =>
     buildSrcDoc(example.html, example.css)
   );
-  const [toast, setToast] = useState<string | null>(null);
+  const { toast, showToast } = useToast();
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   function scheduleUpdate(nextHtml: string, nextCss: string): void {
@@ -39,11 +37,6 @@ export function ExampleDetail({
   function handleCssChange(val: string): void {
     setCss(val);
     scheduleUpdate(html, val);
-  }
-
-  function showToast(msg: string): void {
-    setToast(msg);
-    setTimeout(() => setToast(null), 2500);
   }
 
   return (
@@ -64,11 +57,7 @@ export function ExampleDetail({
         />
         <ExamplePreview srcDoc={srcDoc} />
       </div>
-      {toast !== null && (
-        <div className="detail-toast" role="status">
-          {toast}
-        </div>
-      )}
+      {toast}
     </div>
   );
 }

@@ -41,6 +41,31 @@ These rules are specific to the website and do not apply to the extension popup 
 
 If a component requires different behavior from shared rules, annotate with: `WebsiteConstraint: <reason>`
 
+### Shared Components
+
+Use these before writing a new one:
+
+| Need | Component |
+|---|---|
+| Page top with an install button / without | `Hero` / `PageHero`, directly inside `<main>` |
+| Section spacing and width | `Section` (`narrow` for text and forms) |
+| Section title | `SectionHeading` |
+| Any button or button-looking link | `Button`, or `ChromeStoreCtaButton` for installs (it tracks clicks) |
+| Install prompt at the end of a page / inside an article | `CTABlock` / `InlineCta` |
+| Questions | `FAQ` (`compact` in articles). JSON-LD stays in the page |
+| Feature table, with or without a competitor | `ComparisonTable` |
+| "Element Armory vs X" page | `ComparePage` plus a file in `data/comparisons` |
+| Form fields, messages, submit | `components/Form` and `lib/formError.ts` |
+| "Copied" notice | `Toast` |
+| Browser frame, underline, sketches | `WindowFrame`, `Highlight`, `Doodle` |
+| Animated product demo | `components/Demo` with `useDemoTimeline` |
+
+Each page renders `<Header />`, `<main id="main">`, `<Footer />` as siblings. The skip link targets `#main`.
+
+### Checks
+
+`npm run build` fails on raw colours and undefined tokens in CSS. Allow a brand colour with `/* raw-color: reason */` on the same line. `README.md` lists the SEO and page checks to run after a UI change.
+
 ### Maintenance
 
 - Update shared conventions in root `CLAUDE.md` first
@@ -89,36 +114,14 @@ When creating a carousel that needs to bleed to viewport edges while staying ins
 
 ```css
 .carousel {
-  width: 100%;
-  /* NO position, left, right, margin-left, margin-right, or max-width here */
+  --carousel-edge: max(var(--gutter), calc((100vw - var(--content-max-width)) / 2 + var(--gutter)));
+  /* NO position, left, right, margin or max-width here */
 }
 
 .carousel-track {
-  margin-left: calc(-1 * max(var(--carousel-padding-inline), calc((100vw - var(--content-max-width)) / 2 + 20px)));
-  margin-right: calc(-1 * max(var(--carousel-padding-inline), calc((100vw - var(--content-max-width)) / 2 + 20px)));
-  padding-left: max(var(--carousel-padding-inline), calc((100vw - var(--content-max-width)) / 2 + 20px));
-  padding-right: max(var(--carousel-padding-inline), calc((100vw - var(--content-max-width)) / 2 + 20px));
-  width: 100vw;
-  display: flex;
+  margin-inline: calc(-1 * var(--carousel-edge));
+  padding-inline: var(--carousel-edge);
   overflow-x: auto;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
-}
-
-.carousel-controls {
-  width: 100%;
-  max-width: var(--content-max-width);
-  margin: var(--carousel-controls-margin-top) auto 0;
-  padding-inline: max(var(--carousel-padding-inline), calc((100vw - var(--content-max-width)) / 2 + 20px));
-}
-
-@media (max-width: 1280px) {
-  .carousel-track {
-    margin-left: calc(-1 * var(--carousel-padding-inline));
-    margin-right: calc(-1 * var(--carousel-padding-inline));
-    padding-left: var(--carousel-padding-inline);
-    padding-right: var(--carousel-padding-inline);
-  }
 }
 ```
 
@@ -126,21 +129,17 @@ Parent requirements: `overflow: visible` on the parent, standard section padding
 
 ---
 
-### Rule: Use PageHero for Content/Utility Page Heroes
+### Rule: Let Section Own Vertical Space
 
-Content and utility pages (help, terms, privacy, cookies, etc.) must use the `PageHero` component from `website/components/PageHero`. Do not put `h1`/`p` directly inside a plain outer `Section`.
+`Section` adds `--section-y` above and below its content, and `PageHero` and `Hero` bring their own spacing. Put heroes straight into `<main>`, never inside a `Section`, and don't add margins between sections.
 
-**Why:** The outer `Section` has `gap: var(--section-gap)` = 256px. Placing `h1` and `p` directly inside it puts 256px of gap between them, making the hero enormous. The fix is always `outer Section → inner Section → content`. The inner `section-inner` uses `gap: var(--space-5)` (32px). `PageHero` encapsulates this pattern correctly.
+**Why:** Spacing used to come from `gap` on the parent, which put huge gaps between a heading and its text. Nesting a hero in a `Section` doubles the space the same way.
 
 ```tsx
-// Correct
-<PageHero title="Privacy Policy" subtitle="How we handle your data." />
-
-// Wrong - 256px gap between h1 and p due to --section-gap
-<Section style={{ paddingTop: "var(--space-7)" }}>
-  <h1 className="page-title">Privacy Policy</h1>
-  <p className="page-subtitle">How we handle your data.</p>
-</Section>
+<main id="main">
+  <PageHero title="Privacy Policy" subtitle="How we handle your data." />
+  <Section narrow>…</Section>
+</main>
 ```
 
 ---

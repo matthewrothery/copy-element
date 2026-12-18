@@ -8,7 +8,6 @@ export type FeaturedContentItem = {
   title: string;
   excerpt: string;
   image: string;
-  imageAlt?: string;
   type: "blog" | "guide";
 };
 
@@ -18,24 +17,16 @@ type FeaturedContentProps = {
 
 export function FeaturedContent({ items }: FeaturedContentProps): React.ReactElement {
   return (
-    <section className="featured-content" aria-labelledby="featured-content-heading">
+    <>
       <SectionHeading
-        titleId="featured-content-heading"
         title="Guides and articles"
         subtitle="Practical resources on capturing UI, vibe coding, and building with AI tools."
       />
       <Carousel ariaLabel="Featured guides and articles" snap showProgress>
         {items.map((item) => (
           <Link key={item.href} href={item.href} className="featured-card">
-            <div className="featured-card__image-wrap">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={item.image}
-                alt={item.imageAlt ?? item.title}
-                className="featured-card__image"
-                loading="lazy"
-              />
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={item.image} alt="" className="featured-card__image" loading="lazy" />
             <div className="featured-card__body">
               <span className="featured-card__type">
                 {item.type === "blog" ? "Article" : "Guide"}
@@ -46,6 +37,6 @@ export function FeaturedContent({ items }: FeaturedContentProps): React.ReactEle
           </Link>
         ))}
       </Carousel>
-    </section>
+    </>
   );
 }

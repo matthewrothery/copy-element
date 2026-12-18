@@ -1,57 +1,52 @@
-/* SectionHeading – self-contained, shared section heading block */
 .section-heading {
-  --section-heading-title-size: var(--typo-headline);
-  --section-heading-subtitle-size: var(--typo-headline-subtitle);
-  --section-heading-pill-size: var(--typo-label);
-  --section-heading-title-color: var(--text);
-  --section-heading-subtitle-color: var(--text-muted);
-  --section-heading-pill-bg: var(--surface);
-  --section-heading-pill-border: var(--border);
-  --section-heading-pill-color: var(--text-muted);
-
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: var(--space-3);
+  justify-content: space-between;
+  gap: var(--spacing-32);
+  margin-bottom: var(--spacing-48);
+}
+
+.section-heading--center {
+  justify-content: center;
   text-align: center;
-  position: relative;
 }
 
-.section-heading--left {
-  text-align: left;
-  align-items: flex-start;
+.section-heading__title {
+  max-width: 18em;
+  font-size: var(--typo-headline);
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.1;
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
 }
 
-.section-heading-pill {
-  background-color: var(--section-heading-pill-bg);
-  border: 1px solid var(--section-heading-pill-border);
-  border-radius: var(--radius-pill);
-  padding: 2px var(--space-2);
-  font-size: var(--section-heading-pill-size);
-  font-weight: var(--font-weight-semibold);
-  color: var(--section-heading-pill-color);
-  line-height: 1.4;
+.section-heading__subtitle {
+  max-width: 640px;
+  margin-top: var(--spacing-12);
+  color: var(--text-body);
+  font-size: var(--typo-headline-subtitle);
+  line-height: 1.45;
+  text-wrap: pretty;
 }
 
-.section-heading-title {
-  font-size: var(--section-heading-title-size);
-  font-weight: var(--font-weight-bold);
-  line-height: 1.25em;
-  color: var(--section-heading-title-color);
-  margin: 0;
-  letter-spacing: -0.02em;
+.section-heading--center .section-heading__subtitle {
+  margin-inline: auto;
 }
 
-.section-heading-subtitle {
-  font-size: var(--section-heading-subtitle-size);
-  font-weight: var(--font-weight-normal);
-  line-height: 1.4em;
-  color: var(--section-heading-subtitle-color);
-  max-width: 50ch;
-  margin: 0;
+.section-heading__art {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-16);
+  margin-right: var(--spacing-16);
 }
 
-.section-heading-subtitle strong {
-  color: var(--section-heading-title-color);
+@media (max-width: 760px) {
+  .section-heading {
+    margin-bottom: var(--spacing-32);
+  }
+
+  .section-heading__art {
+    display: none;
+  }
 }

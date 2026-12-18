@@ -16,7 +16,7 @@ export function ExampleCodeEditor({
   return (
     <div className="code-editor">
       <div className="code-pane">
-        <label className="code-pane-label">HTML</label>
+        <span className="code-pane-label" aria-hidden="true">HTML</span>
         <textarea
           className="code-textarea"
           value={html}
@@ -28,9 +28,8 @@ export function ExampleCodeEditor({
           aria-label="HTML editor"
         />
       </div>
-      <div className="code-divider" />
       <div className="code-pane">
-        <label className="code-pane-label">CSS</label>
+        <span className="code-pane-label" aria-hidden="true">CSS</span>
         <textarea
           className="code-textarea"
           value={css}

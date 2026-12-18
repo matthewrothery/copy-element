@@ -1,0 +1,22 @@
+# Known issues
+
+Found on 2026-12-17 while recording the website baseline. All are live today.
+
+- [x] Dead links: the sign-in page links to `/contact` (404). Now `/support`.
+- [x] Dead links: `/url-sitemap` lists 5 tools that don't exist: CSS to Tailwind, shadow, gradient, border radius and UI prompt generators.
+- [ ] About 50 articles and the example edit pages don't have exactly one H1. Most likely the article body repeats the title.
+- [x] The hero fades in over about 3 seconds and ignores reduced motion. This also delays the largest paint. The redesign replaces it.
+- [x] Lint: 2 errors (`Analytics.tsx`, `HtmlToReactConverter.tsx`). Three `<img>` warnings remain.
+
+Found on 2026-12-18 during the redesign. Not caused by it.
+
+- [ ] `/topics` shows internal SEO notes to visitors: "Visible in search; needs a stronger click path", "Search-informed pages with strong developer intent". Needs real descriptions (`app/topics/page.tsx`).
+- [ ] Signed-out visitors to `/billing` and `/account` are sent to `/sign-in?redirect=…`, but `SignInForm` reads `return_to`, so they don't come back to the page they wanted.
+- [ ] The extension saves `assetReplacementMode`, but the capture code never reads it.
+- [ ] `/features` copy has hyphens where dashes were removed ("structure-layout", "syncs to your account-so you can").
+- [ ] Topic and blog cover images are full-size PNGs (up to 1.6 MB) with no width or height. On articles they are the largest paint (about 9.6 s on simulated mobile). Convert to WebP at display size and add dimensions.
+- [ ] Some topic and blog pages have two H1s because the markdown body starts with one.
+- [ ] The noindex post `ai-coding-agents-consolidation-security-reckoning` is listed in `sitemap.xml`.
+- [ ] Home and compare pages: LCP about 2.7–2.9 s on simulated mobile, just over the 2.5 s target.
+- [ ] Pausing or scrolling away from a looping demo restarts it from the first step.
+

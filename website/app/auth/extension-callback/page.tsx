@@ -23,7 +23,7 @@ function CallbackFallback(): React.ReactElement {
 
 export default function ExtensionCallbackPage(): React.ReactElement {
   return (
-    <main>
+    <main id="main">
       <Suspense fallback={<CallbackFallback />}>
         <ExtensionCallback />
       </Suspense>

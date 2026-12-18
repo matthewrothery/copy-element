@@ -1,67 +1,56 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState, type ReactElement, type ReactNode } from "react";
 import Image from "next/image";
-import { MediaPlaceholder } from "@/components/MediaPlaceholder";
 import { SectionHeading } from "@/components/SectionHeading";
-import type { FeatureSectionProps, FeatureTab } from "./types";
+import { WindowFrame } from "@/components/WindowFrame";
 import "./FeatureSection.css";
 
-function slugify(s: string): string {
-  return s.replace(/\s+/g, "-").toLowerCase();
-}
+type FeatureTab = {
+  title: string;
+  description: string;
+  image: string;
+};
 
-export function FeatureSection({
-  subheading,
-  title,
-  subtitle,
-  tabs,
-}: FeatureSectionProps): React.ReactElement {
+type FeatureSectionProps = {
+  title: string;
+  subtitle: ReactNode;
+  tabs: FeatureTab[];
+};
+
+/** Feature list with one picture that follows the chosen feature. Every description stays readable. */
+export function FeatureSection({ title, subtitle, tabs }: FeatureSectionProps): ReactElement {
   const [activeIndex, setActiveIndex] = useState(0);
-  const id = slugify(title);
-  const activeTab = tabs[activeIndex];
+  const pictureId = useId();
+  const active = tabs[activeIndex];
 
   return (
-    <section className="feature-section" aria-labelledby={`feature-title-${id}`}>
-      <SectionHeading
-        subheading={subheading}
-        title={title}
-        subtitle={subtitle}
-        titleId={`feature-title-${id}`}
-        align="left"
-      />
-      <div className="feature-row">
-        <div className="feature-tabs">
-          {tabs.map((tab: FeatureTab, i: number) => (
-            <button
-              key={tab.title}
-              type="button"
-              className={`feature-tab ${i === activeIndex ? "active" : ""}`}
-              onClick={() => setActiveIndex(i)}
-            >
-              <h4 className="feature-tab-title">{tab.title}</h4>
-              <p className="feature-tab-desc">{tab.description}</p>
-            </button>
+    <>
+      <SectionHeading title={title} subtitle={subtitle} />
+      <div className="feature-section">
+        <div className="feature-section__tabs">
+          {tabs.map((tab, index) => (
+            <div key={tab.title} className="feature-tab" data-active={index === activeIndex || undefined}>
+              <h3>
+                <button
+                  type="button"
+                  aria-pressed={index === activeIndex}
+                  aria-controls={pictureId}
+                  onClick={() => setActiveIndex(index)}
+                >
+                  {tab.title}
+                </button>
+              </h3>
+              <p>{tab.description}</p>
+            </div>
           ))}
         </div>
-        <div className="feature-media">
-          {activeTab.image ? (
-            <div key={activeIndex} className="feature-media-image-wrap">
-              <Image
-                src={activeTab.image}
-                alt=""
-                fill
-                sizes="(max-width: 884px) 75vw, (max-width: 1280px) 45vw, 480px"
-                className="feature-media-image"
-              />
-            </div>
-          ) : (
-            <div key={activeIndex} className="feature-media-placeholder-wrap">
-              <MediaPlaceholder label={activeTab.title} />
-            </div>
-          )}
-        </div>
+        <WindowFrame title={active.title} id={pictureId} className="feature-section__media">
+          <div className="feature-section__picture">
+            <Image key={active.image} src={active.image} alt="" fill sizes="(max-width: 900px) 100vw, 580px" />
+          </div>
+        </WindowFrame>
       </div>
-    </section>
+    </>
   );
 }

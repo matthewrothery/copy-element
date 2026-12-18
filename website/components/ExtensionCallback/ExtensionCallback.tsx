@@ -2,6 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
+import { Button } from "@/components/Button";
 import { apiFetch } from "@/lib/api";
 import "./ExtensionCallback.css";
 
@@ -61,15 +62,11 @@ export function ExtensionCallback(): React.ReactElement {
   return (
     <div className="extension-callback">
       <h1 className="extension-callback-title">Connect extension</h1>
-      <p className="extension-callback-status">{message}</p>
+      <p className="extension-callback-status" role="status">{message}</p>
       {failed && (
-        <button
-          type="button"
-          className="extension-callback-retry"
-          onClick={() => window.close()}
-        >
+        <Button variant="secondary" onClick={() => window.close()}>
           Close tab
-        </button>
+        </Button>
       )}
     </div>
   );

@@ -1,260 +1,175 @@
-import Image from "next/image";
-import { StructuredData } from "@/components/StructuredData";
+import type { Metadata } from "next";
+import Link from "next/link";
+import type { ReactElement } from "react";
+import { CTABlock } from "@/components/CTABlock";
+import { CompareDemo, HeroDemo, InspectorDemo, LibraryDemo } from "@/components/Demo";
+import { Doodle } from "@/components/Doodle";
+import { ElementsShowcase } from "@/components/ElementsShowcase";
+import { FAQ } from "@/components/FAQ";
 import { DEFAULT_FAQ_ITEMS } from "@/components/FAQ/constants";
+import { FeaturedContent } from "@/components/FeaturedContent";
+import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
-import { FeatureSection } from "@/components/FeatureSection";
-import { FeatureGrid } from "@/components/FeatureGrid";
-import { ElementsShowcase } from "@/components/ElementsShowcase";
-import { SnippetHero } from "@/components/SnippetHero";
-import { PipelineDiagramSection } from "@/components/PipelineDiagram";
-import { CTABlock } from "@/components/CTABlock";
-import { FAQ } from "@/components/FAQ";
-import { Footer } from "@/components/Footer";
+import { Highlight } from "@/components/Highlight";
+import { IconPoints } from "@/components/IconPoints";
+import { LogoMarquee } from "@/components/LogoMarquee";
 import { Section } from "@/components/Section";
-import { FeaturedContent, type FeaturedContentItem } from "@/components/FeaturedContent";
-import { EXAMPLES } from "@/data/examples";
+import { SectionHeading } from "@/components/SectionHeading";
+import { StructuredData } from "@/components/StructuredData";
+import { FEATURED_CONTENT } from "@/data/featuredContent";
+import { BENEFITS, HOW_STEPS, MCP_CLIENTS, MCP_COMMAND } from "@/data/homepage";
 import { SITE_URL } from "@/lib/publicConfig";
-import {
-  buildPageMetadata,
-  faqPageSchema,
-  HOME_DESCRIPTION,
-  HOME_TITLE,
-  webPageSchema,
-} from "@/lib/seo";
+import { buildPageMetadata, faqPageSchema, HOME_DESCRIPTION, HOME_TITLE, webPageSchema } from "@/lib/seo";
+import "./home.css";
 
-export const metadata = buildPageMetadata({
+export const metadata: Metadata = buildPageMetadata({
   title: HOME_TITLE,
   description: HOME_DESCRIPTION,
   path: "/",
 });
 
-const homePageUrl = SITE_URL;
-
-const FEATURED_CONTENT: FeaturedContentItem[] = [
-  {
-    href: "/blog/copy-any-website-element-and-convert-it-to-react",
-    title: "Copy Any Website Element and Convert It to React",
-    excerpt: "A practical workflow for capturing UI from any site and rebuilding it as a clean React component.",
-    image: "/blog/copy-any-website-element-and-convert-it-to-react.jpg",
-    type: "blog",
-  },
-  {
-    href: "/topics/copy-ui-from-websites/copy-css-from-website/easiest-way-to-copy-css",
-    title: "Easiest Way to Copy CSS from Any Website",
-    excerpt: "Compare manual DevTools methods vs automated extraction, with real workflows for AI tools.",
-    image: "/topic-images/copy-ui-from-websites/copy-css-from-website/easiest-way-to-copy-css.png",
-    type: "guide",
-  },
-  {
-    href: "/topics/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude",
-    title: "Capture UI for Claude Code",
-    excerpt: "Feed production-quality HTML and CSS directly into Claude Code for faster, more accurate component generation.",
-    image: "/topic-images/ai-coding-workflows/claude-code-workflows/capture-ui-for-claude.png",
-    type: "guide",
-  },
-  {
-    href: "/topics/ai-coding-workflows/cursor-workflows/send-html-to-cursor",
-    title: "Send HTML to Cursor",
-    excerpt: "Capture any live UI element and drop it straight into Cursor as working context — no manual copy-paste.",
-    image: "/topic-images/ai-coding-workflows/cursor-workflows/send-html-to-cursor.png",
-    type: "guide",
-  },
-  {
-    href: "/blog/how-to-vibe-code-beautiful-ui",
-    title: "How to Vibe Code Beautiful UI",
-    excerpt: "Stop asking AI to invent everything. Give it structure, references, and constraints — here's the workflow.",
-    image: "/blog/how-to-vibe-code-beautiful-ui.jpg",
-    type: "blog",
-  },
-  {
-    href: "/topics/copy-ui-from-websites/copy-html-css-together/copy-production-ready-ui",
-    title: "Copy Production-Ready UI from Live Websites",
-    excerpt: "Extract complete HTML and CSS from any live website in one click. Clean output you can paste straight into your project.",
-    image: "/topic-images/copy-ui-from-websites/copy-html-css-together/copy-production-ready-ui.jpeg",
-    type: "guide",
-  },
-  {
-    href: "/blog/vibe-code-ui",
-    title: "How to Vibe Code UI Without Getting Stuck",
-    excerpt: "Capture real interfaces, break them into pieces, and rebuild with intent. The fastest path out of a stuck vibe session.",
-    image: "/blog/vibe-code-ui.jpg",
-    type: "blog",
-  },
-  {
-    href: "/topics/tool-alternatives/divmagic-alternative/divmagic-for-ai-coding",
-    title: "DivMagic for AI Coding: Why It Falls Short",
-    excerpt: "DivMagic is built for design conversion. AI coding workflows need something different — here's what works better.",
-    image: "/topic-images/tool-alternatives/divmagic-alternative/divmagic-for-ai-coding.png",
-    type: "guide",
-  },
-];
-
-export default function Home(): React.ReactElement {
+export default function Home(): ReactElement {
   return (
     <>
       <StructuredData
         data={[
-          webPageSchema({
-            name: HOME_TITLE,
-            description: HOME_DESCRIPTION,
-            path: "/",
-          }),
-          faqPageSchema(DEFAULT_FAQ_ITEMS, homePageUrl),
+          webPageSchema({ name: HOME_TITLE, description: HOME_DESCRIPTION, path: "/" }),
+          faqPageSchema(DEFAULT_FAQ_ITEMS, SITE_URL),
         ]}
       />
       <Header />
-      <main>
-        <Section center>
-          <Hero media={<Image src="/assets/elementarmory.gif" alt="Element Armory" width={940} height={557} />} />
+      <main id="main">
+        <Hero
+          size="display"
+          title={
+            <>
+              Capture UI from <Highlight>any site</Highlight> and rebuild it with AI.
+            </>
+          }
+          subtitle="Clean. Clear. Powerful. Click any element, keep its HTML and CSS, and hand it to Claude Code, Cursor or ChatGPT."
+          hint="No signup required for your first 10 saved captures"
+          media={<HeroDemo />}
+        />
+        <LogoMarquee />
+
+        <Section id="compare">
+          <SectionHeading
+            title={
+              <>
+                Give your AI the <Highlight>real thing</Highlight>, not a screenshot
+              </>
+            }
+            subtitle="A screenshot makes your AI guess. A capture gives it the element's real HTML and CSS, so the first build starts close."
+            art={
+              <>
+                <Doodle shape="cursor" width={90} motion="bob" />
+                <Doodle shape="box" width={120} />
+              </>
+            }
+          />
+          <CompareDemo />
         </Section>
 
-        <Section>
+        <Section id="how">
+          <SectionHeading
+            title={
+              <>
+                From install to <Highlight>built</Highlight> in three steps
+              </>
+            }
+            subtitle="Three captures is all it takes to see how it fits your workflow."
+            art={
+              <>
+                <Doodle shape="star" width={40} tone="accent" motion="twinkle" />
+                <Doodle shape="bot" width={104} motion="bob" />
+              </>
+            }
+          />
+          <div className="home-how">
+            <ol className="home-how__steps">
+              {HOW_STEPS.map(({ title, text }) => (
+                <li key={title}>
+                  <p>
+                    <strong>{title}.</strong> {text}
+                  </p>
+                </li>
+              ))}
+            </ol>
+            <LibraryDemo />
+          </div>
+        </Section>
+
+        <Section id="benefits">
+          <SectionHeading
+            title={
+              <>
+                Help your AI get it <Highlight>right</Highlight> the first time
+              </>
+            }
+            subtitle="The details that usually take three more prompts come with the capture."
+            art={<Doodle shape="bubble" width={130} motion="bob" />}
+          />
+          <InspectorDemo />
+          <div className="home-points">
+            <IconPoints points={BENEFITS} />
+          </div>
+        </Section>
+
+        <Section id="mcp">
+          <SectionHeading
+            title={
+              <>
+                <Highlight>Connect</Highlight> your favorite AI
+              </>
+            }
+            subtitle="Use the same capture in your terminal, your editor or a chat window. Set it up once."
+            art={
+              <>
+                <Doodle shape="bot" width={96} />
+                <Doodle shape="bubble" width={110} motion="bob" />
+              </>
+            }
+          />
+          <IconPoints points={MCP_CLIENTS} />
+          <div className="home-mcp">
+            <p>Connect Claude Code with one command. MCP needs a free account, which includes 10 requests a month.</p>
+            <pre tabIndex={0} aria-label="Command to add the MCP server to Claude Code">
+              <code>{MCP_COMMAND}</code>
+            </pre>
+          </div>
+        </Section>
+
+        <Section id="examples">
           <ElementsShowcase
-            subheading="Real captures"
-            title="Built from what already works."
+            title="Built from what already works"
             subtitle="Admire a UI pattern? Capture it. Study it. Build from it."
-            items={EXAMPLES.map((ex) => ({
-              exampleId: ex.id,
-              alt: ex.name,
-              label: ex.name,
-            }))}
           />
-        </Section>
-
-        <Section>
-          <SnippetHero subheading="Snippet library" />
-        </Section>
-
-        <Section center>
-          <PipelineDiagramSection />
-        </Section>
-
-        <Section id="features">
-          <FeatureSection
-            subheading="How it works"
-            title="Click. Copy. Build."
-            subtitle="Any element, any page. Capture in one click, copy an AI or MCP prompt, then rebuild with your tools."
-            tabs={[
-              {
-                title: "Click to capture",
-                description:
-                  "Hover any element and click to capture. Element Armory keeps the markup and just the styles that matter.",
-                image: "/assets/one-click-capture.png",
-              },
-              {
-                title: "Copy AI or MCP prompt",
-                description:
-                  "Copy a prompt with full HTML, styles, and layout context, or connect MCP to load it automatically.",
-                image: "/assets/copy-ai-or-mcp-prompt.png",
-              },
-              {
-                title: "Rebuild with AI",
-                description:
-                  "Use the prompt to rebuild, refactor, or match layouts. Built it fast, build it today.",
-                image: "/assets/claude-code.png",
-              },
-            ]}
-          />
-        </Section>
-
-        <Section>
-          <FeatureSection
-            subheading="Your library"
-            title="Save the good ones. Use them later."
-            subtitle="Build a personal library of UI components from any site. Organized, always one click from your clipboard."
-            tabs={[
-              {
-                title: "Auto-save captures",
-                description: "Capture any element and it's automatically saved to your library.",
-                image: "/assets/auto-save-capture.png",
-              },
-              {
-                title: "Copy anytime",
-                description: "Copy elements from your library anytime - even offline.",
-                image: "/assets/copy-anytime.png",
-              },
-              {
-                title: "Preview & edit",
-                description: "Preview elements and edit code before copying.",
-                image: "/assets/preview-and-edit.png",
-              },
-            ]}
-          />
-        </Section>
-
-        <Section>
-          <FeatureGrid
-            title="Paste-ready. Every time."
-            subtitle="Clean output that drops straight into your project. No cleanup, no reformatting."
-            cards={[
-              {
-                title: "Copy code snippets",
-                description:
-                  "Clean HTML with scoped styles. Paste directly into any project or framework.",
-                image: "/assets/copy-code-snippet.png",
-              },
-              {
-                title: "Copy AI prompt",
-                description:
-                  "A ready-made prompt with HTML and styles to rebuild the element in any AI tool.",
-                image: "/assets/copy-ai-prompt.png",
-              },
-              {
-                title: "Copy advanced prompt",
-                description:
-                  "A codebase-aware prompt that adapts the element to match your project.",
-                image: "/assets/copy-advanced-prompt.png",
-              },
-              {
-                title: "Copy MCP prompt",
-                description:
-                  "Use with MCP to load the element directly into your editor as context.",
-                image: "/assets/copy-mcp-prompt.png",
-              },
-            ]}
-          />
-        </Section>
-
-        {/* <Section>
-          <FeatureSection
-            subheading="Built for developers"
-            title="Output your tools can actually use."
-            subtitle="Element Armory reads the page's real stylesheets-not getComputedStyle. The result is smaller, readable, class-based CSS that AI tools handle far better than inlined property dumps."
-            tabs={[
-              {
-                title: "Only what applies",
-                description:
-                  "The extension walks the page's actual stylesheets and keeps only the rules that match the captured element and its children. No bloat, no noise-just the styles that are doing work.",
-              },
-              {
-                title: "Readable by AI",
-                description:
-                  "Output is class-based CSS in a style block-the same structure AI tools are trained on. Browser defaults, transitions, animations, and pointer events are stripped so there's nothing to work around.",
-              },
-              {
-                title: "Independent of the source",
-                description:
-                  "Once captured, your snippet has no dependency on the original site. The page can change, go down, or go behind a paywall-your code stays paste-ready.",
-              },
-            ]}
-          />
-        </Section> */}
-
-        <Section id="pricing">
-          <CTABlock />
+          <p className="home-more">
+            <Link href="/examples" className="text-link">
+              Browse all examples
+            </Link>
+          </p>
         </Section>
 
         <Section id="guides">
           <FeaturedContent items={FEATURED_CONTENT} />
+          <p className="home-more">
+            <Link href="/topics" className="text-link">
+              Browse all guides
+            </Link>
+          </p>
+        </Section>
+
+        <Section id="start">
+          <CTABlock />
         </Section>
 
         <Section id="faq">
           <FAQ />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

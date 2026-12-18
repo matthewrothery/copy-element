@@ -18,7 +18,7 @@ export default function UninstallPage(): React.ReactElement {
   return (
     <>
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="Sorry to see you go."
           subtitle="Take 30 seconds to tell us why - it helps us improve."
@@ -26,8 +26,8 @@ export default function UninstallPage(): React.ReactElement {
         <Section id="feedback">
           <UninstallFeedback />
         </Section>
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }
