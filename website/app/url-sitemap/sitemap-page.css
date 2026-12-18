@@ -1,71 +1,27 @@
-/* Sitemap page layout */
-
 .sitemap-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-6);
-}
-
-.sitemap-section {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-}
-
-.sitemap-section-title {
-  font-size: var(--typo-largecopy);
-  font-weight: var(--font-weight-semibold);
-  color: var(--text);
-  margin: 0;
-  padding-bottom: var(--space-2);
-  border-bottom: 1px solid var(--border);
-}
-
-/* Override .policy-content ul padding so links align with section titles */
-.policy-content .sitemap-list {
-  margin-left: 0;
-  padding-left: 0;
-}
-
-.policy-content .sitemap-list > li {
-  margin-bottom: 0;
-}
-
-.policy-content .sitemap-list.sitemap-list--nested {
-  padding-left: var(--space-4);
-}
-
-.sitemap-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
-
-.sitemap-list--nested {
-  margin-top: var(--space-2);
-  padding-left: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: var(--spacing-48) var(--spacing-32);
 }
 
 .sitemap-section--topics {
   grid-column: 1 / -1;
 }
 
-.sitemap-link {
+.policy-content .sitemap-list {
+  display: grid;
+  gap: var(--spacing-8);
+  padding-left: 0;
+  list-style: none;
   font-size: var(--typo-copy);
-  color: var(--accent);
-  text-decoration: none;
-  text-underline-offset: 2px;
+  line-height: 1.5;
 }
 
-.sitemap-link:hover {
-  text-decoration: underline;
+.policy-content .sitemap-list li {
+  margin: 0;
 }
 
-@media (min-width: 640px) {
-  .sitemap-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
+.policy-content .sitemap-list--nested {
+  margin-top: var(--spacing-8);
+  padding-left: var(--spacing-24);
 }

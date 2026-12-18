@@ -1,6 +1,14 @@
+import type { ReactElement } from "react";
 import { SectionHeading } from "@/components/SectionHeading";
-import type { UseCaseComparisonProps } from "./types";
 import "./UseCaseComparison.css";
+
+type UseCaseComparisonProps = {
+  title?: string;
+  subtitle?: string;
+  ourTool: string;
+  theirTool: string;
+  scenarios: { scenario: string; oursApproach: string; theirsApproach: string }[];
+};
 
 export function UseCaseComparison({
   title = "Real-world scenarios",
@@ -8,27 +16,27 @@ export function UseCaseComparison({
   ourTool,
   theirTool,
   scenarios,
-}: UseCaseComparisonProps): React.ReactElement {
+}: UseCaseComparisonProps): ReactElement {
   return (
-    <div className="ucc-root">
-      <SectionHeading title={title} subtitle={subtitle} titleId="usecase-heading" />
-      <ul className="ucc-list" aria-labelledby="usecase-heading">
-        {scenarios.map((s) => (
-          <li key={s.scenario} className="ucc-card">
-            <p className="ucc-scenario">{s.scenario}</p>
-            <div className="ucc-split">
-              <div className="ucc-side ucc-side--ours">
-                <span className="ucc-side-label">{ourTool}</span>
-                <p className="ucc-side-text">{s.oursApproach}</p>
+    <>
+      <SectionHeading title={title} subtitle={subtitle} />
+      <ul className="use-cases">
+        {scenarios.map((item) => (
+          <li key={item.scenario}>
+            <h3>{item.scenario}</h3>
+            <dl>
+              <div>
+                <dt className="use-cases__ours">{ourTool}</dt>
+                <dd>{item.oursApproach}</dd>
               </div>
-              <div className="ucc-side ucc-side--theirs">
-                <span className="ucc-side-label ucc-side-label--theirs">{theirTool}</span>
-                <p className="ucc-side-text">{s.theirsApproach}</p>
+              <div>
+                <dt>{theirTool}</dt>
+                <dd>{item.theirsApproach}</dd>
               </div>
-            </div>
+            </dl>
           </li>
         ))}
       </ul>
-    </div>
+    </>
   );
 }

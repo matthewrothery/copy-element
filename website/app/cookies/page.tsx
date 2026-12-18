@@ -30,7 +30,7 @@ export default function CookiesPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main className="content-page">
+      <main id="main">
         <PageHero
           title="Cookie Policy"
           subtitle="How Element Armory uses cookies and similar technologies."
@@ -144,9 +144,8 @@ export default function CookiesPage(): React.ReactElement {
             <strong>Last updated:</strong> March 2026
           </p>
         </div>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

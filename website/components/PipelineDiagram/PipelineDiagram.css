@@ -5,43 +5,31 @@
   --pipeline-card-border: var(--border);
   --pipeline-card-border-strong: var(--border-strong);
   --pipeline-line-active: var(--accent);
-  --pipeline-line-muted: color-mix(in srgb, var(--border) 70%, transparent);
-  --pipeline-grid-dot: color-mix(in srgb, var(--border) 35%, transparent);
+  --pipeline-line-muted: var(--border);
+  --pipeline-grid-dot: var(--border);
   --pipeline-title-size: var(--typo-title);
   --pipeline-body-size: var(--typo-largecopy);
   --pipeline-micro-size: var(--typo-label);
   --pipeline-card-radius: var(--radius-lg);
-  --pipeline-card-padding: var(--space-3);
+  --pipeline-card-padding: var(--spacing-16);
   --pipeline-edge-width: 2px;
   --pipeline-dot-travel-duration: 270ms;
-  --pipeline-column-gap: var(--space-6);
-  --pipeline-branch-gap: var(--space-5);
+  --pipeline-column-gap: var(--spacing-48);
+  --pipeline-branch-gap: var(--spacing-32);
 
   position: relative;
   width: 100%;
   max-width: var(--content-max-width);
   margin-inline: auto;
-  padding: var(--space-4);
+  padding: var(--spacing-24);
   box-sizing: border-box;
-}
-
-.pipeline-diagram-sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
 }
 
 .pipeline-diagram-surface {
   position: absolute;
   inset: 0;
   border-radius: var(--radius-md);
-  background-color: color-mix(in srgb, var(--surface) 88%, transparent);
+  background-color: var(--surface-alt);
   background-image: radial-gradient(var(--pipeline-grid-dot) 1px, transparent 1px);
   background-size: 14px 14px;
   background-position: 0 0;
@@ -56,8 +44,7 @@
   grid-template-columns: minmax(220px, 1.05fr) minmax(160px, 0.85fr) minmax(300px, 1.5fr);
   grid-template-rows: auto;
   align-items: center;
-  gap: var(--space-4) var(--pipeline-column-gap);
-  min-width: min(100%, 720px);
+  gap: var(--spacing-24) var(--pipeline-column-gap);
 }
 
 .pipeline-diagram-col--branches {
@@ -139,7 +126,7 @@
   background: var(--pipeline-card-bg);
   border: 1px solid var(--pipeline-card-border);
   border-radius: var(--pipeline-card-radius);
-  box-shadow: 0 8px 28px color-mix(in srgb, var(--bg) 45%, transparent);
+  box-shadow: var(--shadow-card);
 }
 
 .pipeline-capture-card-title {
@@ -151,7 +138,7 @@
 }
 
 .pipeline-capture-card-subtitle {
-  margin-top: var(--space-2);
+  margin-top: var(--spacing-8);
   font-size: var(--pipeline-body-size);
   color: var(--text-muted);
   line-height: 1.4;
@@ -176,12 +163,12 @@
 .pipeline-hub-card-inner {
   display: flex;
   align-items: flex-start;
-  gap: var(--space-2);
-  padding: var(--space-3);
+  gap: var(--spacing-8);
+  padding: var(--spacing-16);
   background: var(--pipeline-card-bg);
   border: 1px solid var(--pipeline-card-border);
   border-radius: var(--pipeline-card-radius);
-  box-shadow: 0 6px 20px color-mix(in srgb, var(--bg) 38%, transparent);
+  box-shadow: var(--shadow-card);
 }
 
 .pipeline-hub-card-icon {
@@ -205,7 +192,7 @@
 .pipeline-hub-card-title-row {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spacing-8);
 }
 
 .pipeline-hub-card-title {
@@ -243,12 +230,12 @@
 .pipeline-branch-card-inner {
   display: flex;
   align-items: flex-start;
-  gap: var(--space-2);
-  padding: var(--space-3);
+  gap: var(--spacing-8);
+  padding: var(--spacing-16);
   background: var(--pipeline-card-bg);
   border: 1px solid var(--pipeline-card-border);
   border-radius: var(--pipeline-card-radius);
-  box-shadow: 0 4px 16px color-mix(in srgb, var(--bg) 32%, transparent);
+  box-shadow: var(--shadow-card);
 }
 
 .pipeline-branch-card--skipped .pipeline-branch-card-inner {
@@ -256,52 +243,9 @@
   border-color: var(--pipeline-card-border-strong);
 }
 
-/* Last step on active branches-same border trail technique as pricing cards */
-.pipeline-branch-card--terminal {
-  position: relative;
-  z-index: 1;
-  border-radius: var(--pipeline-card-radius);
-  box-shadow: color-mix(in srgb, var(--accent) 10%, transparent) 0 0 36px 8px;
-  transition: box-shadow 0.5s ease;
-}
-
-.pipeline-branch-card-terminal-trail {
-  position: absolute;
-  inset: 0;
-  border-radius: var(--pipeline-card-radius);
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.pipeline-branch-card-terminal-spot {
-  width: min(480px, 220%);
-  aspect-ratio: 1;
-  position: absolute;
-  background: radial-gradient(
-    100% 100% at right center,
-    transparent 0%,
-    color-mix(in srgb, var(--accent) 52%, transparent) 5%,
-    transparent 50%
-  );
-  offset-path: border-box;
-  offset-anchor: 100% 50%;
-  animation: pipeline-terminal-trail 20s linear infinite;
-}
-
-@keyframes pipeline-terminal-trail {
-  to {
-    offset-distance: 100%;
-  }
-}
-
-.pipeline-branch-card-inner.pipeline-branch-card-inner--terminal {
-  position: relative;
-  z-index: 1;
-  background: linear-gradient(var(--pipeline-card-bg), var(--pipeline-card-bg)) padding-box;
-  border: 1px solid transparent;
-  border-radius: var(--pipeline-card-radius);
-  box-shadow: 0 4px 16px color-mix(in srgb, var(--bg) 32%, transparent);
+/* Last step on active branches */
+.pipeline-branch-card--terminal .pipeline-branch-card-inner {
+  border-color: var(--pipeline-line-active);
 }
 
 .pipeline-branch-card-icon {
@@ -325,7 +269,7 @@
 .pipeline-branch-card-title-row {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spacing-8);
 }
 
 .pipeline-branch-card-title {
@@ -375,14 +319,15 @@
 
 .pipeline-replay-btn {
   position: absolute;
-  bottom: var(--space-3);
-  right: var(--space-3);
+  bottom: var(--spacing-16);
+  left: var(--spacing-16);
   z-index: 3;
   display: flex;
   align-items: center;
-  gap: var(--space-1);
-  padding: 5px 10px 5px 8px;
-  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  gap: var(--spacing-4);
+  min-height: 32px;
+  padding: 0 var(--spacing-12);
+  background: var(--surface);
   border: 1px solid var(--pipeline-card-border);
   border-radius: var(--radius-pill);
   color: var(--text-muted);
@@ -407,7 +352,7 @@
   border-color: var(--border-strong);
 }
 
-@media (max-width: 720px) {
+@media (max-width: 960px) {
   .pipeline-diagram {
     display: none;
   }
@@ -429,14 +374,5 @@
 
   .pipeline-status-icon--spin {
     animation: none;
-  }
-
-  .pipeline-branch-card-terminal-spot {
-    animation: none;
-    opacity: 0;
-  }
-
-  .pipeline-branch-card-inner.pipeline-branch-card-inner--terminal {
-    border-color: color-mix(in srgb, var(--accent) 38%, var(--pipeline-card-border));
   }
 }

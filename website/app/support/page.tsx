@@ -29,7 +29,7 @@ export default function SupportPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="Contact Support"
           subtitle={<>Having an issue or a question? <br />Send us a message and we&apos;ll get back to you.</>}
@@ -37,8 +37,8 @@ export default function SupportPage(): React.ReactElement {
         <Section id="support-form">
           <SupportForm />
         </Section>
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

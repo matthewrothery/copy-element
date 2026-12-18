@@ -5,14 +5,13 @@ import { Hero } from "@/components/Hero";
 import { ElementsShowcase } from "@/components/ElementsShowcase";
 import { FeatureSection } from "@/components/FeatureSection";
 import { PipelineDiagramSection } from "@/components/PipelineDiagram";
-import { SnippetHero } from "@/components/SnippetHero";
+import { SectionHeading } from "@/components/SectionHeading";
 import { FeatureGrid } from "@/components/FeatureGrid";
 import { CTABlock } from "@/components/CTABlock";
 import { FAQ } from "@/components/FAQ";
 import { Footer } from "@/components/Footer";
 import { Section } from "@/components/Section";
-import { EXAMPLES } from "@/data/examples";
-import { CHROME_STORE_URL, SITE_URL } from "@/lib/publicConfig";
+import { SITE_URL } from "@/lib/publicConfig";
 import {
   buildPageMetadata,
   faqPageSchema,
@@ -95,33 +94,23 @@ export default function ProductPage(): React.ReactElement {
         ]}
       />
       <Header />
-      <main>
-        <Section center>
-          <Hero
-            title="The UI you want is already built. Just capture it."
-            subtitle="Click any element on any site. Get clean HTML in one click."
-            ctaSubtext="Free. No account required."
-            media={<Image src="/assets/elementarmory.gif" alt="Element Armory" width={940} height={557} />}
-          />
-
-        </Section>
+      <main id="main">
+        <Hero
+          title="The UI you want is already built. Just capture it."
+          subtitle="Click any element on any site. Get clean HTML in one click."
+          hint="Free. No account required."
+          media={<Image src="/assets/elementarmory.gif" alt="Element Armory" width={940} height={557} />}
+        />
 
         <Section>
           <ElementsShowcase
-            subheading="Captured in the wild"
             title="Any element. Any site. Yours in seconds."
             subtitle="These were captured from real sites using Element Armory. One click. Clean code."
-            items={EXAMPLES.map((ex) => ({
-              exampleId: ex.id,
-              alt: ex.name,
-              label: ex.name,
-            }))}
           />
         </Section>
 
         <Section id="capture">
           <FeatureSection
-            subheading="Capture"
             title="One click. Clean code. Zero friction."
             subtitle="No DevTools. No copy-paste archaeology. Click the element, get the code."
             tabs={[
@@ -147,17 +136,15 @@ export default function ProductPage(): React.ReactElement {
           />
         </Section>
 
-        <Section center>
+        <Section>
+          <SectionHeading
+            title="From any website to your editor in seconds."
+            subtitle="Your captured elements, organized and ready. Copy HTML whenever you need them - no hunting through tabs."
+          />
           <PipelineDiagramSection />
         </Section>
-
-        <Section>
-          <SnippetHero subheading="Snippet library" />
-        </Section>
-
         <Section id="library">
           <FeatureSection
-            subheading="Library"
             title="Your UI collection. Always one click away."
             subtitle={
               <>
@@ -189,7 +176,6 @@ export default function ProductPage(): React.ReactElement {
 
         <Section id="ai">
           <FeatureSection
-            subheading="AI integration"
             title="Your AI coding tool already knows what to build."
             subtitle={
               <>
@@ -260,35 +246,15 @@ export default function ProductPage(): React.ReactElement {
           <CTABlock
             title="Your next feature is already designed. Go get it."
             subtitle="Install in 30 seconds. No sign-up required to start capturing."
-            secondaryCtaHref="/pricing"
-            secondaryCtaLabel="View pricing"
-            features={[
-              {
-                title: "Start capturing now",
-                description:
-                  "Install the extension, open any site, click any element. That's it.",
-                href: CHROME_STORE_URL,
-                linkLabel: "Add to Chrome",
-                icon: "code",
-              },
-              {
-                title: "Connect your AI tool",
-                description:
-                  "Set up the MCP server in Cursor or Claude in under two minutes. Your captures flow directly into your editor.",
-                href: "/changelog",
-                linkLabel: "See what's new",
-                icon: "tag",
-              },
-            ]}
+            link={{ label: "view pricing", href: "/pricing" }}
           />
         </Section>
 
         <Section id="faq">
           <FAQ items={[...PRODUCT_FAQ_ITEMS]} />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

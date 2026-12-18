@@ -52,6 +52,12 @@ for (const route of ROUTES) {
       await page.goto(route);
       await page.evaluate(async () => {
         await document.fonts.ready;
+        // Bring lazy images and scroll-triggered demos to life, then go back to the top.
+        for (let y = 0; y < document.body.scrollHeight; y += window.innerHeight) {
+          window.scrollTo({ top: y, behavior: "instant" });
+          await new Promise((resolve) => setTimeout(resolve, 60));
+        }
+        window.scrollTo({ top: 0, behavior: "instant" });
         // Jump entrance animations to their end; looping ones can't be finished.
         for (const animation of document.getAnimations()) {
           if (animation.effect?.getComputedTiming().endTime !== Infinity) animation.finish();
@@ -62,7 +68,10 @@ for (const route of ROUTES) {
       await page.screenshot({ path: `test-results/screenshots/${SHOTS}/${name}-${width}.png`, fullPage: true });
 
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-      const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+      const { violations } = await new AxeBuilder({ page })
+        .exclude("iframe") // captured sample components, not our interface
+        .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+        .analyze();
       const serious = violations
         .filter(({ impact }) => impact === "serious" || impact === "critical")
         .map(({ id, nodes }) => `${id}: ${nodes.length} (${nodes[0].target.join(" ")})`);
@@ -73,3 +82,30 @@ for (const route of ROUTES) {
     });
   }
 }
+
+/** [page, submit button, message a person should get when nothing is filled in] */
+const EMPTY_FORMS = [
+  ["/support", "Send Message", "Enter your name."],
+  ["/uninstall", "Send Feedback", "Pick the reason that fits best."],
+  ["/sign-in", "Continue", "Enter your email address."],
+] as const;
+
+for (const [route, button, message] of EMPTY_FORMS) {
+  test(`${route} says what is missing when submitted empty`, async ({ page, baseURL }) => {
+    await page.route((url) => url.origin !== baseURL, (r) => r.abort());
+    await page.route(/\/(api|oauth)\//, (r) => r.fulfill({ status: 200, json: null }));
+    await page.goto(route);
+    await page.getByRole("button", { name: button, exact: true }).click();
+    await expect(page.locator("main [role=alert]")).toHaveText(message);
+    expect(await page.evaluate(() => document.activeElement?.matches(":invalid"))).toBe(true);
+  });
+}
+
+test("homepage has no placeholder copy or made-up tool names", async ({ page, baseURL }) => {
+  await page.route((url) => url.origin !== baseURL, (r) => r.abort());
+  await page.goto("/");
+  const text = await page.locator("body").innerText();
+  for (const phrase of ["[creator]", "[Founder name]", "get_snippet", "starter library"]) {
+    expect(text.toLowerCase()).not.toContain(phrase.toLowerCase());
+  }
+});

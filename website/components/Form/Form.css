@@ -1,0 +1,107 @@
+/* Shared form parts: support, uninstall feedback, sign-in. */
+.form {
+  --form-line: var(--border-control);
+  --form-muted: var(--text-muted);
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-24);
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.form__field {
+  display: grid;
+  gap: var(--spacing-8);
+  width: 100%;
+}
+
+.form__field label {
+  font-size: var(--typo-copy);
+  font-weight: var(--font-weight-semibold);
+}
+
+.form__input {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--spacing-12) var(--spacing-16);
+  border: 1px solid var(--form-line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.form__input::placeholder {
+  color: var(--form-muted);
+  opacity: 1;
+}
+
+.form__input:focus-visible {
+  border-radius: var(--radius);
+}
+
+.form__input[aria-invalid="true"] {
+  --form-line: var(--bad);
+}
+
+textarea.form__input {
+  resize: vertical;
+}
+
+.form__count {
+  color: var(--form-muted);
+  font-size: var(--typo-label);
+  text-align: right;
+}
+
+/* Out of sight for people, filled in by bots */
+.form__trap {
+  position: absolute;
+  left: -9999px;
+}
+
+.form-message {
+  --form-message-text: var(--bad);
+
+  color: var(--form-message-text);
+  font-size: var(--typo-copy);
+  font-weight: var(--font-weight-semibold);
+}
+
+.form-message--success {
+  --form-message-text: var(--ok);
+}
+
+.form-done {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: var(--spacing-32);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  color: var(--text-body);
+}
+
+.form-done__title {
+  margin-bottom: var(--spacing-8);
+  color: var(--text);
+  font-size: var(--typo-title);
+  font-weight: var(--font-weight-bold);
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spinner 0.6s linear infinite;
+}
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}

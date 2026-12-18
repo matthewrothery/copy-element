@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { ArticleHeader, ArticleBody, ArticleCTA, SuggestedPosts } from "@/components/Article";
+import { ArticleHeader, ArticleBody, SuggestedPosts } from "@/components/Article";
+import { InlineCta } from "@/components/InlineCta";
 import { StructuredData } from "@/components/StructuredData";
 import { getAllPosts, getPost } from "@/lib/parseBlog";
 import { schemaIsoDateFromFrontmatter } from "@/lib/schemaHelpers";
@@ -69,7 +70,7 @@ export default async function BlogPostPage({
         })}
       />
       <Header />
-      <main className="blog-page">
+      <main id="main" className="blog-page">
         <ArticleHeader
           title={post.title}
           author={post.author}
@@ -78,7 +79,7 @@ export default async function BlogPostPage({
           coverImage={post.coverImage}
         />
         <ArticleBody contentHtml={post.contentHtml} />
-        <ArticleCTA />
+        <InlineCta body="Click any element on any site and copy clean HTML. Free Chrome extension, no sign-up required." />
         <SuggestedPosts posts={suggested} />
       </main>
       <Footer />

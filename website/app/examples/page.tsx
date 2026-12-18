@@ -14,6 +14,7 @@ import {
   itemListSchema,
   webPageSchema,
 } from "@/lib/seo";
+import "./examples.css";
 
 export const dynamic = "force-static";
 
@@ -53,22 +54,15 @@ export default function ExamplesPage(): React.ReactElement {
         ]}
       />
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="Examples"
           subtitle="Browse live HTML and CSS components. Click any example to edit the code and copy it for use with AI."
         />
         <Section>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
-              gap: "var(--space-4, 16px)",
-              width: "100%",
-            }}
-          >
+          <div className="examples-grid">
             {EXAMPLES.map((example) => (
-              <ExampleCard key={example.id} example={example} />
+              <ExampleCard key={example.id} example={example} href={`/examples/${example.id}/edit`} />
             ))}
           </div>
         </Section>
@@ -76,9 +70,8 @@ export default function ExamplesPage(): React.ReactElement {
         <Section id="faq">
           <FAQ />
         </Section>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

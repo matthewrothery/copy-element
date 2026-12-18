@@ -1,6 +1,6 @@
 import type { ReactElement } from "react";
-import { ChromeStoreCtaLabel } from "@/components/ChromeStoreCtaLabel";
-import { CHROME_STORE_URL } from "@/lib/publicConfig";
+import { Button } from "@/components/Button";
+import { ChromeStoreCtaButton } from "@/components/ChromeStoreCtaButton";
 
 type Props = {
   html: string;
@@ -35,47 +35,31 @@ export function ExampleActionBar({
   exampleDescription,
   onToast,
 }: Props): ReactElement {
-  async function copyHtml(): Promise<void> {
-    await navigator.clipboard.writeText(html);
-    onToast("HTML copied");
-  }
-
-  async function copyCss(): Promise<void> {
-    await navigator.clipboard.writeText(css);
-    onToast("CSS copied");
-  }
-
-  async function copyPrompt(): Promise<void> {
-    await navigator.clipboard.writeText(
-      buildPrompt(exampleName, exampleDescription, html, css)
-    );
-    onToast("Prompt copied");
+  async function copy(label: string, text: string): Promise<void> {
+    try {
+      await navigator.clipboard.writeText(text);
+      onToast(`${label} copied`);
+    } catch {
+      onToast("Copy failed. Select the code and copy it by hand.");
+    }
   }
 
   return (
     <div className="action-bar">
       <div className="action-bar-buttons">
-        <button className="action-btn" onClick={copyHtml}>
+        <Button size="sm" variant="secondary" onClick={() => copy("HTML", html)}>
           Copy HTML
-        </button>
-        <button className="action-btn" onClick={copyCss}>
+        </Button>
+        <Button size="sm" variant="secondary" onClick={() => copy("CSS", css)}>
           Copy CSS
-        </button>
-        <button className="action-btn" onClick={copyPrompt}>
+        </Button>
+        <Button size="sm" variant="secondary" onClick={() => copy("Prompt", buildPrompt(exampleName, exampleDescription, html, css))}>
           Copy Prompt
-        </button>
+        </Button>
       </div>
-      <div className="action-bar-spacer" />
       <div className="action-bar-install">
         <span className="action-bar-hint">Capture your own elements →</span>
-        <a
-          className="action-btn"
-          href={CHROME_STORE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <ChromeStoreCtaLabel />
-        </a>
+        <ChromeStoreCtaButton size="sm" arrow={false} />
       </div>
     </div>
   );

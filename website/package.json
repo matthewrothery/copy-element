@@ -4,13 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/check-indexability-output.mjs",
+    "build": "node scripts/check-css-tokens.mjs --strict && next build && node scripts/check-indexability-output.mjs",
     "check:indexability": "node scripts/check-indexability-output.mjs",
     "topics:opportunities": "tsx scripts/analyzeTopicOpportunities.mts",
     "start": "next start",
     "lint": "eslint",
     "seo:check": "node --import tsx scripts/seo-snapshot.mts",
     "seo:update": "node --import tsx scripts/seo-snapshot.mts --update",
+    "check:tokens": "node scripts/check-css-tokens.mjs --strict",
     "test:unit": "node --import tsx --test tests/*.test.mts",
     "test:pages": "playwright test"
   },

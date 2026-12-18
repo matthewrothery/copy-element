@@ -1,8 +1,0 @@
-/* features page-layout glue only */
-
-.features-table-section {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-  width: 100%;
-}

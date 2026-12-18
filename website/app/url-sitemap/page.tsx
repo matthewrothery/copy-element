@@ -41,11 +41,6 @@ const STATIC_SITEMAP_SECTIONS = [
     title: "Tools",
     links: [
       { label: "HTML → React / Tailwind Converter", href: "/tools/html-to-react" },
-      { label: "CSS → Tailwind Converter", href: "/tools/css-to-tailwind" },
-      { label: "UI Component Prompt Generator", href: "/tools/ui-prompt-generator" },
-      { label: "Border Radius Generator", href: "/tools/border-radius-generator" },
-      { label: "Gradient Generator", href: "/tools/gradient-generator" },
-      { label: "CSS Shadow Generator", href: "/tools/shadow-generator" },
     ],
   },
   {
@@ -89,7 +84,7 @@ export default function SitemapPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main>
+      <main id="main">
         <PageHero
           title="Sitemap"
           subtitle="All pages on Element Armory."
@@ -99,11 +94,11 @@ export default function SitemapPage(): React.ReactElement {
           <div className="sitemap-grid">
             {STATIC_SITEMAP_SECTIONS.map((section) => (
               <div key={section.title} className="sitemap-section">
-                <h2 className="sitemap-section-title">{section.title}</h2>
+                <h2>{section.title}</h2>
                 <ul className="sitemap-list">
                   {section.links.map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="sitemap-link">
+                      <Link href={link.href}>
                         {link.label}
                       </Link>
                     </li>
@@ -113,16 +108,16 @@ export default function SitemapPage(): React.ReactElement {
             ))}
 
             <div className="sitemap-section sitemap-section--topics">
-              <h2 className="sitemap-section-title">Topics</h2>
+              <h2>Topics</h2>
               <ul className="sitemap-list">
                 <li>
-                  <Link href="/topics" className="sitemap-link">
+                  <Link href="/topics">
                     All topics
                   </Link>
                 </li>
                 {topicHubs.map((hub) => (
                   <li key={hub.hub}>
-                    <Link href={`/topics/${hub.hub}`} className="sitemap-link">
+                    <Link href={`/topics/${hub.hub}`}>
                       {hub.title}
                     </Link>
                     <ul className="sitemap-list sitemap-list--nested">
@@ -130,7 +125,7 @@ export default function SitemapPage(): React.ReactElement {
                         <li key={`${hub.hub}/${cluster.cluster}`}>
                           <Link
                             href={`/topics/${hub.hub}/${cluster.cluster}`}
-                            className="sitemap-link"
+                           
                           >
                             {cluster.title}
                           </Link>
@@ -139,7 +134,7 @@ export default function SitemapPage(): React.ReactElement {
                               <li key={`${hub.hub}/${cluster.cluster}/${article.slug}`}>
                                 <Link
                                   href={`/topics/${hub.hub}/${cluster.cluster}/${article.slug}`}
-                                  className="sitemap-link"
+                                 
                                 >
                                   {article.title}
                                 </Link>
@@ -155,9 +150,8 @@ export default function SitemapPage(): React.ReactElement {
             </div>
           </div>
         </div>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

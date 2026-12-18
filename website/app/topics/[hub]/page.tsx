@@ -2,12 +2,9 @@ import { notFound } from "next/navigation";
 import type { ReactElement } from "react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import {
-  TopicBreadcrumb,
-  TopicClusterCard,
-  TopicFaq,
-  TopicCta,
-} from "@/components/Topic";
+import { TopicBreadcrumb, TopicClusterCard } from "@/components/Topic";
+import { FAQ } from "@/components/FAQ";
+import { InlineCta } from "@/components/InlineCta";
 import { StructuredData } from "@/components/StructuredData";
 import { getAllHubs, getHub } from "@/lib/parseTopics";
 import { SITE_URL } from "@/lib/publicConfig";
@@ -79,7 +76,7 @@ export default async function HubPage({
     <>
       <StructuredData data={schemaBlocks} />
       <Header />
-      <main className="topics-page">
+      <main id="main" className="topics-page">
         <TopicBreadcrumb
           items={[
             { label: "Topics", href: "/topics" },
@@ -108,8 +105,8 @@ export default async function HubPage({
           ))}
         </div>
 
-        <TopicCta />
-        <TopicFaq items={hub.faq} />
+        <InlineCta />
+        {hub.faq.length > 0 && <FAQ compact title="Frequently Asked Questions" items={hub.faq} />}
       </main>
       <Footer />
     </>

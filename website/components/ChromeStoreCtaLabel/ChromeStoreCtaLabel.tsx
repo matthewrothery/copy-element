@@ -1,18 +1,10 @@
-'use client';
-
 import type { ReactElement } from "react";
-import { track } from "@/lib/analytics";
-import "./ChromeStoreCtaLabel.css";
 
-/** Canonical website primary CTA for the Chrome Web Store link. */
+/** Canonical label for Chrome Web Store links. Use ChromeStoreCtaButton for the link itself. */
 export function ChromeStoreCtaLabel(): ReactElement {
   return (
-    <span
-      className="chrome-store-cta-label"
-      onClick={() => track('chrome_store_link_clicked')}
-    >
-      Add to Chrome - It&apos;s{" "}
-      <strong className="chrome-store-cta-label-free">Free</strong>
+    <span>
+      Add to Chrome - It&apos;s <strong>Free</strong>
     </span>
   );
 }

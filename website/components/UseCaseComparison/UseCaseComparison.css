@@ -1,80 +1,45 @@
-/* UseCaseComparison - scenario cards with 2-col split */
-.ucc-root {
-  --ucc-card-bg: var(--surface);
-  --ucc-our-label-color: var(--accent);
-  --ucc-scenario-size: var(--typo-title);
-  --ucc-approach-size: var(--typo-copy);
-  --ucc-label-size: var(--typo-label);
+.use-cases {
+  --use-cases-line: var(--border);
 
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-}
-
-.ucc-list {
+  border-top: 1px solid var(--use-cases-line);
   list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
 }
 
-.ucc-card {
-  background: var(--ucc-card-bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-5);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
+.use-cases li {
+  padding: var(--spacing-32) 0;
+  border-bottom: 1px solid var(--use-cases-line);
 }
 
-.ucc-scenario {
-  font-size: var(--ucc-scenario-size);
-  font-weight: var(--font-weight-semibold);
-  color: var(--text);
-  margin: 0;
+.use-cases h3 {
+  font-size: var(--typo-title);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.01em;
 }
 
-.ucc-split {
+.use-cases dl {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-16) var(--spacing-32);
+  margin: var(--spacing-16) 0 0;
 }
 
-.ucc-side {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
-
-.ucc-side-label {
-  font-size: var(--ucc-label-size);
+.use-cases dt {
+  color: var(--text-muted);
+  font-size: var(--typo-copy);
   font-weight: var(--font-weight-semibold);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ucc-our-label-color);
 }
 
-.ucc-side-label--theirs {
-  color: var(--text-muted);
+.use-cases .use-cases__ours {
+  color: var(--accent-text);
 }
 
-.ucc-side-text {
-  font-size: var(--ucc-approach-size);
-  color: var(--text-muted);
-  line-height: 1.6;
-  margin: 0;
+.use-cases dd {
+  margin: var(--spacing-4) 0 0;
+  color: var(--text-body);
 }
 
-@media (max-width: 884px) {
-  .ucc-split {
-    grid-template-columns: 1fr;
-  }
-
-  .ucc-side--theirs {
-    padding-top: var(--space-3);
-    border-top: 1px solid var(--border);
+@media (max-width: 760px) {
+  .use-cases dl {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

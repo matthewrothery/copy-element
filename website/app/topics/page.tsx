@@ -2,11 +2,13 @@ import type { ReactElement } from "react";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { ChromeStoreCtaLabel } from "@/components/ChromeStoreCtaLabel";
+import { Button } from "@/components/Button";
+import { ChromeStoreCtaButton } from "@/components/ChromeStoreCtaButton";
+import { InlineCta } from "@/components/InlineCta";
 import { StructuredData } from "@/components/StructuredData";
 import { getAllArticlesFlat, getAllHubs } from "@/lib/parseTopics";
 import opportunityData from "@/data/topic-opportunities.json";
-import { CHROME_STORE_URL, SITE_URL } from "@/lib/publicConfig";
+import { SITE_URL } from "@/lib/publicConfig";
 import { buildPageMetadata, collectionPageSchema, itemListSchema } from "@/lib/seo";
 import "@/styles/topics.css";
 
@@ -114,25 +116,23 @@ export default function TopicsIndexPage(): ReactElement {
     <>
       <StructuredData data={schemaBlocks} />
       <Header />
-      <main className="topics-page topics-page--index">
+      <main id="main" className="topics-page topics-page--index">
         <section className="topics-index-hero">
           <div className="topics-index-hero__content">
             <p className="topics-index-hero__eyebrow">Element Armory guides</p>
-            <h1 className="topics-index-hero__heading">UI capture guides for developers</h1>
+            <h1 className="page-title">UI capture guides for developers</h1>
             <p className="topics-index-hero__excerpt">
               Practical guides for extracting HTML and CSS, replacing slow DevTools workflows,
               comparing capture tools, and giving AI coding tools real UI context.
             </p>
             <div className="topics-index-hero__actions">
-              <a className="topics-index-button topics-index-button--primary" href={CHROME_STORE_URL}>
-                <ChromeStoreCtaLabel />
-              </a>
-              <Link
-                className="topics-index-button topics-index-button--secondary"
+              <ChromeStoreCtaButton arrow={false} />
+              <Button
+                variant="secondary"
                 href="/topics/copy-ui-from-websites/copy-html-from-website/copy-html-of-element-chrome"
               >
                 Start with Chrome HTML capture
-              </Link>
+              </Button>
             </div>
           </div>
           <dl className="topics-index-stats" aria-label="Topic library stats">
@@ -242,15 +242,10 @@ export default function TopicsIndexPage(): ReactElement {
           </ul>
         </section>
 
-        <section className="topics-index-cta">
-          <div>
-            <h2>Capture UI from any site and rebuild it with AI.</h2>
-            <p>Use Element Armory when screenshots are not enough and DevTools copying is too slow.</p>
-          </div>
-          <a className="topics-index-button topics-index-button--primary" href={CHROME_STORE_URL}>
-            <ChromeStoreCtaLabel />
-          </a>
-        </section>
+        <InlineCta
+          headline="Capture UI from any site and rebuild it with AI."
+          body="Use Element Armory when screenshots are not enough and DevTools copying is too slow."
+        />
       </main>
       <Footer />
     </>

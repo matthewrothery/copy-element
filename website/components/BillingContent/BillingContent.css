@@ -1,124 +1,48 @@
-/* Billing page content */
 .billing-content {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
+  --billing-muted: var(--text-body);
+
+  display: grid;
+  gap: var(--spacing-24);
 }
 
-/* ── Upgrade view ── */
 .billing-upgrade {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-/* Single standalone Pro card — override grid-context radius from PricingCards */
-.billing-upgrade__card.pricing-card--highlight {
   width: 100%;
   max-width: 460px;
-  border-radius: 12px;
 }
 
-.billing-upgrade__card.pricing-card--highlight::after {
-  border-radius: 12px;
-}
-
-/* CTA as <button> — reset button defaults, keep pricing-card__cta styles intact */
-.billing-cta-btn {
-  appearance: none;
-  border: none;
-  font-family: var(--font-sans);
-}
-
-.billing-cta-btn:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-/* ── Active plan view ── */
 .billing-active-plan {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  align-items: flex-start;
+  gap: var(--spacing-16);
 }
 
 .billing-active-plan__header {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spacing-8);
 }
 
 .billing-active-plan__name {
   font-size: var(--typo-title);
-  font-weight: var(--font-weight-semibold);
-  color: var(--text);
+  font-weight: var(--font-weight-bold);
 }
 
 .billing-active-plan__badge {
-  font-size: var(--typo-label);
-  font-weight: 600;
-  padding: 0.2em 0.7em;
+  padding: 4px 10px;
   border-radius: var(--radius-pill);
-  background-color: rgba(59, 130, 246, 0.2);
-  color: #93c5fd;
-  line-height: 1.4;
-}
-
-.billing-active-plan__info {
-  font-size: var(--typo-copy);
-  color: var(--text-muted);
-  margin: 0;
-}
-
-/* ── Shared button styles (used by active plan view) ── */
-.billing-content-btn {
-  padding: var(--space-2) var(--space-3);
-  font-size: var(--typo-copy);
+  background: var(--ok-soft);
+  color: var(--ok);
+  font-size: var(--typo-label);
   font-weight: var(--font-weight-semibold);
-  font-family: var(--font-sans);
-  border: none;
-  border-radius: var(--radius-md);
-  cursor: pointer;
-  transition: background-color 120ms, border-color 120ms;
-  min-height: 44px;
 }
 
-.billing-content-btn:disabled {
-  opacity: 0.7;
-  cursor: not-allowed;
+.billing-active-plan__info,
+.billing-content-loading {
+  color: var(--billing-muted);
 }
 
-.billing-content-btn-secondary {
-  color: var(--text);
-  background-color: transparent;
-  border: 1px solid var(--border);
-  align-self: flex-start;
-}
-
-.billing-content-btn-secondary:hover:not(:disabled) {
-  border-color: var(--accent);
-  background-color: var(--surface);
-}
-
-.billing-content-btn-secondary:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-/* ── State messages ── */
+.billing-content-error,
 .billing-content-action-error {
-  font-size: var(--typo-copy);
-  color: #dc2626;
-  margin: 0;
-}
-
-.billing-content-loading,
-.billing-content-error {
-  font-size: var(--typo-copy);
-  color: var(--text-muted);
-  margin: 0;
-}
-
-.billing-content-error {
-  color: #dc2626;
+  color: var(--bad);
 }

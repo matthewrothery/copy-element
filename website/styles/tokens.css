@@ -1,72 +1,138 @@
-/* Screen Studio–inspired design tokens */
+/* Design tokens: primitives -> semantics -> component tokens (in each component's own CSS). */
+
+/* Layer 1: primitives. Only this file may use these. */
 :root {
-  /* Colors */
-  --bg: #000000;
-  --surface: #13151b;
-  --text: #ffffff;
-  --text-muted: rgba(255, 255, 255, 0.55);
-  --border: rgba(255, 255, 255, 0.1);
-  --border-strong: rgba(255, 255, 255, 0.106);
-  --accent: #3A82F6;
-  --accent-hover:rgb(33, 82, 166);
-  --accent-active:rgb(49, 90, 163);
-
-  /* Typography (Screen Studio scale) */
-  --typo-label: 12px;
-  --typo-copy: 13px;
-  --typo-largecopy: 16px;
-  --typo-subtitle: 16px;
-  --typo-title: 20px;
-  --typo-hero: 32px;
-  --typo-headline: 62px;
-  --typo-headline-subtitle: 24px;
-  --font-weight-normal: 449;
-  --font-weight-semibold: 600;
-  --font-weight-bold: 650;
-
-  /* Spacing */
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 16px;
-  --space-4: 24px;
-  --space-5: 32px;
-  --space-6: 48px;
-  --space-7: 128px;
-  --section-gap: 256px;
-  --section-gap-mobile: 180px;
-
-  /* Radius */
-  --radius-sm: 5px;
-  --radius: 6px;
-  --radius-md: 8px;
-  --radius-lg: 10px;
-  --radius-pill: 1000px;
-
-  /* Layout */
-  --content-max-width: 1200px;
-
-  /* Font stack */
-  --font-sans: system-ui, -apple-system, "SF Pro Display", "SF Pro", Inter, "Inter Fallback", sans-serif;
+  --white: #ffffff;
+  --paper-50: #f8fafc;
+  --line-200: #e5e7eb;
+  --line-300: #cbd5e1;
+  --ink-400: #9ca3af;
+  --ink-450: #858d9a;
+  --ink-500: #6b7280;
+  --ink-700: #374151;
+  --ink-800: #1f2937;
+  --ink-900: #111827;
+  --black: #0a0a0a;
+  --blue-50: #eff6ff;
+  --blue-300: #93c5fd;
+  --blue-500: #3b82f6;
+  --blue-700: #1d4ed8;
+  --indigo-600: #4f46e5;
+  --green-50: #f0fdf4;
+  --green-300: #86efac;
+  --green-700: #15803d;
+  --amber-50: #fffbeb;
+  --amber-700: #b45309;
+  --red-50: #fef2f2;
+  --red-700: #b91c1c;
+  --purple-700: #7e22ce;
 }
 
-@media (max-width: 884px) {
-  :root {
-    --section-gap: var(--section-gap-mobile);
-    --typo-headline: 36px;
-    --typo-headline-subtitle: 20px;
-  }
+/* Layer 2: semantics */
+:root {
+  /* Text */
+  --text: var(--black);
+  --text-body: var(--ink-700);
+  --text-muted: var(--ink-500);
+  --text-inverse: var(--white);
+
+  /* Surfaces and lines */
+  --surface: var(--white);
+  --surface-alt: var(--paper-50);
+  --surface-inverse: var(--black);
+  --surface-glass: rgba(255, 255, 255, 0.9);
+  --border: var(--line-200);
+  --border-strong: var(--line-300);
+  --border-control: var(--ink-450); /* form fields: 3:1 on white */
+  --fill: var(--line-200);
+
+  /* Accent: fills, outlines, icons, underlines. Blue text uses --accent-text (4.5:1). */
+  --accent: var(--blue-500);
+  --accent-soft: var(--blue-50);
+  --accent-text: var(--blue-700);
+
+  /* Calls to action */
+  --cta: var(--ink-900);
+  --cta-hover: var(--black);
+  --cta-text: var(--white);
+
+  /* Status */
+  --ok: var(--green-700);
+  --ok-soft: var(--green-50);
+  --warn: var(--amber-700);
+  --bad: var(--red-700);
+  --bad-soft: var(--red-50);
+  --note: var(--purple-700);
+
+  /* Code */
+  --code-surface: var(--ink-900);
+  --code-text: var(--line-200);
+  --code-muted: var(--ink-400);
+  --code-accent: var(--blue-300);
+  --code-ok: var(--green-300);
+
+  /* Drawings and the sample site inside demos */
+  --doodle: var(--ink-800);
+  --sample-brand: var(--indigo-600);
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px -12px rgba(0, 0, 0, 0.08);
+  --shadow-pop: 0 12px 32px -12px rgba(0, 0, 0, 0.18);
+
+  /* Type */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-charter), Charter, Georgia, serif;
+  --font-hand: var(--font-caveat), cursive;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --typo-label: 13px;
+  --typo-copy: 15px;
+  --typo-largecopy: 16px;
+  --typo-subtitle: 18px;
+  --typo-title: 20px;
+  --typo-headline: clamp(32px, 4vw, 48px);
+  --typo-headline-subtitle: clamp(18px, 2vw, 20px);
+  --typo-page: clamp(34px, 5vw, 60px);
+  --typo-display: clamp(40px, 6vw, 76px);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-heavy: 800;
+  --tracking-tight: -0.03em;
+
+  /* Spacing. Named by pixels; --spacing-48 and up are for page layout. */
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-48: 48px;
+  --spacing-72: 72px;
+  /* WebsiteConstraint: marketing sections need more air than the shared spacing scale offers. */
+  --section-y: clamp(72px, 10vw, 140px);
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --motion-fast: 160ms ease;
+  --motion-move: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layout */
+  --content-max-width: 1048px; /* 1000px of content plus the gutters */
+  --content-wide: 1136px;
+  --content-narrow: 728px;
+  --gutter: 24px;
+  --header-height: 68px;
 }
 
 @media (max-width: 480px) {
   :root {
-    --typo-hero: 28px;
-    --typo-title: 18px;
-    --typo-largecopy: 15px;
-    --typo-subtitle: 15px;
-    --typo-copy: 13px;
-    --typo-label: 11px;
-    --typo-headline: 28px;
-    --typo-headline-subtitle: var(--typo-subtitle);
-    --content-padding: 16px;
+    --gutter: 16px;
   }
 }

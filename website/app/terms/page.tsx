@@ -30,7 +30,7 @@ export default function TermsPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main className="content-page">
+      <main id="main">
         <PageHero
           title="Terms of Service"
           subtitle="The terms and conditions governing your use of Element Armory."
@@ -292,9 +292,8 @@ export default function TermsPage(): React.ReactElement {
             <strong>Last updated:</strong> March 2026
           </p>
         </div>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

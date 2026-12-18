@@ -10,7 +10,7 @@ import { track, trackPageView } from '@/lib/analytics';
  */
 export function Analytics(): null {
   const pathname = usePathname();
-  const pageStartRef = useRef<number>(Date.now());
+  const pageStartRef = useRef(0);
   const prevPathnameRef = useRef<string>(pathname);
 
   useEffect(() => {

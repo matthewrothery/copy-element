@@ -48,7 +48,7 @@ export default async function ExamplePage({
         })}
       />
       <Header />
-      <main>
+      <main id="main">
         <ExampleLanding example={ex} />
       </main>
       <Footer />

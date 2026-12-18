@@ -1,30 +1,34 @@
-import type { ReactElement } from "react";
 import Link from "next/link";
+import type { ReactElement } from "react";
 import type { Example } from "@/data/examples";
+import { buildSrcDoc } from "@/lib/exampleSrcDoc";
 import "./ExampleCard.css";
 
-function buildSrcDoc(html: string, css: string): string {
-  return `<html><head><style>${css}</style></head><body>${html}</body></html>`;
-}
+type ExampleCardProps = {
+  example: Example;
+  href: string;
+};
 
-export function ExampleCard({ example }: { example: Example }): ReactElement {
+/** The link covers the card from outside the preview: an iframe inside a link is a control inside a control. */
+export function ExampleCard({ example, href }: ExampleCardProps): ReactElement {
   return (
-    <Link href={`/examples/${example.id}/edit`} className="example-card">
-      <div className="card-preview">
+    <article className="example-card">
+      <div className="example-card__preview">
         <iframe
-          className="card-preview-frame"
           srcDoc={buildSrcDoc(example.html, example.css)}
           sandbox=""
+          loading="lazy"
           title={`${example.name} preview`}
           tabIndex={-1}
           aria-hidden
         />
-        <div className="card-preview-overlay" />
       </div>
-      <div className="card-footer">
-        <span className="card-name">{example.name}</span>
-        <span className="card-category">{example.category}</span>
+      <div className="example-card__footer">
+        <Link href={href} className="example-card__link">
+          {example.name}
+        </Link>
+        <span className="example-card__category">{example.category}</span>
       </div>
-    </Link>
+    </article>
   );
 }

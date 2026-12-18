@@ -1,6 +1,6 @@
 # Element Armory – Marketing Website
 
-Static Next.js site for Element Armory – Capture UI Elements. Screen Studio–inspired design, SEO-optimized, no Tailwind.
+Static Next.js site for Element Armory – Capture UI Elements. Light design with Inter, hand-drawn accents and live product demos. Plain CSS on design tokens.
 
 ## Setup
 
@@ -29,10 +29,11 @@ Output is in `out/`. Serve with any static host.
 
 | Command | What it does |
 |---|---|
-| `npm run test:unit` | Unit tests for the scripts |
+| `npm run check:tokens` | Fails on raw colours and undefined tokens in CSS. Runs first in `npm run build` |
+| `npm run test:unit` | Unit tests for the scripts and the demo timeline |
 | `npm run seo:check` | Compares `out/` with `tests/seo-baseline.json`: titles, canonicals, H1s, JSON-LD, links, sitemap |
 | `npm run seo:update` | Rewrites that baseline after a planned change. Review the git diff |
-| `npm run test:pages` | Opens one URL per page type at 4 widths. Checks errors, overflow and accessibility, and saves screenshots to `test-results/screenshots/` |
+| `npm run test:pages` | Opens one URL per page type at 4 widths. Checks errors, overflow, accessibility and empty form submits, and saves screenshots to `test-results/screenshots/` |
 
 Run `npm run build` first. `test:pages` also needs `npx playwright install chromium` once. It isn't part of the deploy build.
 
@@ -44,5 +45,6 @@ Run `npm run build` first. `test:pages` also needs `npx playwright install chrom
 ## Tech
 
 - Next.js 16 (App Router), TypeScript, React
-- CSS only (tokens, base, components in `styles/`)
+- CSS only: tokens and base styles in `styles/`, each component's CSS beside it
+- Fonts: Inter and Caveat from Google Fonts, self-hosted Charter for articles (`lib/fonts.ts`)
 - Static export (`output: 'export'`)

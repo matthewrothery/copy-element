@@ -58,7 +58,11 @@ articleMarkdown.use({
     },
     table(this: Renderer, token: Tokens.Table) {
       const inner = Renderer.prototype.table.call(this, token);
-      return `<div class="article-table-wrap">${inner}</div>\n`;
+      return `<div class="article-table-wrap" tabindex="0" role="region" aria-label="Table">${inner}</div>\n`;
+    },
+    // Wide code scrolls sideways, so the keyboard has to be able to reach it.
+    code(this: Renderer, token: Tokens.Code) {
+      return Renderer.prototype.code.call(this, token).replace("<pre>", '<pre tabindex="0">');
     },
   },
 });

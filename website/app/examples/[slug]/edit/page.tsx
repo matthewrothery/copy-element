@@ -38,7 +38,7 @@ export default async function ExampleEditPage({
   return (
     <>
       <Header />
-      <main>
+      <main id="main">
         <ExampleDetail example={ex} />
       </main>
       <Footer />

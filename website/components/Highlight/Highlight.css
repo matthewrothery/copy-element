@@ -1,0 +1,15 @@
+.highlight {
+  position: relative;
+  white-space: nowrap;
+}
+
+.highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.02em;
+  height: 0.09em;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+}

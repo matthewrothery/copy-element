@@ -11,7 +11,7 @@ export function Changelog({ entries }: ChangelogProps): React.ReactElement {
       {entries.map((entry) => (
         <div key={entry.version} className="changelog-entry">
           <div className="changelog-entry-meta">
-            <span className="changelog-version">{entry.version}</span>
+            <h2 className="changelog-version">{entry.version}</h2>
             {entry.date && <span className="changelog-date">{entry.date}</span>}
           </div>
           <div className="changelog-entry-body">
@@ -20,7 +20,7 @@ export function Changelog({ entries }: ChangelogProps): React.ReactElement {
                 key={section.type}
                 className={`changelog-section changelog-section--${section.type}`}
               >
-                <span className="changelog-section-label">{section.type}</span>
+                <h3 className="changelog-section-label">{section.type}</h3>
                 <ul className="changelog-items">
                   {section.items.map((item, i) => (
                     <li key={i} className="changelog-item">{item}</li>

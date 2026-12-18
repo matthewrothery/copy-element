@@ -1,48 +1,21 @@
-'use client';
+"use client";
 
-import type { ReactElement } from 'react';
-import { CHROME_STORE_URL } from '@/lib/publicConfig';
-import { track } from '@/lib/analytics';
-import './ChromeStoreCtaButton.css';
+import type { ReactElement } from "react";
+import { ArrowIcon, Button, type ButtonStyle } from "@/components/Button";
+import { ChromeStoreCtaLabel } from "@/components/ChromeStoreCtaLabel";
+import { track } from "@/lib/analytics";
+import { CHROME_STORE_URL } from "@/lib/publicConfig";
 
-interface ChromeStoreCtaButtonProps {
-  /** 'lg' for hero-scale buttons, 'md' for standard header/inline buttons */
-  size?: 'lg' | 'md';
-  /** 'primary' = accent blue (default), 'ghost' = semi-transparent (footer) */
-  variant?: 'primary' | 'ghost';
-  className?: string;
-  onClick?: () => void;
-}
+type ChromeStoreCtaButtonProps = ButtonStyle & {
+  arrow?: boolean;
+};
 
-/** Canonical Chrome Web Store CTA button. Handles URL, tracking, and responsive sizing. */
-export function ChromeStoreCtaButton({
-  size = 'md',
-  variant = 'primary',
-  className,
-  onClick,
-}: ChromeStoreCtaButtonProps): ReactElement {
-  const classes = [
-    'chrome-store-cta-btn',
-    size === 'lg' ? 'chrome-store-cta-btn--lg' : null,
-    variant === 'ghost' ? 'chrome-store-cta-btn--ghost' : null,
-    className ?? null,
-  ]
-    .filter(Boolean)
-    .join(' ');
-
+/** The only Chrome Web Store button. Owns the URL, the label and the click event. */
+export function ChromeStoreCtaButton({ arrow = true, ...style }: ChromeStoreCtaButtonProps): ReactElement {
   return (
-    <a
-      href={CHROME_STORE_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={classes}
-      onClick={() => {
-        track('chrome_store_link_clicked');
-        onClick?.();
-      }}
-    >
-      Add to Chrome -{' '}
-      <span>It&apos;s{' '}<strong className="chrome-store-cta-btn-free">Free</strong></span>
-    </a>
+    <Button {...style} href={CHROME_STORE_URL} onClick={() => track("chrome_store_link_clicked")}>
+      <ChromeStoreCtaLabel />
+      {arrow && <ArrowIcon />}
+    </Button>
   );
 }

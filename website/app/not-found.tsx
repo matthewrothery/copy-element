@@ -1,42 +1,44 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { Header } from "@/components/Header";
+import type { ReactElement } from "react";
 import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
+import { PageHero } from "@/components/PageHero";
+import { Section } from "@/components/Section";
 import { buildNoIndexMetadata } from "@/lib/seo";
+import "./not-found.css";
 
-export const metadata = buildNoIndexMetadata({
+export const metadata: Metadata = buildNoIndexMetadata({
   title: "Page Not Found",
   description: "The page you are looking for does not exist.",
 });
 
-export default function NotFound(): React.ReactElement {
+const LINKS = [
+  { label: "Home", href: "/" },
+  { label: "How it works", href: "/product" },
+  { label: "Blog", href: "/blog" },
+  { label: "Pricing", href: "/pricing" },
+];
+
+export default function NotFound(): ReactElement {
   return (
     <>
       <Header />
-      <main className="content-page">
-        <div style={{ textAlign: "center", padding: "var(--space-8, 64px) var(--space-5, 32px)" }}>
-          <h1 style={{ fontSize: "var(--typo-headline, 48px)", marginBottom: "var(--space-3, 12px)" }}>
-            Page not found
-          </h1>
-          <p style={{ color: "var(--color-text-muted, #6b7280)", marginBottom: "var(--space-5, 32px)" }}>
-            The page you are looking for does not exist or has been moved.
-          </p>
-          <div style={{ display: "flex", gap: "var(--space-3, 12px)", justifyContent: "center", flexWrap: "wrap" }}>
-            <Link href="/" style={{ color: "var(--color-accent, #3b82f6)" }}>
-              Home
-            </Link>
-            <Link href="/product" style={{ color: "var(--color-accent, #3b82f6)" }}>
-              How it works
-            </Link>
-            <Link href="/blog" style={{ color: "var(--color-accent, #3b82f6)" }}>
-              Blog
-            </Link>
-            <Link href="/pricing" style={{ color: "var(--color-accent, #3b82f6)" }}>
-              Pricing
-            </Link>
-          </div>
-        </div>
-        <Footer />
+      <main id="main">
+        <PageHero title="Page not found" subtitle="The page you are looking for does not exist or has been moved." />
+        <Section>
+          <ul className="not-found-links">
+            {LINKS.map(({ label, href }) => (
+              <li key={href}>
+                <Link href={href} className="text-link">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
       </main>
+      <Footer />
     </>
   );
 }

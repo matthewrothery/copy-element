@@ -1,75 +1,44 @@
 .roadmap-list {
-  --roadmap-gap: var(--space-4);
-  --roadmap-status-width: 100px;
-  --roadmap-border: var(--color-border);
-  --roadmap-status-color-planned: var(--color-text-muted);
-  --roadmap-status-color-in-progress: var(--color-accent);
+  --roadmap-line: var(--border);
 
+  border-top: 1px solid var(--roadmap-line);
   list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--roadmap-gap);
-  max-width: 720px;
 }
 
 .roadmap-item {
-  display: flex;
-  align-items: baseline;
-  gap: 20px;
-  padding: var(--space-4) 0;
-  border-bottom: 1px solid var(--roadmap-border);
+  --roadmap-status: var(--text-muted);
+
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: var(--spacing-8) var(--spacing-24);
+  padding: var(--spacing-24) 0;
+  border-bottom: 1px solid var(--roadmap-line);
 }
 
-.roadmap-item:first-child {
-  padding-top: 0;
+.roadmap-item--in-progress {
+  --roadmap-status: var(--accent-text);
 }
 
 .roadmap-status {
-  flex-shrink: 0;
-  width: var(--roadmap-status-width);
-  font-size: var(--text-caption);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  color: var(--roadmap-status);
+  font-size: var(--typo-copy);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.6;
 }
 
-.roadmap-item--in-progress .roadmap-status {
-  color: var(--roadmap-status-color-in-progress);
+.roadmap-item h2 {
+  font-size: var(--typo-subtitle);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
 }
 
-.roadmap-item--planned .roadmap-status {
-  color: var(--roadmap-status-color-planned);
-}
-
-.roadmap-item-body {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-width: 0;
-}
-
-.roadmap-item-title {
-  font-size: var(--text-body);
-  font-weight: 600;
-  color: var(--color-text-primary);
-}
-
-.roadmap-item-desc {
-  margin: 0;
-  font-size: var(--text-body);
-  color: var(--color-text-secondary);
-  line-height: 1.5;
+.roadmap-item p {
+  margin-top: var(--spacing-4);
+  color: var(--text-body);
 }
 
 @media (max-width: 600px) {
   .roadmap-item {
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .roadmap-status {
-    width: auto;
+    grid-template-columns: minmax(0, 1fr);
   }
 }

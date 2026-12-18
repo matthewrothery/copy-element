@@ -18,7 +18,7 @@ export function TopicClusterCard({ cluster }: TopicClusterCardProps): ReactEleme
           {cluster.articles.length}{" "}
           {cluster.articles.length === 1 ? "article" : "articles"}
         </span>
-        <h3 className="topic-cluster-card__title">{cluster.title}</h3>
+        <h2 className="topic-cluster-card__title">{cluster.title}</h2>
         <p className="topic-cluster-card__excerpt">{cluster.excerpt}</p>
         <span className="topic-cluster-card__cta" aria-hidden>
           Read guides →

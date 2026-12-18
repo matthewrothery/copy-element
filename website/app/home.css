@@ -1,0 +1,76 @@
+/* Homepage layout. Everything else comes from shared components. */
+.home-how {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.home-how__steps {
+  --home-step-number: var(--accent-text);
+
+  display: grid;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.home-how__steps li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-16);
+  color: var(--text-body);
+  line-height: 1.55;
+  counter-increment: step;
+}
+
+.home-how__steps li::before {
+  content: counter(step) ".";
+  flex: none;
+  width: 28px;
+  color: var(--home-step-number);
+  font-family: var(--font-hand);
+  font-size: 32px;
+  line-height: 1;
+}
+
+.home-how__steps strong {
+  color: var(--text);
+  font-weight: var(--font-weight-bold);
+}
+
+.home-points {
+  margin-top: var(--spacing-48);
+}
+
+.home-mcp {
+  margin-top: var(--spacing-48);
+  color: var(--text-body);
+}
+
+.home-mcp pre {
+  --home-code-bg: var(--code-surface);
+  --home-code-text: var(--code-text);
+
+  margin: var(--spacing-12) 0 0;
+  padding: var(--spacing-16);
+  border-radius: var(--radius-md);
+  background: var(--home-code-bg);
+  color: var(--home-code-text);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+.home-more {
+  margin-top: var(--spacing-32);
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .home-how {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

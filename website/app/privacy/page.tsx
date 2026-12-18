@@ -30,7 +30,7 @@ export default function PrivacyPage(): React.ReactElement {
         })}
       />
       <Header />
-      <main className="content-page">
+      <main id="main">
         <PageHero
           title="Privacy Policy"
           subtitle="How Element Armory collects, uses, and protects your personal information."
@@ -204,9 +204,8 @@ export default function PrivacyPage(): React.ReactElement {
             <strong>Last updated:</strong> April 2026
           </p>
         </div>
-
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

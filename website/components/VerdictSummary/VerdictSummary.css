@@ -1,79 +1,55 @@
-/* VerdictSummary - 2-col "Choose X if..." cards */
-.vs-root {
-  --vs-card-bg: var(--surface);
-  --vs-card-border: var(--border);
-  --vs-our-border: var(--accent);
-  --vs-our-bg: color-mix(in srgb, var(--accent) 6%, transparent);
-  --vs-label-size: var(--typo-title);
-  --vs-item-size: var(--typo-largecopy);
-
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-}
-
-.vs-grid {
+.verdict {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
-.vs-card {
-  background: var(--vs-card-bg);
-  border: 1px solid var(--vs-card-border);
+.verdict__card {
+  --verdict-line: var(--border);
+  --verdict-mark: var(--text-muted);
+
+  padding: 28px;
+  border: 1px solid var(--verdict-line);
   border-radius: var(--radius-lg);
-  padding: var(--space-5);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
 }
 
-.vs-card--ours {
-  background: var(--vs-our-bg);
-  border-color: var(--vs-our-border);
+.verdict__card--ours {
+  --verdict-line: var(--accent);
+  --verdict-mark: var(--accent);
 }
 
-.vs-card-label {
-  font-size: var(--vs-label-size);
-  font-weight: var(--font-weight-semibold);
-  color: var(--text);
-  margin: 0;
+.verdict h3 {
+  font-size: var(--typo-title);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.01em;
 }
 
-.vs-card--ours .vs-card-label {
-  color: var(--accent);
-}
-
-.vs-list {
+.verdict ul {
+  display: grid;
+  gap: var(--spacing-12);
+  margin-top: var(--spacing-16);
   list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
 }
 
-.vs-list-item {
-  font-size: var(--vs-item-size);
-  color: var(--text-muted);
-  line-height: 1.6;
-  padding-left: var(--space-3);
+.verdict li {
   position: relative;
+  padding-left: 22px;
+  color: var(--text-body);
 }
 
-.vs-list-item::before {
-  content: "—";
+.verdict li::before {
+  content: "";
   position: absolute;
   left: 0;
-  color: var(--border-strong);
+  top: 0.65em;
+  width: 10px;
+  height: 2px;
+  border-radius: var(--radius-pill);
+  background: var(--verdict-mark);
 }
 
-.vs-card--ours .vs-list-item::before {
-  color: var(--accent);
-}
-
-@media (max-width: 884px) {
-  .vs-grid {
-    grid-template-columns: 1fr;
+@media (max-width: 760px) {
+  .verdict {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

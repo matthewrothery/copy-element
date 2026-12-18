@@ -15,8 +15,8 @@ export const metadata = buildNoIndexMetadata({
 
 export default function SignInPage(): React.ReactElement {
   return (
-    <main className="sign-in-page">
-      <Link href="/" className="sign-in-page-back" aria-label="Back to home">
+    <main id="main" className="sign-in-page">
+      <Link href="/" className="sign-in-page-back">
         ← Home
       </Link>
       <GoalTrack goal="signup_started" />

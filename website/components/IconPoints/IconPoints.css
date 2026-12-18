@@ -1,0 +1,19 @@
+.icon-points {
+  --icon-points-text: var(--text-body);
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 36px var(--spacing-32);
+  list-style: none;
+}
+
+.icon-points p {
+  margin-top: var(--spacing-8);
+  color: var(--icon-points-text);
+  line-height: 1.55;
+}
+
+.icon-points strong {
+  color: var(--text);
+  font-weight: var(--font-weight-bold);
+}

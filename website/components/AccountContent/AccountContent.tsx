@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { Button } from "@/components/Button";
 import { apiFetch } from "@/lib/api";
 import "./AccountContent.css";
 
@@ -117,7 +118,7 @@ export function AccountContent(): React.ReactElement | null {
     <div className="account-content">
       <p className="account-content-user">{user.email ?? ""}</p>
       <p>
-        <Link href="/billing" className="account-content-link">
+        <Link href="/billing" className="text-link">
           Billing
         </Link>
         {entitlement !== null && (
@@ -140,14 +141,14 @@ export function AccountContent(): React.ReactElement | null {
             installs.map((inst) => (
               <li key={inst.install_id} className="account-content-install-item">
                 <span className="account-content-install-id">{installLabel(inst)}</span>
-                <button
-                  type="button"
+                <Button
+                  size="sm"
+                  variant="secondary"
                   onClick={() => handleUnlink(inst.install_id)}
-                  className="account-content-unlink"
                   aria-label={`Unlink install ${installLabel(inst)}`}
                 >
                   Unlink
-                </button>
+                </Button>
               </li>
             ))
           )}

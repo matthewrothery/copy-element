@@ -2,14 +2,12 @@
 
 import { useState, useRef } from "react";
 import type { Example } from "@/data/examples";
+import { Toast } from "@/components/Toast";
+import { buildSrcDoc } from "@/lib/exampleSrcDoc";
 import { ExampleCodeEditor } from "./ExampleCodeEditor";
 import { ExamplePreview } from "./ExamplePreview";
 import { ExampleActionBar } from "./ExampleActionBar";
 import "./ExampleDetail.css";
-
-function buildSrcDoc(html: string, css: string): string {
-  return `<html><head><style>${css}</style></head><body>${html}</body></html>`;
-}
 
 export function ExampleDetail({
   example,
@@ -64,11 +62,7 @@ export function ExampleDetail({
         />
         <ExamplePreview srcDoc={srcDoc} />
       </div>
-      {toast !== null && (
-        <div className="detail-toast" role="status">
-          {toast}
-        </div>
-      )}
+      <Toast message={toast} />
     </div>
   );
 }

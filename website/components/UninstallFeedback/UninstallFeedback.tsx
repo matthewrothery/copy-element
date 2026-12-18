@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { FormDone, FormMessage, SubmitButton } from "@/components/Form";
+import { findFormError } from "@/lib/formError";
 import "./UninstallFeedback.css";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL ?? "";
@@ -15,16 +17,19 @@ const REASONS: { value: string; label: string }[] = [
   { value: "other", label: "Other" },
 ];
 
-type FormState = "idle" | "submitting" | "success" | "error";
+type FormState = "idle" | "submitting" | "success";
 
 export function UninstallFeedback(): React.ReactElement {
   const [reason, setReason] = useState<string>("");
   const [comment, setComment] = useState<string>("");
   const [state, setState] = useState<FormState>("idle");
+  const [error, setError] = useState("");
 
-  async function handleSubmit(e: React.FormEvent): Promise<void> {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>): Promise<void> {
     e.preventDefault();
-    if (!reason) return;
+    const problem = findFormError(e.currentTarget);
+    setError(problem?.message ?? "");
+    if (problem) return;
 
     setState("submitting");
     try {
@@ -36,84 +41,58 @@ export function UninstallFeedback(): React.ReactElement {
       if (!res.ok) throw new Error("Request failed");
       setState("success");
     } catch {
-      setState("error");
+      setError("Something went wrong. Please try again.");
+      setState("idle");
     }
   }
 
   if (state === "success") {
     return (
-      <div className="uninstall-feedback">
-        <div className="uninstall-feedback-inner">
-          <div className="uf-success" role="status">
-            <p className="uf-success-title">Thanks for the feedback.</p>
-            <p className="uf-success-body">
-              We read every response. It helps us make Element Armory better for
-              the developers who stay.
-            </p>
-          </div>
-        </div>
-      </div>
+      <FormDone title="Thanks for the feedback.">
+        We read every response. It helps us make Element Armory better for the developers who stay.
+      </FormDone>
     );
   }
 
   return (
-    <div className="uninstall-feedback">
-      <div className="uninstall-feedback-inner">
-        <form onSubmit={handleSubmit} noValidate>
-          <fieldset className="uf-fieldset">
-            <legend className="uf-legend">Why did you uninstall?</legend>
-            <ul className="uf-radio-list" role="radiogroup">
-              {REASONS.map(({ value, label }) => (
-                <li key={value}>
-                  <label
-                    className={`uf-radio-label${reason === value ? " uf-radio-label--selected" : ""}`}
-                  >
-                    <input
-                      type="radio"
-                      name="reason"
-                      value={value}
-                      className="uf-radio-input"
-                      checked={reason === value}
-                      onChange={() => setReason(value)}
-                    />
-                    <span className="uf-radio-text">{label}</span>
-                  </label>
-                </li>
-              ))}
-            </ul>
-          </fieldset>
-
-          <label className="uf-textarea-label">
-            Anything else? (optional)
-            <textarea
-              className="uf-textarea"
-              value={comment}
-              onChange={(e) => setComment(e.target.value)}
-              maxLength={500}
-              placeholder="Tell us more..."
-              rows={4}
+    <form className="form" onSubmit={handleSubmit} noValidate>
+      <fieldset className="reasons" aria-describedby={error ? "uf-error" : undefined}>
+        <legend>Why did you uninstall?</legend>
+        {REASONS.map(({ value, label }) => (
+          <label key={value} className="reasons__option">
+            <input
+              type="radio"
+              name="reason"
+              value={value}
+              checked={reason === value}
+              onChange={() => setReason(value)}
+              required
+              data-error="Pick the reason that fits best."
             />
+            {label}
           </label>
+        ))}
+      </fieldset>
 
-          <button
-            type="submit"
-            className="uf-submit"
-            disabled={!reason || state === "submitting"}
-            aria-label="Send feedback"
-          >
-            {state === "submitting" && (
-              <span className="uf-spinner" aria-hidden />
-            )}
-            Send Feedback
-          </button>
-
-          {state === "error" && (
-            <p className="uf-error" role="alert">
-              Something went wrong. Please try again.
-            </p>
-          )}
-        </form>
+      <div className="form__field">
+        <label htmlFor="uf-comment">Anything else? (optional)</label>
+        <textarea
+          id="uf-comment"
+          className="form__input"
+          value={comment}
+          onChange={(e) => setComment(e.target.value)}
+          maxLength={500}
+          placeholder="Tell us more..."
+          rows={4}
+        />
       </div>
-    </div>
+
+      {error && (
+        <FormMessage id="uf-error" tone="error">
+          {error}
+        </FormMessage>
+      )}
+      <SubmitButton busy={state === "submitting"}>Send Feedback</SubmitButton>
+    </form>
   );
 }

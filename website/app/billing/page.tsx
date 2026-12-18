@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { BillingContent } from "@/components/BillingContent";
-import styles from "./page.module.css";
 
 import { buildNoIndexMetadata } from "@/lib/seo";
 
@@ -17,20 +17,18 @@ export default function BillingPage(): React.ReactElement {
   return (
     <>
       <Header />
-      <main>
-        <Section className="account-page" style={{ paddingTop: "var(--space-7)" }}>
-          <Section inner>
-            <h1 className="page-title">Billing</h1>
-            <BillingContent />
-            <p>
-              <Link href="/account" className={styles["back-link"]}>
-                Back to account
-              </Link>
-            </p>
-          </Section>
+      <main id="main">
+        <PageHero title="Billing" />
+        <Section narrow>
+          <BillingContent />
+          <p className="utility-back">
+            <Link href="/account" className="text-link">
+              Back to account
+            </Link>
+          </p>
         </Section>
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 }

@@ -14,7 +14,7 @@ export function TopicArticleCard({ article }: TopicArticleCardProps): ReactEleme
       className="topic-article-card"
     >
       <div className="topic-article-card__inner">
-        <h3 className="topic-article-card__title">{article.title}</h3>
+        <h2 className="topic-article-card__title">{article.title}</h2>
         <p className="topic-article-card__excerpt">{article.excerpt}</p>
         <div className="topic-article-card__meta">
           <span>{article.date}</span>
