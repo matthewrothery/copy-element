@@ -166,7 +166,8 @@
 ## Website redesign — 2026-12-17
 Plan: `plans/active/2026-12-17-website-redesign.md`
 - [x] Phase 1: branch, SEO baseline and page checks, unused code removed
-- [ ] Phase 2: tokens, fonts and primitives
-- [ ] Phase 3: shared shell and homepage, then owner review
-- [ ] Phase 4: all remaining pages, then owner review
+- [x] Phase 2: tokens, fonts and primitives
+- [x] Phase 3: shared shell and homepage
+- [ ] Owner review of the homepage and the other pages
+- [x] Phase 4: all remaining pages
 - [ ] Phase 5: clean up and launch (needs owner approval)

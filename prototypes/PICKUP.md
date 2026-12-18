@@ -2,7 +2,7 @@
 
 Last session: 2026-12-15. Read this first, then open the pages.
 
-Next step: move the design onto the real website. See `DESIGN-MIGRATION.md`.
+**The homepage design now lives in `website/`** (since 2026-12-18, plan `plans/active/2026-12-17-website-redesign.md`). Change the real components there, not `homepage-flow.html`. The component page below is still a prototype.
 
 ## Run
 

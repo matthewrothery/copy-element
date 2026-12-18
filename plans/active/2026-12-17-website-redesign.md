@@ -190,13 +190,13 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 
 | Task | Description | Done | Date |
 |---|---|---|---|
-| TASK-007 | Update root `CLAUDE.md` first: website fonts, accent-text, ambient motion | | |
-| TASK-008 | Rewrite `styles/tokens.css` in three layers, with legacy aliases in a marked block | | |
-| TASK-009 | `website/lib/fonts.ts` and `app/layout.tsx`: Inter, Caveat and the serif as CSS variables. Confirm the Charter licence | | |
-| TASK-010 | `styles/base.css`: body, focus ring, skip link, reduced motion, section spacing | | |
-| TASK-011 | Build `Button`, `Highlight`, `Doodle` and `WindowFrame`; restyle `ChromeStoreCtaButton` | | |
-| TASK-012 | Add `scripts/check-css-tokens.mjs`. It lists raw colours in component and page CSS, and fails on undefined `var()` names. Report-only for raw colours until Phase 5 | | |
-| TASK-012a | Use its list to fix every light-on-dark colour that becomes unreadable, site-wide. Include page CSS files under `app/` | | |
+| TASK-007 | Update root `CLAUDE.md` first: website fonts, accent-text, ambient motion | ✅ | 2026-12-18 |
+| TASK-008 | Rewrite `styles/tokens.css` in three layers, with legacy aliases in a marked block | ✅ | 2026-12-18 |
+| TASK-009 | `website/lib/fonts.ts` and `app/layout.tsx`: Inter, Caveat and the serif as CSS variables. Confirm the Charter licence | ✅ | 2026-12-18 |
+| TASK-010 | `styles/base.css`: body, focus ring, skip link, reduced motion, section spacing | ✅ | 2026-12-18 |
+| TASK-011 | Build `Button`, `Highlight`, `Doodle` and `WindowFrame`; restyle `ChromeStoreCtaButton` | ✅ | 2026-12-18 |
+| TASK-012 | Add `scripts/check-css-tokens.mjs`. It lists raw colours in component and page CSS, and fails on undefined `var()` names. Report-only for raw colours until Phase 5 | ✅ | 2026-12-18 |
+| TASK-012a | Use its list to fix every light-on-dark colour that becomes unreadable, site-wide. Include page CSS files under `app/` | ✅ | 2026-12-18 |
 
 **Tests added:** `check-css-tokens.mjs` reports a raw colour and fails on an undefined token, using fixtures.
 **Verify:** `pages.spec.ts` reports no new contrast failures; the built CSS makes no requests to `fonts.googleapis.com`; fonts use `display: swap`, and CLS stays ≤ 0.1 while they load.
@@ -206,12 +206,12 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 
 | Task | Description | Done | Date |
 |---|---|---|---|
-| TASK-013 | Rebuild `Header` and `Footer` in place. `Header` keeps a small client part for the scroll state | | |
-| TASK-014 | Rebuild `Section`, `SectionHeading`, `PageHero`, `FAQ` and `CTABlock` in place; build `InlineCta` | | |
-| TASK-015 | `useDemoTimeline` and the hero, comparison, library and inspector demos, each in its own file | | |
-| TASK-016 | `LogoMarquee` with its pause button, using logos from `prototypes/assets/logos/` | | |
-| TASK-017 | Compose `app/page.tsx` from the content table. Verify every product claim against the code | | |
-| TASK-018 | Restyle `ElementsShowcase`, `FeaturedContent` and `Carousel` | | |
+| TASK-013 | Rebuild `Header` and `Footer` in place. `Header` keeps a small client part for the scroll state | ✅ | 2026-12-18 |
+| TASK-014 | Rebuild `Section`, `SectionHeading`, `PageHero`, `FAQ` and `CTABlock` in place; build `InlineCta` | ✅ | 2026-12-18 |
+| TASK-015 | `useDemoTimeline` and the hero, comparison, library and inspector demos, each in its own file | ✅ | 2026-12-18 |
+| TASK-016 | `LogoMarquee` with its pause button, using logos from `prototypes/assets/logos/` | ✅ | 2026-12-18 |
+| TASK-017 | Compose `app/page.tsx` from the content table. Verify every product claim against the code | ✅ | 2026-12-18 |
+| TASK-018 | Restyle `ElementsShowcase`, `FeaturedContent` and `Carousel` | ✅ | 2026-12-18 |
 | TASK-019 | **Owner review** of the homepage, desktop and mobile | | |
 
 **Tests added:** demo timeline reaches its end state, clears timers on unmount and skips to the end with reduced motion. The built homepage contains none of: `[creator]`, `[Founder name]`, `get_snippet`, `starter library`.
@@ -225,12 +225,12 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 
 | Task | Description | Done | Date |
 |---|---|---|---|
-| TASK-020 | Product, features and pricing: `FeatureSection`, `FeatureGrid`, `FeatureTable`, `SnippetHero`, `PipelineDiagram`, `Hero`, `PricingCards` | | |
-| TASK-021 | Compare pages (6) and their four shared blocks | | |
-| TASK-022 | Examples index, detail and editor; HTML to React tool | | |
-| TASK-023 | Topics (4 levels) and blog: `ArticleBody` serif, article header, cards, breadcrumb, `TopicFaq` and CTAs through the shared components | | |
-| TASK-024 | Changelog, roadmap, support, uninstall, legal, URL sitemap, not-found | | |
-| TASK-025 | Sign-in, account, billing, extension callback | | |
+| TASK-020 | Product, features and pricing: `FeatureSection`, `FeatureGrid`, `FeatureTable`, `SnippetHero`, `PipelineDiagram`, `Hero`, `PricingCards` | ✅ | 2026-12-18 |
+| TASK-021 | Compare pages (6) and their four shared blocks | ✅ | 2026-12-18 |
+| TASK-022 | Examples index, detail and editor; HTML to React tool | ✅ | 2026-12-18 |
+| TASK-023 | Topics (4 levels) and blog: `ArticleBody` serif, article header, cards, breadcrumb, `TopicFaq` and CTAs through the shared components | ✅ | 2026-12-18 |
+| TASK-024 | Changelog, roadmap, support, uninstall, legal, URL sitemap, not-found | ✅ | 2026-12-18 |
+| TASK-025 | Sign-in, account, billing, extension callback | ✅ | 2026-12-18 |
 | TASK-026 | **Owner review** by group, using before and after screenshots | | |
 
 **Tests added:** extend `pages.spec.ts` to submit each form empty and check that the error is announced.
@@ -243,8 +243,8 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 
 | Task | Description | Done | Date |
 |---|---|---|---|
-| TASK-027 | Remove the legacy token aliases and leftover hardcoded colours. Brand logo colours stay, with a comment. Delete replaced components and unused images | | |
-| TASK-028 | Make `check-css-tokens.mjs` fail on raw colours, and chain it into `npm run build` | | |
+| TASK-027 | Remove the legacy token aliases and leftover hardcoded colours. Brand logo colours stay, with a comment. Delete replaced components and unused images | ✅ | 2026-12-18 |
+| TASK-028 | Make `check-css-tokens.mjs` fail on raw colours, and chain it into `npm run build` | ✅ | 2026-12-18 |
 | TASK-029 | Lighthouse mobile on home, one article, pricing and one compare page, against PERF-001 | | |
 | TASK-030 | `code-reviewer`, accessibility and SEO reviews; update the docs listed above | | |
 | TASK-031 | Merge `origin/master` in, check its changes to `Header` and `Footer` since the branch began, open one PR to `master`, and get explicit owner approval. Merging deploys | | |
@@ -288,6 +288,12 @@ Check each remaining benefit (asset replacement, folders, sync, capture modes) a
 - Community library, starter library and MCP search by name (plan 4)
 - Logo rebrand and pricing changes
 - New SEO content or changes to article text
+
+## Changes made while building
+
+- `--typo-*`, `--radius*`, `--font-weight-*`, `--text*`, `--border`, `--surface` and `--accent` stay as permanent semantic tokens. Only `--bg`, `--space-N` and `--accent-hover/active` were aliases, and they are gone.
+- `FeatureTable` became `ComparisonTable` without a competitor column. `SnippetHero` became a heading above the pipeline diagram. The six compare routes share one `ComparePage`.
+- The example previews on `/`, `/product` and `/examples` use one `ExampleCard`.
 
 ## Architect notes
 

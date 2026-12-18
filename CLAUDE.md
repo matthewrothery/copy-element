@@ -49,15 +49,16 @@ Hard rules:
 ### Shared Visual Baseline
 
 - Primary CTA: `#111827` background, `#ffffff` text; hover `#0a0a0a`. Secondary CTA: `#ffffff` background, `#111827` text, 1.5px `#111827` border
-- Primary accent: `#3b82f6` (selection/capture highlights, focus rings, links, icons; not CTA fills)
+- Primary accent: `#3b82f6` (selection/capture highlights, focus rings, underlines, icons; not CTA fills)
+- Accent text: `#1d4ed8` for blue words and links on white (`#3b82f6` is only about 3.7:1 there)
 - Surface neutrals: `#ffffff`, `#f8fafc`
 - Borders: `#e5e7eb`
 - Primary text: `#111827`
 - Muted text: `#6b7280`
-- Typography: system sans stack
+- Typography: system sans stack. `WebsiteConstraint`: the website uses Inter, with Caveat for hand-drawn notes and Charter for article text, because the marketing site needs its own voice
 - Spacing scale: `4, 8, 12, 16, 24, 32`
 - Radius scale: `4, 8, 12, 16`
-- Motion: `120ms–200ms`, never above `300ms`
+- Motion: `120ms–200ms`, never above `300ms`. `WebsiteConstraint`: product demos, doodles and the logo row may run longer to explain the product; loops over 5 seconds need a visible pause button, and all of them stop for `prefers-reduced-motion`
 
 ### Interaction and UX Quality
 
